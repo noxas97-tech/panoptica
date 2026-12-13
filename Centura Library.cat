@@ -226,6 +226,38 @@
               </conditionGroups>
             </modifier>
           </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="ff95-aa1e-161a-06aa" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="d650-45d2-90f9-b22d" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/></costs></entryLink>
         <entryLink id="58f7-ea80-1335-4ca1" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -905,6 +937,38 @@ Power Weapon is in two option lists for Legion Indomitus Praetor, you will need 
               </conditionGroups>
             </modifier>
           </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="ca09-0ec2-935b-2e67" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="707c-7019-10de-ed97" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/></costs></entryLink>
         <entryLink id="5701-1d6a-19a8-cab4" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -1655,6 +1719,38 @@ Power Weapon is in two option lists for Legion Indomitus Centurion, you will nee
               </conditionGroups>
             </modifier>
           </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="2f88-6d52-021c-07e1" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="08b6-dc9e-b563-ead3" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/></costs></entryLink>
         <entryLink id="aa39-849b-72f7-c441" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -4032,8 +4128,27 @@ Power Weapon is in two option lists for Legion Indomitus Standard Bearer, you wi
           </constraints>
           <entryLinks>
           <entryLink id="b880-3048-8307-d0cf" name="Land Raider Proteus Carrier" hidden="false" collective="false" import="true" targetId="c123-bdc6-a6ba-79a2" type="selectionEntry"/>
+          <entryLink id="3a7e-e431-35c2-953f" name="Caestus Assault Ram" hidden="true" collective="false" import="true" targetId="67b6-3d17-3b16-a94d" type="selectionEntry">
+            <comment>v113 Angel's Wrath (Liber Centura)</comment>
+            <modifiers>
+              <modifier type="set" field="hidden" value="false">
+                <comment>v113</comment>
+                <conditionGroups>
+                  <conditionGroup type="and">
+                    <conditions>
+                      <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
+                    </conditions>
+                  </conditionGroup>
+                </conditionGroups>
+              </modifier>
+            </modifiers>
+            <constraints>
+              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e228-17f2-06f6-1809" type="max"/>
+            </constraints>
+          </entryLink>
           <entryLink id="9f22-27cf-de16-8165" name="Dreadclaw Drop Pod" hidden="false" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry"/>
-            <entryLink id="9582-7cea-f741-1c90" name="Legion Land Raider Tartaros" hidden="false" collective="false" import="true" targetId="9919-c7b2-474e-bb78" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditionGroups><conditionGroup type="or"><conditions><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a621-2c8c-3df0-89d3" type="equalTo"/></conditions></conditionGroup></conditionGroups></modifier></modifiers></entryLink>
+            <entryLink id="9582-7cea-f741-1c90" name="Legion Land Raider Tartaros" hidden="false" collective="false" import="true" targetId="9919-c7b2-474e-bb78" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditionGroups><conditionGroup type="or"><conditions><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/><condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a621-2c8c-3df0-89d3" type="equalTo"/></conditions></conditionGroup></conditionGroups></modifier></modifiers></entryLink>
           </entryLinks>
         </selectionEntryGroup>
       <selectionEntryGroup id="f2cf-d3f0-1da2-3cf4" name="Legion-specific unit upgrades" hidden="false" collective="false" import="true">
@@ -4263,9 +4378,7 @@ Power Weapon is in two option lists for Legion Indomitus Standard Bearer, you wi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="75c1-48bc-4d6d-804e"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -4510,9 +4623,7 @@ Power Weapon is in two option lists for Legion Indomitus Standard Bearer, you wi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d0b9-e052-409f-808a"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -5004,9 +5115,7 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5e04-3fc6-4fc9-aeb2"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -6236,6 +6345,38 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
               </conditionGroups>
             </modifier>
           </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="f3cf-ef79-b1ad-5b28" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></entryLink>
+        <entryLink id="456c-e1c3-55d9-bfb8" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/></costs></entryLink>
         <entryLink id="9936-f843-7578-bc26" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -6580,6 +6721,25 @@ In addition, an army whose Warlord has this Trait may make an additional Reactio
           </constraints>
           <entryLinks>
           <entryLink id="2895-3927-965c-ef8e" name="Land Raider Proteus Carrier" hidden="false" collective="false" import="true" targetId="c123-bdc6-a6ba-79a2" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="77f4-7d9e-429c-9101" value="3" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
+          <entryLink id="a17c-2ba9-aa57-37bb" name="Caestus Assault Ram" hidden="true" collective="false" import="true" targetId="67b6-3d17-3b16-a94d" type="selectionEntry">
+            <comment>v113 Angel's Wrath (Liber Centura)</comment>
+            <modifiers>
+              <modifier type="set" field="hidden" value="false">
+                <comment>v113</comment>
+                <conditionGroups>
+                  <conditionGroup type="and">
+                    <conditions>
+                      <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
+                      <condition field="selections" scope="77f4-7d9e-429c-9101" value="4" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="lessThan"/>
+                    </conditions>
+                  </conditionGroup>
+                </conditionGroups>
+              </modifier>
+            </modifiers>
+            <constraints>
+              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e739-75a8-611c-43fa" type="max"/>
+            </constraints>
+          </entryLink>
           <entryLink id="ef0a-22f7-6444-cf19" name="Dreadclaw Drop Pod" hidden="false" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="77f4-7d9e-429c-9101" value="3" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
           <entryLink id="ce62-9847-bf3f-fd72" name="Land Raider Spartan" hidden="false" collective="false" import="true" targetId="bac1-f30e-2c04-d27d" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="77f4-7d9e-429c-9101" value="8" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
           </entryLinks>
@@ -8383,6 +8543,50 @@ Power Weapon is in two option lists for Legion Saturnine Sergeant, you will need
           </modifiers>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </entryLink>
+        <entryLink id="4660-64b6-0100-5aaa" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </entryLink>
+        <entryLink id="9c60-be57-51c2-0a7f" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
           </costs>
         </entryLink>
         <entryLink id="4cc4-8883-0e80-a9f4" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
@@ -10384,6 +10588,50 @@ Chainsword is in two option lists for Legion Assault Veteran, you will need to c
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
           </costs>
         </entryLink>
+        <entryLink id="0643-0968-288e-b6ea" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink id="bd68-9429-950b-69cd" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+          </costs>
+        </entryLink>
         <entryLink id="c3f8-d45b-9a9c-bd08" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -11903,6 +12151,50 @@ Bolt Pistol is in two option lists for Legion Hussar, you will need to combine t
           </modifiers>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink id="e04d-969e-12ac-71e6" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </entryLink>
+        <entryLink id="880c-ace0-fb85-0515" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
           </costs>
         </entryLink>
         <entryLink id="78ec-9ba8-034c-8cd1" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
@@ -13731,6 +14023,50 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
           </costs>
         </entryLink>
+        <entryLink id="e0f9-2f08-dbdf-ff07" name="Power Tulwar" hidden="true" collective="false" import="true" targetId="7255-1e16-578a-5c9" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </entryLink>
+        <entryLink id="e294-52b9-daaa-2d7d" name="Two Power Tulwars (+2 Attacks; also replaces Bolt Pistol or Combi-Bolter)" hidden="true" collective="false" import="true" targetId="8ae0-d5dc-19a7-52a1" type="selectionEntry">
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="or">
+                  <conditionGroups>
+                    <conditionGroup type="and">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e01e-5cdd-e512-8353" type="equalTo"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="f75a-d5c1-59ba-5c5a" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="aadc-a0cf-e49e-0358" type="notInstanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+          </costs>
+        </entryLink>
         <entryLink id="136a-a853-76cd-f350" name="Frost Sword" hidden="false" collective="false" import="true" targetId="ee1c-6b24-699a-ef1e" type="selectionEntry">
                   <modifiers>
                     <modifier type="set" field="hidden" value="false">
@@ -14338,7 +14674,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
         <categoryLink targetId="9b5d-fac7-799b-d7e7" primary="true" id="05c2-a58c-4821-bf15" name="Troops"/>
       </categoryLinks>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="36"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
       </costs>
       <selectionEntries>
         <selectionEntry type="model" name="Legion Novitiate" id="3e65-bdab-49ed-bdb3" page="29" publicationId="3970-79bb-bdc6-9599">
@@ -14361,7 +14697,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
           </profiles>
           <constraints>
             <constraint type="min" value="9" field="selections" scope="parent" shared="true" id="22f1-0706-41b0-995e"/>
-            <constraint type="max" value="29" field="selections" scope="parent" shared="true" id="1599-4907-4f26-8e60"/>
+            <constraint type="max" value="30" field="selections" scope="parent" shared="true" id="1599-4907-4f26-8e60"/>
           </constraints>
           <entryLinks>
             <entryLink name="Power Armour" hidden="false" type="selectionEntry" targetId="486f-a33c-7da5-c580" id="a22d-01d3-4252-bb9d">
@@ -14384,15 +14720,6 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="For every ten models in the unit beyond its original starting size, one Legion Novitiate may be upgraded to a:" id="1235-bfb5-4fe0-80d7">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="24a3-2a98-4915-a3e0"/>
-              </constraints>
-              
-              <selectionEntries>
-                <selectionEntry id="8695-abd0-97e6-1bd7" name="Legion Veteran Sergeant" hidden="false" collective="false" import="true" type="upgrade" page="29" publicationId="3970-79bb-bdc6-9599"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1cdf-d926-c3b5-6197" type="max"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/></costs></selectionEntry>
-              </selectionEntries>
-            </selectionEntryGroup>
             <selectionEntryGroup name="Any model with a Bolter may take a:" id="b337-496e-43f5-9218">
               <entryLinks>
                 <entryLink name="Bayonet" hidden="false" type="selectionEntry" targetId="8413-55c8-60ce-e9bf" id="e02d-f58c-463a-bd99">
@@ -14437,6 +14764,13 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
           </costs>
           
+          <modifiers>
+            <modifier type="decrement" field="1599-4907-4f26-8e60" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1147-860f-4f82-a366" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
         </selectionEntry>
         <selectionEntry type="model" name="Legion Veteran Sergeant" id="1147-860f-4f82-a366" page="29" publicationId="3970-79bb-bdc6-9599">
           <profiles>
@@ -14741,6 +15075,21 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="6df4-7ac2-4b66-b8d2" name="Infantry" primary="false"/>
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="cc95-50f8-43c8-a15d" name="Character" primary="false"/>
           </categoryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="26"/>
+          </costs>
+          <modifiers>
+            <modifier type="increment" field="b3e1-42ab-445c-b68d" value="1">
+              <conditions>
+                <condition field="selections" scope="7322-a79c-4ce8-8b16" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="atLeast"/>
+              </conditions>
+            </modifier>
+            <modifier type="increment" field="b3e1-42ab-445c-b68d" value="1">
+              <conditions>
+                <condition field="selections" scope="7322-a79c-4ce8-8b16" value="30" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="atLeast"/>
+              </conditions>
+            </modifier>
+          </modifiers>
         </selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
@@ -15180,9 +15529,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5f31-2009-4d21-8b21"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -15410,12 +15757,10 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4a26-c089-4fd7-99c4"/>
-              </constraints>
+              
             </selectionEntryGroup>
           
-        <selectionEntryGroup id="799f-3a10-2a16-dbd7" name="A Legion Vindicator Thunderer Squadron that includes any model armed with a Quad Launcher may take any of the following additional shell types:" hidden="false" collective="false" import="true"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f4eb-9f8c-57de-f89e" type="max"/></constraints><selectionEntries><selectionEntry id="f537-3de5-1902-d37b" name="Incendiary Shells" publicationId="3970-79bb-bdc6-9599" page="43" hidden="true" collective="false" import="true" type="upgrade">
+        <selectionEntryGroup id="799f-3a10-2a16-dbd7" name="A Legion Vindicator Thunderer Squadron that includes any model armed with a Quad Launcher may take any of the following additional shell types:" hidden="false" collective="false" import="true"><selectionEntries><selectionEntry id="f537-3de5-1902-d37b" name="Incendiary Shells" publicationId="3970-79bb-bdc6-9599" page="43" hidden="true" collective="false" import="true" type="upgrade">
               <modifiers>
                 <modifier type="set" field="hidden" value="false">
                   <conditions>
@@ -16040,9 +16385,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fc83-1484-4c0d-aab7"/>
-              </constraints>
+              
               
               <selectionEntries>
                 <selectionEntry id="ef07-1c33-bc93-ad2d" name="Melta Bombs" hidden="false" collective="false" import="true" type="upgrade" page="45" publicationId="3970-79bb-bdc6-9599"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="860e-4941-686a-7919" type="max"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/></costs></selectionEntry>
@@ -16089,6 +16432,25 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
           </constraints>
           <entryLinks>
           <entryLink id="bc64-d5a2-8faf-322d" name="Land Raider Proteus Carrier" hidden="false" collective="false" import="true" targetId="c123-bdc6-a6ba-79a2" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="e112-e4d2-45f7-b5bd" value="6" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
+          <entryLink id="a756-914c-46ce-d229" name="Caestus Assault Ram" hidden="true" collective="false" import="true" targetId="67b6-3d17-3b16-a94d" type="selectionEntry">
+            <comment>v113 Angel's Wrath (Liber Centura)</comment>
+            <modifiers>
+              <modifier type="set" field="hidden" value="false">
+                <comment>v113</comment>
+                <conditionGroups>
+                  <conditionGroup type="and">
+                    <conditions>
+                      <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
+                      <condition field="selections" scope="e112-e4d2-45f7-b5bd" value="7" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="lessThan"/>
+                    </conditions>
+                  </conditionGroup>
+                </conditionGroups>
+              </modifier>
+            </modifiers>
+            <constraints>
+              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="d4c8-abd4-72e5-a6c4" type="max"/>
+            </constraints>
+          </entryLink>
           </entryLinks>
         </selectionEntryGroup>
       <selectionEntryGroup id="14af-f53d-887e-9b37" name="Legion-specific unit upgrades" hidden="false" collective="false" import="true">
@@ -16455,6 +16817,25 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
           </constraints>
           <entryLinks>
           <entryLink id="9439-96c4-74d7-b6e3" name="Land Raider Proteus Carrier" hidden="false" collective="false" import="true" targetId="c123-bdc6-a6ba-79a2" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="32a8-5aa5-4636-9115" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
+          <entryLink id="5700-33c4-47b4-d423" name="Caestus Assault Ram" hidden="true" collective="false" import="true" targetId="67b6-3d17-3b16-a94d" type="selectionEntry">
+            <comment>v113 Angel's Wrath (Liber Centura)</comment>
+            <modifiers>
+              <modifier type="set" field="hidden" value="false">
+                <comment>v113</comment>
+                <conditionGroups>
+                  <conditionGroup type="and">
+                    <conditions>
+                      <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
+                      <condition field="selections" scope="32a8-5aa5-4636-9115" value="6" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="lessThan"/>
+                    </conditions>
+                  </conditionGroup>
+                </conditionGroups>
+              </modifier>
+            </modifiers>
+            <constraints>
+              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="c70c-69a9-0322-b8c2" type="max"/>
+            </constraints>
+          </entryLink>
           <entryLink id="c592-24a5-efb9-3309" name="Dreadclaw Drop Pod" hidden="false" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="32a8-5aa5-4636-9115" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
           </entryLinks>
         </selectionEntryGroup>
@@ -16962,6 +17343,25 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
           </constraints>
           <entryLinks>
           <entryLink id="1ffd-fe4c-f1da-96da" name="Land Raider Proteus Carrier" hidden="false" collective="false" import="true" targetId="c123-bdc6-a6ba-79a2" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="a80d-c621-43b6-8d8b" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
+          <entryLink id="ed9a-4027-e69c-00b8" name="Caestus Assault Ram" hidden="true" collective="false" import="true" targetId="67b6-3d17-3b16-a94d" type="selectionEntry">
+            <comment>v113 Angel's Wrath (Liber Centura)</comment>
+            <modifiers>
+              <modifier type="set" field="hidden" value="false">
+                <comment>v113</comment>
+                <conditionGroups>
+                  <conditionGroup type="and">
+                    <conditions>
+                      <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
+                      <condition field="selections" scope="a80d-c621-43b6-8d8b" value="6" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="lessThan"/>
+                    </conditions>
+                  </conditionGroup>
+                </conditionGroups>
+              </modifier>
+            </modifiers>
+            <constraints>
+              <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="e256-fe9c-2fc3-62b4" type="max"/>
+            </constraints>
+          </entryLink>
           <entryLink id="77a9-1576-aa22-32fb" name="Dreadclaw Drop Pod" hidden="false" collective="false" import="true" targetId="bbe8-818d-3068-d79c" type="selectionEntry"><modifiers><modifier type="set" field="hidden" value="true"><conditions><condition field="selections" scope="a80d-c621-43b6-8d8b" value="5" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" type="greaterThan"/></conditions></modifier></modifiers></entryLink>
           </entryLinks>
         </selectionEntryGroup>
@@ -17324,9 +17724,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33f7-6163-401e-b5fd"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -17538,9 +17936,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cc56-80cb-4fe1-9ba3"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -17782,9 +18178,7 @@ Bolt Pistol is in two option lists for Legion Sky-Seeker, you will need to combi
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b6bc-84f8-4e1f-9104"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>

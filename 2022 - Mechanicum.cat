@@ -82,6 +82,14 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="c06a-da74-71b7-fee1" name="Adsecularis Tech-thralls Covenant" hidden="false" collective="false" import="false" targetId="bc2c-076a-209b-f121" type="selectionEntry">
+      <modifiers>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-c06a-da74-71b7-fee1</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="b03f-214f-f4e8-8de8" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e761-63e9-40c4-57ff" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
@@ -89,6 +97,14 @@
       </categoryLinks>
     </entryLink>
     <entryLink id="123c-8d49-5eb2-8e19" name="Thallax Cohort" hidden="false" collective="false" import="false" targetId="25c8-3e0f-e22d-a7eb" type="selectionEntry">
+      <modifiers>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-123c-8d49-5eb2-8e19</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink id="670f-cf2a-d36d-be6e" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="eb58-ed23-c958-3d96" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
@@ -280,6 +296,12 @@
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9bcd-f556-5740-2f9f" type="greaterThan"/>
           </conditions>
         </modifier>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-3c04-f537-6cf1-65bc</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <categoryLinks>
         <categoryLink id="b52a-0f4e-b317-2bcd" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
@@ -311,6 +333,12 @@
         <modifier type="set" field="hidden" value="false">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="1247-a94b-070d-2a7b" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-0d52-bf5d-15d6-0470</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -364,6 +392,12 @@
             <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8305-5ac6-f395-e570" type="greaterThan"/>
           </conditions>
         </modifier>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-3ca2-40e2-1b7e-b0b3</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <categoryLinks>
         <categoryLink id="e4bc-e382-e2f4-1151" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
@@ -389,6 +423,12 @@
         <modifier type="set" field="hidden" value="false">
           <conditions>
             <condition field="selections" scope="roster" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d344-d97b-4687-8a62" type="greaterThan"/>
+          </conditions>
+        </modifier>
+        <modifier type="remove" field="category" value="8f42-a824-fb5f-8fea">
+          <comment>v97 skx-comp-46b7-2b32-94fe-5552</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="54a6-f9a0-cd71-cceb" type="greaterThan"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -751,12 +791,16 @@
       <categoryLinks>
         <categoryLink targetId="9b5d-fac7-799b-d7e7" id="582a-96f1-97af-6282" primary="true" name="Troops:"/>
         <categoryLink targetId="36c3-e85e-97cc-c503" id="8cea-d04f-fc01-d477" primary="false" name="Unit:"/>
+        <categoryLink id="07d3-7dea-a9a1-9163" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"><comment>v97 skit-a003-2859-6080-2019</comment></categoryLink>
+        <categoryLink id="6028-f0a8-b913-a3e4" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Skitarii Ranger Cohort" hidden="false" id="85c5-57c9-a81a-53c5" type="selectionEntry" targetId="5d5e-9998-45ab-a2b1">
       <categoryLinks>
         <categoryLink targetId="9b5d-fac7-799b-d7e7" id="8936-84ff-861f-aa17" primary="true" name="Troops:"/>
         <categoryLink targetId="36c3-e85e-97cc-c503" id="d690-3e74-1e36-5b6d" primary="false" name="Unit:"/>
+        <categoryLink id="793c-4e4b-7ebb-28d5" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"><comment>v97 skit-85c5-57c9-a81a-53c5</comment></categoryLink>
+        <categoryLink id="540d-6bd9-1e26-2818" name="Line Sub-type:" hidden="false" targetId="6399-5c65-7833-1025" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Skitarii Decimator Cohort" hidden="false" id="37d1-20eb-21d7-2d55" type="selectionEntry" targetId="47e1-1640-4c1b-9868">
@@ -772,6 +816,14 @@
       </categoryLinks>
     </entryLink>
     <entryLink import="true" name="Kastelan Battle-Automata Maniple" hidden="false" id="b47b-8ffc-6234-f720" type="selectionEntry" targetId="5e9e-ee9e-4109-b184">
+      <modifiers>
+        <modifier type="add" field="category" value="6399-5c65-7833-1025">
+          <comment>v97 kastelan-line</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9bcd-f556-5740-2f9f" type="greaterThan"/>
+          </conditions>
+        </modifier>
+      </modifiers>
       <categoryLinks>
         <categoryLink targetId="9b5d-fac7-799b-d7e7" id="f44e-3030-8dad-ad7b" primary="true" name="Troops:"/>
         <categoryLink targetId="36c3-e85e-97cc-c503" id="f3ca-d574-73d1-9811" primary="false" name="Unit:"/>
@@ -5426,6 +5478,9 @@ Note that this Warlord Trait can affect a unit which Archmagos Anacharis Scoria 
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
+      <infoLinks>
+        <infoLink id="df5f-0ef8-e68c-3a12" name="Night Vision" hidden="false" targetId="683e-b4f2-f032-d31b" type="rule"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="3104-9879-3dcd-2bbb" name="Machinator Array with Prehensile Data-Spike" hidden="false" collective="false" import="true" type="upgrade">
       <entryLinks>

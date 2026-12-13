@@ -307,6 +307,11 @@ Once a unit with this Special Rule has separated, each model counts as its own u
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="set" field="hidden" value="true">
           <conditionGroups>
             <conditionGroup type="or">
@@ -384,6 +389,12 @@ Once a unit with this Special Rule has separated, each model counts as its own u
           <constraints>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2856-a7c3-7b8f-cc0e" type="min"/>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f380-89be-2b65-a3ab" type="max"/>
+          </constraints>
+        </entryLink>
+        <entryLink id="1cae-72fa-ae91-3897" name="Searchlights" hidden="false" collective="false" import="true" targetId="4ae3-79b4-6051-505e" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7c0b-66bf-f585-64ce" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c38a-8d2c-ac06-9a8c" type="max"/>
           </constraints>
         </entryLink>
       </entryLinks>
@@ -897,6 +908,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="add" field="category" value="a335-d5b0-79b6-8117">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed1f-9473-df70-4544" type="equalTo"/>
@@ -1036,6 +1052,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -1253,6 +1274,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <categoryLinks>
         <categoryLink id="7088-3c27-205c-f9a9" name="Titan Legion Min Troop/LoW" hidden="false" targetId="4086-0589-f010-e688" primary="false"/>
@@ -1377,6 +1403,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
       </modifiers>
@@ -1574,6 +1605,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="a335-d5b0-79b6-8117">
@@ -2137,6 +2173,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
             <condition field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7ad-bd12-1203-4018" type="greaterThan"/>
@@ -2418,6 +2459,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
@@ -2715,6 +2761,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
             <condition field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7ad-bd12-1203-4018" type="greaterThan"/>
@@ -2995,6 +3046,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
@@ -3291,6 +3347,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
             <condition field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7ad-bd12-1203-4018" type="greaterThan"/>
@@ -3557,6 +3618,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
           <conditions>
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
+          </conditions>
+        </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
           </conditions>
         </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
@@ -3908,6 +3974,11 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2c36-fde3-14ed-4db4" type="equalTo"/>
           </conditions>
         </modifier>
+        <modifier type="add" field="category" value="6d0b-fe0e-911e-486f">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e64a-2315-49d4-ad83" type="equalTo"/>
+          </conditions>
+        </modifier>
         <modifier type="add" field="category" value="6e0c-29ba-a445-8321">
           <conditions>
             <condition field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7ad-bd12-1203-4018" type="greaterThan"/>
@@ -4144,6 +4215,12 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <entryLink id="f279-74fb-5c30-6e2e" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
         <entryLink id="7d53-18e4-255-1dd6" name="Dark Blessings" hidden="false" collective="false" import="true" targetId="3995-31e8-e6a2-562a" type="selectionEntryGroup"/>
         <entryLink import="true" name="Flare Shield" hidden="false" id="4c89-e5f8-4907-efe8" type="selectionEntry" targetId="0e77-6285-22bb-1534"/>
+        <entryLink id="11c5-bdbe-c3f2-f56f" name="Ion Shield" hidden="false" collective="false" import="true" targetId="dde9-961b-5765-21a2" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6193-89ac-3824-c2b5" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c376-ba9c-ba4f-8dfd" type="max"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="385"/>
@@ -4438,6 +4515,12 @@ Invulnerable Saves granted by a mag-inverter shield do not stack with other Invu
         <entryLink id="5010-4647-a123-b68c" name="Warlord Traits" hidden="false" collective="false" import="true" targetId="1ebb-8e01-7d58-9d99" type="selectionEntryGroup"/>
         <entryLink id="f195-fbaa-ebb9-8c71" name="Dark Blessings" hidden="false" collective="false" import="true" targetId="3995-31e8-e6a2-562a" type="selectionEntryGroup"/>
         <entryLink import="true" name="Flare Shield" hidden="false" id="cc2b-95d1-ceb8-62e6" type="selectionEntry" targetId="0e77-6285-22bb-1534"/>
+        <entryLink id="b387-1d4a-f378-d575" name="Ion Shield" hidden="false" collective="false" import="true" targetId="dde9-961b-5765-21a2" type="selectionEntry">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5644-4b01-41b7-2bce" type="min"/>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3309-2250-cf4d-6abf" type="max"/>
+          </constraints>
+        </entryLink>
       </entryLinks>
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="380"/>
@@ -5417,7 +5500,7 @@ Once a unit with this Special Rule has separated, each model counts as its own u
                 </modifier>
               </modifiers>
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="50"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
               </costs>
             </entryLink>
           </entryLinks>
@@ -9099,7 +9182,7 @@ Any models that enter the boundary of this area of terrain, or begin the Movemen
 This area of terrain does not confer a Cover Save and no model within its boundary may use a Cover Save granted by any other rule or effect.</description>
     </rule>
     <rule id="7d4f-c9a9-f9c0-b49a" name="Feudal Hierarchy" publicationId="bde1-6db1-163b-3b76" page="104" hidden="false">
-      <description>A single Detachment may not include both an Archmagos Prime and an Archmagos Prime on Abeyant.
+      <description>A single Detachment may only ever include a single model with this Special Rule.
 
 Designers note from FAQ: For the purposes of the Feudal Hierachy special rule:
 Treat Callab Decima Invictus as an Archmagos Prime.

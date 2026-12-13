@@ -434,10 +434,473 @@ Result: all totals match the PDF; remaining unmatched lines are PDF layout artef
 - Crusader Host is primary-only: it hides when Crusade, Mortalis, Household, Aegis Militant or Titan Maniple is in the roster, and those charts hide once it is added. LoW and Allied detachments are unaffected. The "no other chart" restriction on its units is not enforced.
 
 ## Krios Irradiation Blaster (v85)
-Added from a user-supplied screenshot (upstream repo no longer available). New shared entry in Mech Library, new Radiation Beam rule, offered in the Krios hull weapon group. **Points cost is 0 and unverified** - set it once known. Still missing: Proscribed Techno-arcana orders (Aethertek, Malamina, Malefikite, Nekrotek) on the traitor Archmagos Prime.
+Added from a user-supplied screenshot (upstream repo no longer available). New shared entry in Mech Library, new Radiation Beam rule, offered in the Krios hull weapon group. Costs +40 points as a Krios hull weapon (confirmed by user). Still missing: Proscribed Techno-arcana orders (Aethertek, Malamina, Malefikite, Nekrotek) on the traitor Archmagos Prime.
 
 ## Proscribed Techno-arcana (v86)
 Added Malefikite, Nekrotek, Malamina and Aethertek from The Martian Civil War (pp150-156) into the Orders group (renamed High/Proscribed). Hidden unless a Traitor allegiance force. Rites/weapons are profiles on each order; Ruinous Cybernetica and Bloodthirsty are new shared rules. Not enforced: the Decimator / Infernus Abomination detachment slots, +10pt Ruinous upgrade, +10pt abomination blades swap, Nekrotek +1 Wound. Durak Rask: Siege Breaker is now auto-selected (min/max 1).
 
 ## Load fixes (v87)
 New Recruit refuses to load a catalogue whose links point outside the catalogues it imports. Fixed: Mech Library Searchlights link (pointed at Panoptica Library copy, now uses its own); LI - Assassins now links Panoptica Library (No Witnesses, Shattered Legionary rules); Achea Force Stave moved from Centura Library to Legiones Astartes (LA linked to it but cannot import Centura - cycle). validate_closure.py now reports 0. Keep it at 0.
+
+## v89 - Imperatus Solar Auxilia, stage 1
+- New `Imperatus Library.cat` (Psi-Jammer relic); linked from `PO - Solar Auxilia.cat`.
+- SA Warlord Traits group (Void Master, Co-ordinated Devastation, Bitter Blood), linked beside the base traits on the Legate Marshal and Tactical Command Section Auxilia Captain; picking one hides/zeroes the other group.
+- Eight new Cohort Doctrines (Apostle, Echoes of Lost Glory, Legion-Sworn, Linebreaker, Pioneer, Scourge, Steel Fury, Valkyria); Iron and Siege Pattern text extended. Doctrine effects are text only.
+- Armoured Marshal upgrades defined (Ordnance Corps, Armoured Fist, Dictatii; Dictatii max 1 per roster). Not yet attached to vehicle units (Heavy Support stage).
+- Rebuilt from the PDF: Lord Marshal Ireton MaSade (base / Extremis Warsuit +35) and Solar Auxilia Battle Psyker.
+- Tactical Command / Companion Section: Hot-Shot Lasgun, Charnabal/Power Weapon + Hot-Shot Laspistol, Storm Axe, whole-unit Heavy Void Armour +30.
+
+## v90 - Imperatus rebuild (Solar Auxilia complete, Traders Militant, Custodes, Sisters of Silence, Imperialis Militia)
+Rebuilt from Liber Imperatus v1.2. Unit ids were kept so existing army wiring still resolves; contents were regenerated from the PDF.
+- Solar Auxilia (PO - Solar Auxilia.cat): all Elites, Troops (Breacher and Infantry Support tercios with nested sections), Fast Attack (Verticalis Drop, Light Armoured and Carnodon tercios, Tempestor, new Aethon, Hellhound, aircraft, Hades), Heavy Support (Macharius Omega, Praetorian, Hydra, Sabre Battery via Artillery Tercio Additions, Manticore, Deathstrike) and Lords of War (Marauder Bomber/Destroyer). Armoured Marshals are wired into the eligible LI units with link costs. Additional wargear for existing LI units (Veletaris sections, Arvus, Leman Russ variants, Malcador, Valdor squadron size, Crassus) is added as "Liber Imperatus:" option groups.
+- Traders Militant: Rogue Trader, Retainers Militant and all retainer characters, Voidsmen/Imperatrix/Savaris cadres, Arvus/Aurox/Land Raider, Grav-Speeders, Carnodon Severax. Warrants of Trade and the Sworn to Serve/faction gating wiring were kept.
+- Legio Custodes: Host-Master, the five Shield Captains, Allarus, Moritiax, Dawneagles, Land Raider/Grav-Raider/Spartan/Grav-Spartan. Chambers and Shield-Hosts were kept from the existing file (costs checked). Additional wargear for Hetaeron, Custodian Guard (the "Paragon Blade & Vexilla" variant actually carried a Sentinel Warblade - fixed) and Sagittarum.
+- Sisters of Silence: Sikari Dar and all Imperatus units; additional wargear on the LI Knight Abyssal/Centura, Questora, Raptora, Knight Vestal, Eradicator and Subjugator entries.
+- Imperialis Militia: seven new Provenances of War plus the Imperatus modifications appended to the existing ones (gst group 7e02); all Imperatus units rebuilt; additional wargear on existing units in 2022 - Imperialis Militia.cat (including the War Beasts additions on Beastmasters).
+- New/missing wargear and rules live in Imperatus Library.cat (profiles copied from the PDF or from the existing repo entry).
+Known approximations: "all models must take the same option" and most "one per N models" limits are not enforced (per-five limits are, where shown as a unit-level group); additional-wargear groups are additive (the original weapon stays listed); Dedicated Transport options are shown as rule text where the transport is not reachable from the library; Countdown To Launch, Ex Oblivio and Household Retinue are named in Imperatus without text, so those rules point to their original source; Armies of Dark Compliance (a detachment rule) is not mapped.
+
+## v91 - fixes from first Imperatus review
+- Dedicated Transports are now real selectable links (hidden when the unit is over the size limit) instead of rule text: Traders Militant (Retainers, Voidsmen, Imperatrix, Savaris -> Land Raider Armoured Carrier / Aurox / Arvus), Solar Auxilia tercio sections (Aurox, Termite, Chimera, Dracosan, Hades, Arvus, Kelaino), Sisters of Silence (Indictor, Perditor, Shrike), Custodes Allarus. The SA Aurox/Dracosan/Arvus/Termite were copied into Imperatus Library so the SA library can reach them.
+- "1 in 5" / "up to N" weapon swaps are now separate models (like the Legion Veteran Squad): the special model replaces the base weapon, counts toward unit size, and its max grows by 1 per 5 models in the unit. Applied to Voidsmen, Savaris, Pioneers, Possessed Auxilia (special weapon, special pistol, Greater Possessed), Perditors, Caedecius (Sinistrae), Allarus (Vexilla), Mounted Command Cadre, Wolf Rapid Response, Voidjumpers.
+
+## v92 - per-model costs
+- Voidsmen and Savaris: Void Armour was missing from the models; each model now has Void Armour with a Heavy Void Armour swap at +2 per model (previously 0).
+- Perditor Venatari Jump Harnesses (+10/model) and Wolf Rapid Response Carapace Armour (+2/model) / Shredder Prow (+5/model) are now per-model options with costs instead of text. "Entire unit must match" is not enforced.
+
+## v93 - model order
+- In every rebuilt Imperatus unit the leader/Character model (Sergeant, Troop Master, Mistress, Bondmaster, Voidmaster, etc.) is now listed first, followed by the rest of the models.
+
+## v94 - Solar Auxilia review fixes
+- Siege Pattern Cohorts: every Dedicated Transport group that offers an Aurox now also offers a Termite Assault Drill, groups offering a Dracosan also offer the Hades Breaching Drill, and every group offers a Defence Line - all hidden unless Siege Pattern Cohorts is selected in the detachment.
+- Auxilia Carnodon Tercio now includes 1-3 Solar Auxilia Carnodon Strike Squadrons (copied from the Liber Imperium unit) alongside the 0-1 Command Section.
+- Dictatii Marshal now applies +2 Hull Points and +1 BS to the vehicle profile when selected (all Dictatii-eligible units). On a multi-model squadron every model's profile shows the bonus; it only applies to the model with the upgrade.
+- Ordnance Corps Marshal now includes its Nuncio-Vox.
+- Macharius Heavy Tank Squadron moved from Lords of War to Heavy Support (Panoptica balance change; cost already 350 / +335).
+
+## v95 - Cohort Doctrine effects wired (doctrines.py)
+Everything below only appears when the doctrine is selected in the detachment.
+- Apostle: Possessed Auxilia as Troops; Mutated Spawn as Fast Attack (LI now links the [Imperatus] Militia library); Battle Psyker now picks a Psychic Discipline (core five, Anathemata under Apostle); every non-vehicle unit gets a "Corrupted Unit Sub-Type" +25 upgrade; Characters' Power Weapons get Tainted Blade/Axe/Maul +5 alternatives; max 1 Armoured Tercio and 1 Artillery Tercio.
+- Echoes of Lost Glory: Advanced Weapons rule shown on every unit; Infantry units with Void/Reinforced Void Armour get a +30 Heavy Void Armour upgrade; Blast Pistol->Needle Pistol (free), Heavy Bolter->Needle Cannon (+5)/Volkite Culverin (+10), Volkite Charger->Assault Needler (+2), Rotor Cannon->Needle Cannon (+10).
+- Legion-Sworn: Lasrifle->Bolter (free), Laspistol->Bolt Pistol (+2).
+- Linebreaker: Furibundus Talons and Extremis Boarding Rig Sections as Troops; no Armoured Tercios, Praetorians, Macharius Omega or Macharius squadrons.
+- Pioneer Companies: Pioneer Sections gain Infiltrate; Veletaris sections gain Scout; Aethon as Troops; Infantry Support Tercio as (Compulsory) Troops; max 1 Armoured Tercio.
+- Scourge: Hellhounds as Troops; Flamer/Heavy Flamer->Toxiferran Flamer (free); Character Rad Grenades +10; Rapier Carrier Phospex Canister Shot +20; Malcador Infernus Chem Destroyer +25.
+- Steel Fury: Macharius Heavy Tank Squadrons as Elites; Dictatii Marshal costs 0.
+- Valkyria: Aello as Heavy Support; Arvus wherever an Aurox is offered; Kelaino/Aello wherever a Chimera is offered.
+- Iron Pattern (modification): Enginseer Auxilia Section may take a Triaros Armoured Conveyor.
+How swaps work: the replacement weapon appears next to the original; where the original was fixed, it becomes deselectable while the doctrine is taken (untick it, tick the replacement).
+Not enforced (text only): Levels of Alliance, Fortification bans, Seize the Initiative, Primary/Allied-only, reserves rules, LoW in place of Primarch, "more vehicles than non-vehicles", Compulsory-Troops Line sub-type, "entire unit / all models must match", Ancillary/Pioneer-only composition of the Pioneer tercio, Super-Heavy Legate +1 BS.
+
+## v96 - doctrine follow-ups
+- Fortification ban: Linebreaker, Pioneer Companies and Scourge Pattern set the detachment's Fortification slot to 0 (added to the existing rite-of-war list on the Crusade FOC in the gst). Pioneer Companies' Defence Lines bought as Dedicated Transports for Pioneer Sections are nested in the unit, so they are still allowed.
+- Super-Heavy Armoured Legate: with Steel Fury Pattern, the Lord of War carrying the Dictatii Marshal gets a further +1 BS (on top of the Dictatii's +1).
+
+## v97 - Rites of War: force-organisation effects wired (rites audit)
+Bug report: White Scars "Bolt From Blue Skies" did nothing when selected. Cause: the nine Centura Rites of War and the four Centura modifications to existing rites were rule text only. Audit covered every rite in the gst Rites of War group plus Mechanicum Orders.
+Pattern used (same as the base-game rites): a duplicate root entryLink in the new slot, hidden unless the rite is selected, with Line / Compulsory Troops categories; "remove category Compulsory Troops" on the Troops that may not fill compulsory slots; conditions added to the existing gst Fortification / Fast Attack lists. Every added node carries a `<comment>v97 ...</comment>`.
+- Bolt From Blue Skies (WS): Outrider and Sky-Hunter Squadrons as Troops (Line, Compulsory); all other Troops lose Compulsory Troops; Heavy Support and Lords of War with Move below 16 are hidden (kept: Sicaran variants incl. Incinerator, Kharybdis, Caestus, Fire Raptor, Fire Raptor Destroyer, Sokar, Thunderhawk). LoW conditions use roster scope because LoW sit in their own detachment.
+- The Iron Without (IW): Heavy Support Squads as non-Compulsory Troops; max 1 Fast Attack.
+- The Gates of Hel (IH): Iron Revenants as Troops (Line, Compulsory), Thallax as non-Compulsory Troops, other Troops lose Compulsory, Ferrus Manus hidden, no Fortifications.
+- The Red Marked (UM): Red-Marked Squads as Troops (Line, Compulsory); Guilliman hidden.
+- Rukal Breacher Battalion (SoH): Rukal Breacher Squads as Troops (Line, Compulsory).
+- Destroyer Company: Destroyer Assault, Mortalis Destroyer and every non-HQ unit with Bitter Duty / Cult of Morkai / Shadow of Death as Troops (all Legions); no Fortifications.
+- Breacher Spearhead: only Breacher Squads keep Compulsory Troops; no Fortifications.
+- Tactica Obliqua: only Tactical Squads keep Compulsory Troops.
+- Storm-Lance Tumen: Outriders (Line) and Spatha Attack Bike Squadrons as Troops; inherits every Sky-Hunter Phalanx restriction in the data (vehicle sub-types, Dreadnoughts, Fortifications) by cloning those conditions.
+- Pride of the Legion (Centura): Assault Veteran Squads as Troops (Line, Compulsory), Saturnine Terminator Squads as Heavy Support. Fury of the Ancients (Centura): Castra Ferrum Talons as Troops (Line, Compulsory), Contemptor-Cortus Talons as Troops.
+- Panoptica: Veteran / Cataphractii / Tartaros Troops under Pride of the Legion and The Unbroken Vow now carry Line and Compulsory Troops; Predator Troops carry Line under Armoured Spearhead and Line + Compulsory under Steel Fist; Scout Squads gain Line under Recon Company; Stone Gauntlet no longer strips Compulsory Troops from Breacher Squads.
+- Ingenium: Skitarii Vanguard and Ranger Cohorts are Line and can fill Compulsory Troops (they could not before); Skitariiax-Primus leaves only those two as Compulsory Troops; Kastelan Maniples gain Line with Cybernetica.
+- Power Tulwars: "Two Power Tulwars" (Glaive cost +10) and the single Tulwar added next to the Power Glaive on the Centura Praetor/Centurions and sergeants, Death's Champion, and the generic Power Weapon list.
+Not enforced (text only): Independent Characters must take a bike/jetbike (BFBS), Warlord / Compulsory HQ requirements, "more Heavy than not", no Allied Detachment, Destroyer Company Rad Grenades / Rad Missiles / Bitter Duty purchases, Breacher Spearhead Boarding Shield upgrades, Brothers in Censure purchase, Sicarian Kill-Clade Line with a Clademaster Warlord. Rite restrictions that hide base-game units (e.g. Dreadnought bans) do not hide the Centura-added units of the same type. Power Tulwars are not offered where the Power Glaive is default wargear (Ebon Keshig) or on Command Squad models.
+Terror Assault (v98): the third Limitation (no Lords of War or Super-heavy models) is removed per Panoptica; the Terror Assault conditions were taken off the 15 Night Lords Lords of War / super-heavy links and 6 shared super-heavy entries. Single Heavy Support and Primary Detachment only remain.
+Seen but not touched (Imperatus, in progress): Auxilia Breacher Tercio, Infantry Support Tercio and Militia Voidjumpers are Troops without the Compulsory Troops category.
+
+## v99 - Legion Command Squad checked against the official datasheet
+Bug report: the Legion Command Squad had options that are not on the base-game sheet (85 pts, 2 Chosen + Standard Bearer, up to 6 more Chosen at +18).
+- Removed Pair of Lightning Claws (+10) and Pair of Raven's Talons (+20) from the Legion Standard Bearer. The sheet allows "two lightning claws" for Legion Chosen only; the Chosen keep both options.
+- Bayonet (+1) / Chain bayonet (+2) are now offered to any Chosen with a Bolter (or an Asphyx Bolter). Before, they only appeared with an Asphyx Bolter.
+- Checked and already correct: base cost, Chosen +18 (max 8), every bolter swap, pistol/chainsword swap and cost, Pair of Lightning Claws hidden on bike/jetbike, Boarding Shield hidden with jump pack/bike/jetbike, Nuncio-vox +5, Combat shield +2, Warhawk +10 / Spatha +10 / Scimitar +30 per model, Damocles only at 5 models or fewer. Legion-specific wargear (Raven's Talons, Fenrisian Axe, Shrapnel, Inferno Pistol, Solarite Gauntlet, etc.) stays hidden unless that Legion is chosen.
+- Left in place, pending a decision: Legion Rhino Advancer and Legion Land Raider Tartaros (both Liber Centura) in the Dedicated Transport list. They are not on the base-game sheet.
+
+
+## v100 - audit against Core Rules, Liber Astartes and Liber Hereticus (name-matched sweep)
+Script: tools/v100.py. Stat-line and weapon-profile typos (blank Toughness on Heavy Support / Tactical Support Legionaries, saves printed without "+", Furnace's Heart, Dragon's Breath Cannon Str 7, several spelling fixes), Warpfire Pistol / Blaster limited to Word Bearers (LH p.306), bayonets for Grey Stalkers with bolters.
+
+## v101 - unit-by-unit audit against the five GW books and the Militia list; "one in N" and per-model repairs
+Script: tools/v101.py (helpers in tools/fx.py; safe to re-run). Priority used: Liber Panoptica > Centura / Ingenium / Imperatus / Antiquia > GW books.
+Method: every datasheet in Liber Astartes, Hereticus, Mechanicum, Imperium and the Militia PDF was parsed and compared with the matching entry for stat line, unit type, special rules and default wargear; every difference was looked up in Panoptica (and the other supplements) before changing anything.
+
+### "For every N models, one model may ..." options
+Pattern now used everywhere (same as the official units): a separate "(1 in N)" model entry whose max starts at 0 and gains 1 per N models, carrying the option group; the ordinary model's min/max shrink by the number taken.
+- Grave Warden Tartaros w/ Heavy Alchem Flamer (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Terata w/ Power Fist or Thunder Hammer (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Immortal w/Power Weapon (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Dominator Tartaros w/ Heavy Weapon (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Strike-Clade w/ Special Weapon (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Twin Flame w/ Meltagun (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Khenetai Isiran w/ Special Pistol (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Anointed w/ Heavy Weapon (1 in 5): option moved onto its own model entry, limited to one per 5 models (was a unit-level pick with no separate model)
+- Outrider w/ Special Weapon (1 in 5): Panoptica p.114: one Militia Outrider per five models may take a special weapon; was capped at one per unit and not shown on a model
+- removed selectionEntryGroup 'For every ten Storm Guardians in the unit, you may add one of the following:' (empty "for every ten" group inside each Storm Guardian; the Defender Platform model now carries the limit)
+- Storm Guardian w/ Power Weapon (1 in 5): Antiquia: one per five Storm Guardians; was available to every model
+- Storm Guardian w/ Flamer or Fusion Gun (1 in 5): Antiquia: one per five Storm Guardians; was available to every model
+- removed selectionEntryGroup 'For every ten Guardian Defenders in the unit, you may add one of the following:' (empty "for every ten" group inside each Guardian Defender; the Defender Platform model now carries the limit)
+- Defender Platform: cost 0 -> 20 (Antiquia: Defender Platform +20 points)
+- Defender Platform: Antiquia: one Defender Platform per ten models (was unlimited and free)
+- Defender Platform: cost 0 -> 20 (Antiquia: Defender Platform +20 points)
+- Defender Platform: Antiquia: one Defender Platform per ten models (was unlimited and free)
+- removed selectionEntryGroup 'For every ten models in the unit beyond its original starting size, one Legion Novitiate may be upgraded to a:' (every Novitiate could be "upgraded" to a Veteran Sergeant; replaced by a limit on the Sergeant model)
+- Legion Novicii Squad*: cost 36 -> 10 (Sergeant now costs 26 as a model; a 10-model squad is still 90)
+- Legion Veteran Sergeant: cost 0 -> 26 (Novitiate 6 + upgrade 20)
+- Legion Veteran Sergeant: Centura: one more Veteran Sergeant at 20 models and another at 30
+- Legion Novitiate: Novitiates and Sergeants together are capped at 30
+- removed selectionEntryGroup 'For every five models in the unit, instead of selecting a Heavy Flamer or Proteus Assault Cannon, one Legion Indomitus may exchange their Combi-Bolter with one of the following:' (Plasma Blaster / Plasma Cannon are now choices in the heavy weapon list of "Indomitus w/Heavy Weapon (1 in 5)")
+- Indomitus w/Heavy Weapon (1 in 5): Havoc Launcher moved onto "Indomitus w/Heavy Weapon (1 in 5)" (was one per unit whatever its size)
+- Liber Imperatus: Additional Militia Lieutenant (one per five models beyond the starting size): Imperatus: one additional Militia Lieutenant per five models beyond the first five (was up to 3 at any size)
+- Mounted Militia Lieutenant: Imperatus: one additional Mounted Militia Lieutenant per five models beyond the first five (was up to 3 at any size)
+
+### "Entire unit ... per model" options that were charged once
+- D-Scythe: cost 10 -> 0 (now charged per model)
+- D-Scythe: Antiquia: Wraithguard D-Scythes: +10 points per model (was a flat +10)
+- Ghostwalker Matrix: cost 5 -> 0 (now charged per model)
+- Ghostwalker Matrix: Antiquia: Shroud Runners Ghostwalker Matrix: +5 points per model (was a flat +5)
+- Star Engines: cost 5 -> 0 (now charged per model)
+- Star Engines: Antiquia: Shroud Runners Star Engines: +5 points per model (was a flat +5)
+- Ghostwalker Matrix: cost 5 -> 0 (now charged per model)
+- Ghostwalker Matrix: Antiquia: Vyper Ghostwalker Matrix: +5 points per model (was a flat +5)
+- Star Engines: cost 10 -> 0 (now charged per model)
+- Star Engines: Antiquia: Vyper Star Engines: +10 points per model (was a flat +10)
+- Holo-Fields: cost 20 -> 0 (now charged per model)
+- Holo-Fields: Antiquia: Vyper Holo-Fields: +20 points per model (was a flat +20)
+- Holo-Fields: cost 20 -> 0 (now charged per model)
+- Holo-Fields: Antiquia: Nightshade Holo-Fields: +20 points per model (was a flat +20)
+- Holo-Fields: cost 20 -> 0 (now charged per model)
+- Holo-Fields: Antiquia: Phoenix Bomber Holo-Fields: +20 points per model (was a flat +20)
+
+### Base-game content missing from the data
+- Inner Circle Knights Cenobium: added Order Exemplars (Liber Astartes p.161)
+- Qin Xa: added Master of the Keshig (Liber Astartes p.189)
+- Crimson Paladins: added Stubborn (Liber Astartes p.259)
+- Phoenix Terminator Squad: added Bulky (2) (Liber Hereticus p.159)
+- name 'Prenatural Resilience' -> 'Preternatural Resilience' (spelling, Liber Hereticus p.239)
+- Deathshroud Terminator Squad: added Deathshroud Retinue (Liber Hereticus p.241)
+- Sekhmet Terminator Cabal: added Relentless (Liber Hereticus p.263)
+- Lorgar: added The Fortress of the Word (Liber Hereticus p.311)
+- Hetaeron Guard Squad: added Legio Custodes (Liber Imperium p.23)
+- Hetaeron Guard Squad: added Chosen Warriors (Liber Imperium p.23)
+- Hetaeron Guard Squad: added Relentless (Liber Imperium p.23)
+- Hetaeron Guard Squad: added Stubborn (Liber Imperium p.23)
+- Hetaeron Guard Squad: added Loyalist (Liber Imperium p.23)
+- Hetaeron Guard Squad: added Bulky (3) (Liber Imperium p.23)
+- Pursuer Cadre: added Cerebral Pacifiers (Liber Imperium p.59)
+- IM - Command Cadre: added Support Squad (Militia p.16)
+- IM - Command Cadre: added Household Retinue (Militia p.16)
+- IM - Levy Squad: added Strength in Numbers (Militia p.18)
+- IM - Fire Support Squad: added Support Squad (Militia p.20)
+- Knight Moirax Talon: added Night Vision (Liber Mechanicum p.51)
+- Custodes Tribune: added the Independent Character category (Liber Imperium)
+- Custodian Shield Captain: added the Independent Character category (Liber Imperium)
+- Knight Vestal Covenant: added the Independent Character category (Liber Imperium)
+- Gunner [Unit Type] 'Infantry' -> 'Infantry (Heavy)' (Liber Astartes p.43 Legion Gunner)
+- Outrider [Unit Type] 'Cavalry (Light, Militia, Skirmish, Character)' -> 'Cavalry (Light, Militia, Skirmish)' (Militia p.27 + Panoptica: only the Sergeant is a Character)
+- Arvus Transport [Unit Type] 'Vehicle (Flyer, Thiird-line, Hover, Transport)' -> 'Vehicle (Flyer, Third-line, Hover, Transport)' (typo)
+- Night Raptor Squad: added Frag Grenades to the wargear list (Liber Hereticus p.204)
+- Night Raptor Squad: added Krak Grenades to the wargear list (Liber Hereticus p.204)
+- Night Raptor Squad: added Warhawk Jump Pack to the wargear list (Liber Hereticus p.204)
+- Night Raptor Squad: added Power Armour to the wargear list (Liber Hereticus p.204)
+- Konrad Curze: added Frag Grenades (Liber Hereticus p.201)
+- Lorgar: added Frag Grenades (Liber Hereticus p.311)
+- Triaros Armoured Conveyor: added Searchlights (Liber Mechanicum p.39)
+- Auxilia Basilisks: added Searchlights (Liber Imperium p.106)
+- Auxilia Basilisks: added Smoke Launchers (Liber Imperium p.106)
+- Questoris Knight Styrix: added Ion Shield (Liber Mechanicum p.85); the Flare Shield is the Panoptica addition
+- Questoris Knight Magaera: added Ion Shield (Liber Mechanicum p.86); the Flare Shield is the Panoptica addition
+- Corvus Corax: renamed to The Panoply of the Raven Lord (Liber Astartes p.333)
+- Caladius Grav-Tank: spelling: Iliastus Accelerator Cannon (Liber Imperium p.33)
+
+### Checked and left alone
+- Stat and unit-type differences that Panoptica explains (for example Arquitor Reinforced, Golden Keshig not Heavy, Alpharius / Exodus Skirmish, Militia Skirmish additions, Suzerain sub-types) stay as Panoptica has them.
+- The seven items from v100 (Contekar / Dissident Move 6, Maloghurst Move 7, Zardu Layak W3, Crux Malifica Concussive (2), Breacher Sergeant hand flamer / volkite serpenta / heavy chainsword, Grey Slayer / Stalker augury scanner, Cataphractii / Tartaros Praetor master-crafted) are unchanged. Centura covers the Praetor option. The others are in no supplement, but Panoptica refers to "the GW FAQ" as still in force in several places, so they look like GW FAQ changes and were not reverted. Same reasoning for the Fast sub-type on Solar Auxilia / Militia Malcadors and Valdor, and Paragon of Metal at +50 on the Thanatar (book +35).
+- IM Command Cadre "one in every 5 Bodyguards" special weapon group (base-game modelling) was not restructured.
+- Not reviewed line by line: option costs in Liber Mechanicum, Liber Imperium and the Militia list (a sweep flagged about 75 cost differences; every one sampled was a Panoptica change), and Core Rules prose.
+
+## v102 - leftover mismatches reverted to print (10 Dec 2026)
+Built on v101 with tools/v102.py. These values differed from the printed GW books and are not covered by Liber Panoptica, Centura, Ingenium, Imperatus, Antiquia or the GW December 2023 FAQ, so they were set back to print.
+- Contekar and Dissident (Night Lords): Move 6 -> 7 (Liber Hereticus p.204). Centura's Contekar Cataphractii stay at Move 6.
+- Maloghurst the Twisted: Move 7" -> 6" (Liber Hereticus p.293)
+- Zardu Layak: Wounds 3 -> 4 (Liber Hereticus p.317)
+- Crux Malifica: Type 'Melee, Concussive (2), Unwieldy' -> 'Melee, Unwieldy'; Concussive rule link removed (Liber Hereticus, Erebus)
+- Legion Breacher Sergeant: removed Hand Flamer and Volkite Serpenta from the bolt pistol swap and Heavy Chainsword from melee options (Liber Astartes, Legion Breacher Squad)
+- Grey Slayer Pack and Grey Stalker Pack: removed the Augury Scanner option (Liber Astartes p.212-214)
+- Solar Auxilia Malcador Heavy Tank, Valdor Tank Destroyer, Malcador Infernus: Unit Type 'Vehicle (Reinforced, Fast)' -> 'Vehicle (Reinforced)' (Liber Imperium)
+- Imperialis Militia Malcador Heavy Tank: 'Vehicle (Third-line, Fast, Reinforced)' -> 'Vehicle (Third-line, Reinforced)' (Militia PDF). The Imperatus Malcador Defensor stays Fast.
+- Thanatar Siege-automata Maniple: Paragon of Metal +50 -> +35 (Liber Mechanicum)
+- Left as is: Cataphractii / Tartaros Praetor master-crafted weapons (Centura).
+
+## v103 - option-cost review and Command Cadre special weapons (10 Dec 2026)
+Built on v102 with tools/v103.py. Every option cost the sweep flagged in Liber Mechanicum, Liber Imperium and the Militia PDF was checked against the data, the Panoptica-family books and the GW December 2023 FAQ. Most differences were Panoptica changes and stay. Fixed:
+- Secutarii Axiarch: Arc Lance and Mag-Inverter Shield 0 -> +15 (Liber Mechanicum)
+- Oblivion Knight Mistress: Plasma Pistol +5 -> +10 (Liber Imperium)
+- Solar Auxilia Malcador Infernus: Hunter-Killer Missile +5 -> +10 (Liber Imperium)
+- Solar Auxilia and Militia Malcador Heavy Tank: Vanquisher battle cannon +20 -> +10 (Liber Imperium, Militia PDF). The option still links the shared "w/ Co-Axial Autocannon" entry; the books list only the cannon.
+- Militia Leman Russ: Pintle Mounted Heavy Flamer +5 -> +10 (Militia PDF)
+- Militia Cavalry Squad: Militia Lance +5 -> +2 per model (Liber Panoptica, Militia p.27 entry)
+- Militia Command Cadre: the special weapon was limited to one per unit. It is now a separate "Militia Bodyguard w/ Special Weapon (1 in 5)" model, one per five models, with the special weapon compulsory on it (Panoptica p.16 wording). Its Nuncio-Vox / Standard one-per-unit limits are counted separately from the ordinary Bodyguards'.
+### Checked and left alone
+- Panoptica covers: Myrmidon Secutor weapon costs, Arlatax Arc Scourge, Tribune / Shield Captain / Hetaeron paragon weapons, Venatari 190 (+60, printed as "Venetari" in Panoptica), Pursuer Execution Blade, Dracosan and Malcador Demolisher, Malcador sponson lascannon, Field Gun Heavy Lascannon, Militia Leman Russ hull lascannon, Command Cadre plasma gun.
+- GW FAQ items sampled in Liber Imperium (Knight Vestal 3+ save, Subjugator unit types, Animus Speculum) are already in the data.
+
+## v104 - GW FAQ gaps and Core Rules check (10 Dec 2026)
+Built on v103 with tools/v104.py. The GW December 2023 FAQ errata for the Rulebook, Liber Astartes, Liber Hereticus, Liber Imperium and Liber Mechanicum were checked entry by entry against the data. Nearly all were already present (the old BSData files had the FAQ applied). Three were missing and Panoptica does not override them:
+- Legion Kharybdis Assault Claw: added Deep Strike (Liber Astartes FAQ, p.84)
+- Medusan Immortal Squad: added Breacher Charge to wargear; removed the bayonet / chain bayonet option (Liber Astartes FAQ, p.283)
+- Perturabo: removed Firing Protocols (2) (Liber Hereticus FAQ, p.182)
+Also: Solar Auxilia and Militia Malcador Heavy Tank Vanquisher option now links the plain Vanquisher Battle Cannon instead of the Leman Russ "w/ Co-Axial Autocannon" entry.
+### Checked, no change
+- Core Rules FAQ errata sampled in the game system file (Haywire, Shrouded, Graviton Pulse, Fearless, Battlesmith, Shock Pulse) all match.
+- Not checked word for word: reworded special rule text in the FAQ (Mortarion Preternatural Resilience, Achean Configuration, Alpharius Pythian Scales, Deathwing Companion), and the Exemplary Battles / Legacy units FAQs.
+
+## v105 - Exemplary Battles units (10 Dec 2026)
+Built on v104 with tools/v105.py. Sources: "HH2 - 1.0 Exemplary Battles Units" PDF (10 units) and Exemplary Battles Volume One (7 datasheets). Where a unit is in both, Volume One is the later print and the data follows it (e.g. Atramentar lightning claw Free, two lightning claws +10). Panoptica has a section for each PDF and wins over both. Checked for all 13 units: stats, unit types, special rules, wargear, composition, every option and cost.
+- Red Hand Destroyer Assault Squad: Ravager models with Meteor Hammer / Excoriator Chainaxe 30 -> 25, with Twin Falax Blades / Barb-Hook Lash 30 -> 20, and the same weapons on the 1-in-5 Ravager +15 -> +10 / +5 (Panoptica costs; only the Blood Bonded had them).
+- Fulgrim Transfigured: added Move Through Cover.
+- Imperial Fists Huscarl Squad: added Huscarl Retinue and Cataphractii Terminator Armour.
+- Mortus Poisoner Squad: Poison-master Attacks 1 -> 2; removed the Line sub-type from both profiles (not in the PDF or Panoptica).
+- Order of the Broken Claws: Order Cenobite Unit Type contained pasted errata text; now "Infantry (Heavy)".
+### Checked, no change
+- Atramentar, Dominator Cohort, Nemesis Destroyers, Sanctifiers, Dark Sons of Death, Sun Killers, Deliverers: match print plus Panoptica.
+- GW Exemplary Battles FAQ has one errata (Legiones Hereticus wording), no datasheet changes.
+- Not in the data: Arcology Incursion Brutes (Volume One p.70s), a Daemon unit that can only be taken in the Scouring of the Auroran Arcology missions.
+
+## v106 - LA/LH option costs, Core Rules wording, Rite of War text
+
+Built on v105 with tools/v106.py.
+
+### Liber Astartes / Liber Hereticus option lists and costs
+Every "may take / may exchange" line in both books was resolved against the data (156 candidate differences). Nine were real and are fixed to print (no supplement or GW FAQ touches them):
+- Legion Tactical Support Sergeant, Breacher Sergeant, Recon Sergeant: lightning claw +10 to +15.
+- Legion Tactical Support Sergeant, Seeker Sergeant: hand flamer +2 to +5.
+- Legion Praetor: pair of lightning claws +15 to +20.
+- Sokar Stormbird: macro-bomb cluster +60 to +50.
+- Thousand Sons Contemptor-Osiron: Kheres assault cannon +10 to +15, graviton gun +15 to +10.
+
+Checked and left (print or Panoptica-family already matches): Contemptor Gravis melta/Kheres, Reaver power/charnabal weapons, Lernaean fists, Storm Eagle, Destroyer sergeant, Tactical/Despoiler/Assault sergeant claws, Scout hand flamer, Seeker lightning claw.
+Limit: the sweep goes from book to data, so an extra option in the data that no book prints would not be found.
+
+### Core Rules special rule wording
+All 101 rulebook rules compared sentence by sentence with the book, the GW FAQ and Panoptica.
+- Transcription typos fixed in: Building Damage Table, Jump Pack, Jet Pack, Artillery Sub-type, Furious Charge, Pinning, Preferred Enemy, Battlements, Multi-part Fortifications, Massive Fortification, Barricades, Destroyer.
+- Wording restored to print: Murderous Strike (X), Rampage (X), Hammer of Wrath (X).
+- Left as they are: Shrouded, Haywire, Graviton Pulse, Fearless, Battlesmith (GW FAQ wording), Sunder (Panoptica), Precision Strikes clarification note.
+
+### Rite of War text
+114 Rite of War rules compared with the books and supplements. Differences are data-entry annotations, supplement text, or sources not uploaded (Constanix provenances, Corrupted Engine). One fix: Chogorian Brotherhood limitation no longer lists Lord of War (LA prints Heavy Support and Fortification only).
+Enforcement survey: 61 Rite upgrade entries; 55 are referenced by 3 or more conditions elsewhere. Few references: The Black Watch, The Dark Brethren, The Iron Without, The Red Marked, Rukal Breacher Battalion. None outside its own entry: The Bloodied Claw. Individual restrictions were not tested one by one.
+
+## v107 - Arcology Incursion Brutes
+
+Built on v106 with tools/v107.py. Adds the one printed Exemplary Battles unit that was missing.
+- Word Bearers: new Troops unit "Arcology Incursion Brutes" (Exemplary Battles Volume One p.72), shown when Exemplary Units is On. 135 points for 3 models, up to 3 more at +40 each. M8 WS4 BS3 S5 T5 W3 I5 A3 Ld8 Sv4+, Daemon (Line). Daemonic close combat weapons (User, AP -, Melee, Two-handed). Æthereal Invulnerability (5+), Hammer of Wrath (1), Manifested Weapons (AP 3), Traitor.
+- The unit carries a note that it is only for the Scouring of the Auroran Arcology missions; the data does not enforce that. Not in any Panoptica-family book.
+
+## v108 - Warlord Traits and Panoptica re-audit
+
+Built on v107 with tools/v108.py.
+
+### Warlord Traits
+All 266 Warlord Trait profiles compared sentence by sentence with the books and supplements; every trait printed in Core, LA, LH, LI, LM and Militia is present.
+Restored to print (no supplement or GW FAQ changes them):
+- Crown Breaker (Geigor Fell-Hand): Feel No Pain (5+), was (4+).
+- Comes the Reaper (Typhon): 6" range, was 12".
+- Master of the Atramentar (Sevatar): Preferred Enemy only, "Fearless and" removed; Reaction is in the opposing player's Movement phase.
+- Slayer of Kings (Sigismund): bonus applies to units with an Imperial Fists model; Victory point is in addition to Mission Objectives.
+- Sire of the World Eaters: Reaction bonus lasts only while Angron is alive, in the opposing player's Movement phase.
+- Sire of the Emperor's Children: "composed entirely of models", "Game Turn".
+- Shadow Behind the Throne (Erebus): phase chosen at the start of the battle, one of the opposing player's phases.
+Typos fixed in 15 more traits. Left alone: Wolf of Luna (data says "includes any models", LH prints "composed entirely of models"; source of the data wording unknown).
+
+### Panoptica v5.3 errata pages re-checked against the data
+203 stat, cost and special-rule instructions and 448 reworded sentences checked (green/red text colours read from the PDF so struck-out words are not counted). Missing changes applied:
+- Castellax-Achea: 100 for the first model, +95 each after (was +100).
+- Solar Auxilia Leman Russ Assault Squadron: Rear Armour 11.
+- Ruinstorm Daemon Hierarch: WS 6.
+- Jorlund Hunter Pack: Skirmish Sub-type.
+- Crysos Morturg: The Black Shield rule added to his entry.
+- Kaedes Nex: Consul (Moritat).
+- Feudal Hierarchy: new wording.
+- Legion Caestus Assault Ram: Transport Capacity 12.
+Found, not fixed: Questora Cadre weapon swap is still "entire unit" in the options (Panoptica: any model); only a note rule says so.
+All 38 "change the upgrade cost" instructions are confirmed in the data. Not machine-checked: Dedicated Transport lists and "replace the option" wargear swaps.
+
+### Other supplements and Legacies
+- Stat lines in Centura, Antiquia, Imperatus and Ingenium: 364 of 369 match the data, the other 5 are naming differences.
+- Legacies of the Age of Darkness: the uploaded file is the 2022 print; the data follows v1.2 (Dec 2023) and later campaign books (e.g. Marauder HP 8, Caestus). Profiles that differ from Legacies with no supplement explaining them, left alone: Tylos Rubio, Legion Nullificator Ld, Rylanor, Narik Dreygur, Honoured Telemechrus, Cassian Dracos Reborn, Tybalt Marr.
+
+## v109 - the not-done list: supplement option sweep, Legacies Solar Auxilia, Rite bans (10 Dec 2026)
+
+Script: tools/v109.py (standalone). Built on v108.
+
+Checked
+- Option costs: Liber Centura 682 option lines, Ingenium 311, Imperatus 1,158, Antiquia 245, each resolved against the unit in the data. Everything not listed below matches or was a naming difference.
+- "!BSC Errors" comments left by an older importer: all of those in PO - Mechanicum, Panoptica Library, Centura Library, PO - Questoris Knights, Mech Library and Legiones Astartes are stale (the item is present now). Those in PO - Asuryani.cat (87 items) and PO - Saedath.cat (15 items) are real and NOT fixed: empty option groups, missing weapons and missing rules on 47 of 65 units (e.g. Farseer cannot become a Skyrunner or take a Singing Spear).
+- Legacies of the Age of Darkness: Solar Auxilia v1.1 (GW PDF, warhammer-community .../2023/12/yzZyBCg3l3Bl5BcJ.pdf, read through WebFetch): all 18 datasheets compared for points, stat line, wargear and options. Differences are Panoptica changes except the two fixed below.
+- Rites of War: for all 61 Rites, the printed "may not take Fortification / Allied Detachment / Lord of War" lines were checked against the roster logic.
+
+Changes
+- 2022 - LI - Sisters Of Silence.cat: Questora Cadre: Vratine bolter swap is per model (Panoptica LI p.48)
+- 2022 - LA - Imperial Fists.cat: Huscarl Indomitus: Solarite Power Gauntlet (any model) +5 -> +10 (Centura)
+- 2022 - LA - Imperial Fists.cat: Huscarl-Master Indomitus: Solarite Power Gauntlet +5 -> +10 (Centura)
+- 2022 - LA - Night Lords.cat: Contekar Cataphractii: Escaton Power Claw +10 -> +15 (Centura)
+- 2022 - LA - Word Bearers.cat: Retorka Mher Squad: Warpfire Blaster +5 -> +10 (Centura)
+- 2022 - LA - Word Bearers.cat: Retorka Mher Squad: Tainted Claw (boltspitter + talon swap) +10 -> +30 (Centura)
+- 2022 - LI - Solar Auxilia.cat: Macharius Heavy Tank Squadron: Imperatus hull and sponson weapon swaps, Dozer Blade +5, Flare Shield +25 added
+- PO - Imperialis Militia.cat: Voidjumpers: Stubcarbines, Lascarbines and two pistols cost a flat +10 for the unit (was +1 per model, Lascarbines missing) (Imperatus)
+- 2022 - Imperialis Militia.cat: IM Malcador Heavy Tank: now a squadron of 1 to 3 tanks (185 for the first, +160 each extra) (Imperatus)
+- 2022 - Imperialis Militia.cat: IM Heavy Ordnance Battery: Earthshaker may be swapped for Anvilus battery + Helical array (free) or Manticore launcher with four Storm Eagle missiles (+35) (Imperatus)
+- 2022 - Imperialis Militia.cat: IM Malcador Heavy Tank: leftover Fast category removed (unit type was set to not Fast in v102)
+- 2022 - LI - Solar Auxilia.cat: SA Malcador Heavy Tank, Valdor, Malcador Infernus: leftover Fast category removed (unit type was set to not Fast in v102)
+- 2022 - LI - Solar Auxilia.cat: Carnodon Strike Squadron: Pintle Mounted Multi-Laser free -> +10 (Legacies Solar Auxilia v1.1)
+- 2022 - LI - Solar Auxilia.cat: Destroyer Tank Hunter: missing pintle weapon options added (multi-laser +10, heavy stubber +5, heavy flamer +5) (Legacies Solar Auxilia v1.1)
+- 2022 - Horus Heresy.gst: Rites of War: Fortification ban now enforced for The Day of Revelation, The Eskaton Imperative, The Sagyar Mazan; Allied Detachment ban for Destroyer Company, The Gates of Hel, The Red Marked
+- 2022 - Horus Heresy.gst: Hammerfall Strike Force: missing Limitations text restored (Liber Astartes p.226)
+
+Left alone, for L
+- Solar Auxilia Stormblade, Baneblade, Banehammer, Stormlord, Shadowsword, Stormsword: data has Side armour 13; the GW Solar Auxilia Legacies PDF reads 13/12/12 and Panoptica only raises Front to 14. The Legion versions print Side 13, and the PDF was read through a summariser, so this was not changed.
+- Voidjumpers: "all models must take the same option" is still not enforced, only the cost.
+- Rites: restrictions that only matter during play (must charge, reserves, etc.) have no roster logic and need none. Allegiance-only restrictions were not re-checked.
+- Legacies for Mechanicum and Daemons, and the later GW campaign books, are still not available here.
+
+
+## v110 - Asuryani and Harlequin repair from Liber Antiquia v1.6 (10 Dec 2026)
+
+Script: tools/v110.py with tools/v110lib.py (standalone, idempotent; `python3 v110.py <repo>/`). Built on v109.
+
+The old importer left "!BSC Errors" comments on 47 of the 65 units in PO - Asuryani.cat and PO - Saedath.cat (missing weapons, empty option groups, missing rules). Every one was rebuilt from the Antiquia datasheets; no "!BSC Errors" comments remain in either file. All armoury weapon profiles already existed in Panoptica Library.cat, so the units now link to them. Multi-mode weapons (Aeldari Missile Launcher, Prism Rifle, Prism Cannon, Doomweaver, Reaper Launcher, Lynx Pulsar and so on) are one roster entry carrying each firing mode.
+
+Beyond the listed gaps:
+- Aspect Shrine upgrades (Antiquia p14 to 17) did not exist at all, so the Autarch and Exarchs had no weapons or shrine rules. All nine are now a must-pick-one group on the Autarch and on each Exarch, with costs, granted wargear, weapon swaps and special rules. On Exarchs each shrine carries its per-Detachment limit (Dire Avenger 3, Fire Dragon and Howling Banshee 2, others 1).
+- The eight Phoenix Lords and Eldrad can now be picked as Warlord and show their fixed Warlord Trait.
+- Vaul's Wrath Support Battery: was locked to one Support Weapon with crew charged 50 each. Now 1 to 3 Support Weapons at 50 points with two free Guardian Crew per weapon, as printed.
+- Weapon swaps on repaired units are pick-one groups with the printed weapon selected by default. Units that carry two of a swappable weapon (War Walker, Wraithblades, Wraithlord in-built catapults, Phantom Titan arms) have two slots.
+- "May take any of the following" and "One model in the unit may take a:" groups were capped at one pick for the whole group although each item is separately available. The group cap was removed in PO - Asuryani.cat (16 groups), 2022 - Legiones Astartes.cat (Land Raider Tartaros, Rhino Advancer) and Centura Library.cat (10 units).
+
+Per unit:
+- Farseer: Witch Weapon choice (Witchblade, Witchstaff, Singing Spear +5), Skyrunner upgrade +25 selectable, jetbike removed from the foot Farseer, Adamantium Will (3+)
+- Wraith Guide: Witch Weapon added
+- Eldrad Ulthran: Armour of the Last Runes, Staff of Ulthamar, Adamantium Will (2+) and Warlord: Fate Reader added
+- Guardian Officer Cadre: Skyrunner Officer selectable (20 + 15 per model), 1 to 9 officers in total
+- Seer Council: Witch Weapon choice with Singing Spear +15, Warlock Skyrunners selectable (35 + 15 per model), jetbike removed from foot Warlocks
+- War Walker Squadron: two weapon slots, each a Shuriken Cannon by default and swappable; Aeldari Missile Launcher +10 added
+- Guardian Defenders: Defender Platform: Aeldari Missile Launcher +10 added, Shuriken Cannon selected by default
+- Storm Guardians: Shuriken Pistol and Chainsword on every Storm Guardian; Defender Platform Aeldari Missile Launcher +10; special weapon models start with their weapon
+- Wave Serpent: hull Twin-Linked Shuriken Catapult and turret Gravis Shuriken Cannon selected by default, turret Twin-Linked Aeldari Missile Launcher +10, any-of upgrades no longer limited to one
+- Falcon Squadron: hull Twin-Linked Shuriken Catapult and turret Gravis Shuriken Cannon selected by default, turret Twin-Linked Aeldari Missile Launcher +10, any-of upgrades no longer limited to one
+- Fire Prism Squadron: Turret Mounted Prism Cannon added, hull Twin-Linked Shuriken Catapult added as the default, any-of upgrades no longer limited to one
+- Night Spinner Squadron: Turret Mounted Doomweaver added, hull Twin-Linked Shuriken Catapult added as the default, any-of upgrades no longer limited to one
+- Firestorm Squadron: hull Twin-Linked Shuriken Catapult added as the default, any-of upgrades no longer limited to one
+- Shadow Spectres: Prism Rifle added
+- Shining Spears: Laser Lance added
+- Warp Spiders: Death Spinner added
+- Dark Reapers: Reaper Launcher added
+- Shroud Runners: Mark of Kurnous added; Ghostwalker Matrix and Star Engines can be taken together
+- Vyper Squadron: Aeldari Missile Launcher +10 added; unit upgrades can be combined
+- Nightwing Interceptor Squadron: Holo-Fields added; two Aeldari Missile Launchers +10 option added; Scatter Lasers selected by default
+- Phoenix Bomber Squadron: Strafing Run added; Pulse Laser selected by default
+- Vaul’S Wrath Support Battery: 1 to 3 Support Weapons at 50 points each with two free Guardian Crew per weapon (was fixed at one weapon with paid crew); Relentless (Support Weapon only), Guardian Artillerists and Comm-Bead added
+- Wraithlord Conclave: two Wraith Gauntlets with in-built Shuriken Catapults added; Wraithsword +15 and Aeldari Missile Launcher +10 options added; either in-built catapult can be replaced
+- Wraithseer: Wraithshield added; Aeldari Missile Launcher +10 option added
+- Wraithknight: second Heavy Wraithcannon is now its own slot; Arm Mounted Ghostglaive option added
+- Skathach Wraithknight: two Arm Mounted Deathshroud Cannons added (one swappable); Arm Mounted Ghostglaive option added
+- Vampire Hunter: Twin-Linked Phoenix Missile Launchers, Improved Holo-Fields and Strafing Run added
+- Vampire Raider: Twin-Linked Pulse Lasers +25 swap and Twin-Linked Phoenix Missile Launchers +25 added; Improved Holo-Fields and Strafing Run added
+- Phantom Titan: two Arm Mounted Phantom-Pulsars added as swappable slots; Wraith Glaive and Twin-Linked Gravis Starcannon option added; Wraithbone Core added
+- Revenant Titan: Wraithbone Core added
+- Scorpion: Turret Mounted Twin-Linked Revenant Pulsar added; pintle Aeldari Missile Launcher +10 and Searchlight +5 added
+- Cobra: pintle Aeldari Missile Launcher +10 and Searchlight +5 added
+- Lynx: Centreline Mounted Lynx Pulsar added as the default; Searchlight +5 added
+- Webway Gate: Unit Type, composition (2 Wraithbone Arches), Power Field, Webway Strike and Mysterious Statuary added
+- Holo-Field Defence Line: Unit Type, composition, Holo-Emitter, Multi-Part Fortification and the Sky Lance +25 / Vibro Disruptor +35 option added
+- Avatar Of Khaine: Molten Body and The Wailing Doom added
+- Asurmen: The Sword of Asur, The Bloody Twins and Warlord: Hand of Asuryan added
+- Baharroth: The Shining Blade, Fury of the Tempest, Haywire Grenades, Sun’s Brilliance and Warlord: Cry of the Wind added
+- Drastanta: The Crown of the Seventh Sky, The Celestial Lance, Khaine’s Destrier and Warlord: The Lancer’s Charge added
+- Fuegan: Searsong, The Fire Axe and Warlord: Rhana Dandra added
+- Irillyth: Spear of Starlight added as a weapon (its text was stuck inside Dawn of Twilight); Warlord: Reaper of Souls added
+- Karandras: Arhra’s Bane, Isirmathil & Shadowsting, Scorpion’s Bite and Warlord: The Duellist’s Fury added
+- Maugan Ra: The Maugetar and Warlord: The Reaper’s Gaze added
+- Jain Zar: Terror’s Lament, Jainas Mor, Zhai Morenn and Warlord: Storm of Silence added
+- Troupe Master: Mask of Many Faces added; Haywire Grenades +10 and One Vortex Grenade +25 added; pistol and sword selected by default
+- Shadowseer: Haywire Grenades +10 added; Shuriken Pistol selected by default
+- Death Jester: Shrieker Cannon added as the default weapon; Aeldari Missile Launcher, Fire Pike, Prism Rifle and Reaper Launcher swaps added; Haywire Grenades +10 added
+- Troupe: Lead Player Haywire Grenades +10 added; Harlequin’s Edge moved into the Lead Player’s sword choice; pistol and sword selected by default
+- Voidweaver: Prismatic Cannon +5 added as a swap for the Haywire Cannon
+- Autarch: Aspect Shrine upgrade added (nine shrines with their costs, wargear, weapon swaps and special rules)
+- Aspect Exarchs: Aspect Shrine upgrade added for each Exarch, with the per-Detachment limit on each shrine
+- Wraithblades: two Ghostswords added, each its own slot that can be exchanged for a Forceshield +5 or Ghost Axe +10
+- PO - Asuryani.cat: 16 "any of the following" / "one model may take" groups no longer limited to a single pick
+- skip (already) PO - Saedath.cat: option group limits
+- 2022 - Legiones Astartes.cat: 2 "any of the following" / "one model may take" groups no longer limited to a single pick
+- Centura Library.cat: 10 "any of the following" / "one model may take" groups no longer limited to a single pick
+
+Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged from v109; rerun changes nothing; clean rebuild from v109 is identical; every Wargear and Special Rules bullet on all 65 Antiquia datasheets is now found on its unit.
+
+Not done (not in the data at all before, and not built here):
+- World-Runes (Antiquia p18 onward, the Asuryani equivalent of Rites of War).
+- The three generic Asuryani Warlord Traits (p13), and a Warlord pick on generic characters (Autarch, Farseer, Troupe Master and so on). Only the named characters can be marked as Warlord.
+- Unit Sub-type and characteristic changes from an Aspect Shrine (Dark Reaper gains Heavy, Shining Spear gains +1 Wound) are shown as a note on the shrine, not applied to the profile. An Exarch keeps the Aspect Armour line next to Heavy Aspect Armour.
+- "All models must select the same upgrade" is not enforced. Swap groups on units that had no importer warning were left as they were.
+
+
+## v111 - Asuryani and Saedath wired into army lists, World-Runes, Warlord Traits (10 Dec 2026)
+
+Script: tools/v111.py (uses tools/v110lib.py; standalone, idempotent; `python3 v111.py <repo>/ [Liber-Antiquia_v1.6.txt]`). Built on v110. World-Rune and Warlord Trait text is read straight from the Antiquia text file.
+
+Finding: PO - Asuryani.cat and PO - Saedath.cat held only shared unit definitions. Nothing linked them at the catalogue root and they had no faction entry, so no unit from either file could be added to a roster (section 1 of these notes already listed them as "not done"). Fixed here, following the pattern of the other wired catalogues:
+- PO - Asuryani.cat: 56 units linked at the catalogue root so they can be added to a roster; "Asuryani" faction entry added; 9 Phoenix Lord / Avatar entries moved to the Primarch slot; World-Rune entry with 7 World-Runes (text); Warlord pick and Warlord Traits (3 Asuryani + generic) on Autarch, Farseer and Wraith Guide; Wave Serpent offered as a Dedicated Transport on 10 units
+- PO - Saedath.cat: 7 units linked at the catalogue root; "Saedath" faction entry added; Starweaver offered as the Troupe Dedicated Transport
+- 2022 - Horus Heresy.gst: The Serpent Host World-Rune added to the Rites that forbid Fortification choices
+
+Details:
+- Root links: every unit with a Force Organisation slot. HQ and Troops links also carry the Compulsory HQ / Compulsory Troops categories. Wave Serpent and Starweaver have no slot and are reached through a "Dedicated Transport" group on the units Antiquia allows (Seer Council, Fire Dragons, Striking Scorpions, Howling Banshees, Wraithblades, Wraithguard, Guardian Defenders, Storm Guardians, Dire Avengers, Dark Reapers; Troupe for the Starweaver). Size limits are in the group name, not enforced. With The Crucible of Blood selected, a Falcon appears as a second Dedicated Transport choice.
+- Faction entries "Asuryani" and "Saedath" sit in the Allegiance category, which every force needs two selections in (Loyalist/Traitor plus the faction).
+- World-Rune entry (Rite of War category, optional, one rune): The Serpent Host, The Sword-Wind, Echoes of the Fallen, The Hunter's Moon, The Tears of Lileath, The Shattered Chains, The Crucible of Blood. Effects and Limitations are text, like most Rites. Enforced: Serpent Host forbids Fortifications; Crucible of Blood shows the Falcon transport.
+- Warlord Traits group (same shape as other factions: hidden until the unit is marked Warlord, then one trait required): Falcon's Swiftness, Ambush of Blades, Seer of the Shifting Vector, plus the generic Core traits.
+
+Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged; rerun changes nothing; clean rebuild from v110 is identical. Not load-tested in New Recruit, and this release is the first time these two catalogues can be opened as armies, so they are the ones to test first.
+
+Still not in the data (Antiquia):
+- "Xenos" Allegiance (only Loyalist and Traitor can be picked).
+- World-Rune effects that move units between slots or change limits (Vypers as Troops, Wraithguard as Troops, 0-1 limits lifted, added Warlocks, Guardian Officer retinues and so on) are text only.
+- Saedathii Detachment and the five Grand Performances: Harlequin units go into a normal Allied Detachment; the Detachment rule is shown as text on the Saedath entry.
+- Psychic Disciplines: Runes of Battle, Runes of Fate, Runes of Twilight, Phantasmancy. The Aspects of War Advanced Reaction.
+- 0-1 limits on Autarch, Aspect Exarchs, Wraithseer were not checked.
+
+## v112 - Weapons of Desperation choice on the Command Squad (10 Dec 2026)
+
+Script: tools/v112.py (standalone, idempotent, run after v111.py).
+
+- "Weapons of Desperation" is the swap list for the Blackshields Oath "The Weapons of Desperation" (bolters and bolt pistols exchanged for autoguns, lasguns, shotguns and similar). Every unit shows it only when that Oath is in the force.
+- Legion Command Squad (2022 - Legiones Astartes.cat): the outer "Weapons of Desperation" entry (id 6d7e-a422-7e7d-3138) had no hide rule, so it showed as an empty choice in every Legion army. It now carries the same condition as the list inside it (hidden unless Oath c7be-f327-8718-3dfb is selected).
+- Scan of all catalogues: the other four wrapper entries and every link to the two shared groups already had the condition. Nothing else changed.
+
+Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged; rerun changes nothing; only this one catalogue differs from v111. Not load-tested in New Recruit.
+
+## v113 - Rite of War enforcement (12 Dec 2026)
+
+Script: tools/v113.py (needs tools/fx.py and tools/xt.py; idempotent; run after v112.py).
+
+Method: all 61 Rites of War in the "Rites of War" group of the game system were listed with their Effects and Limitations text next to every modifier in any file that reacts to the Rite (slot moves, hidden units, limits, required units). Most Rites were already fully modelled, including Bolt From Blue Skies (Outrider and Sky-Hunter Squadrons as Troops, added in v97). Gaps found and built:
+
+- Cannot be taken by an Allied Detachment (same pattern as Pride of the Legion): Sky-Hunter Phalanx, Last of the Serrated Sun, Breacher Spearhead, Destroyer Company, Tactica Obliqua, Storm-Lance Tumen.
+- Required models (force shows an error until taken): Rukal Breacher Battalion needs a Dark Emissary; The Covenant of Fire needs a Legion Champion; The Red Marked needs Aeonid Thiel; Destroyer Company needs a Siege Breaker or Moritat; The Iron Without needs a Warsmith, Siege Breaker or Barabas Dantioch.
+- Tactica Obliqua: Loyalist only; at least one Heavy Support Squad; at least one Assault Squad or Despoiler Squad (two Tactical Squads as Compulsory Troops was already enforced).
+- The Iron Without: the single Fast Attack choice limit was only on the Crusade chart; now on the other chart that carries the limit as well.
+- Breacher Spearhead: Veteran Squads and Tactical Support Squads can take "Boarding Shields (Breacher Spearhead)" at +5 points per model (whole squad), shown only with the Rite.
+- Angel's Wrath (Liber Centura change): a Caestus Assault Ram can be taken as a Dedicated Transport wherever a unit can take a Land Raider Proteus Carrier (71 Dedicated Transport groups), shown only with the Rite.
+
+Checked and already enforced by hiding the Rite: Loyalist/Traitor limits on The Iron Without, Rukal Breacher Battalion and The Black Watch; Allied-only on The Black Watch. Liber Ingenium and Liber Imperatus contain no Rites of War.
+
+Still text only (the builder cannot check these, or they are in-game rules): Warlord requirements (for example "must be the Warlord", "Warlord must have a Spatha bike or boarding shield"); deployment and Reserves rules; "more units of X than Y" counts for Rukal Breacher Battalion and Breacher Spearhead; Bolt From Blue Skies bikes for every Independent Character and Movement 16 for Heavy Support and Lords of War beyond the units already hidden; maximum squad size for Tactica Obliqua and The Storm of War Compulsory Troops; shielded Heavy units counting as Compulsory Troops in Breacher Spearhead; the Heavy Sub-type from Breacher Spearhead shields is a note on the upgrade.
+
+Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged; rerun changes nothing. Not load-tested in New Recruit.

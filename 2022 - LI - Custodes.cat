@@ -43,6 +43,7 @@
         <categoryLink id="8dc3-8d38-d807-d501" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="e66d-6558-458f-6eae" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
         <categoryLink id="90af-a3d2-5caf-fb2e" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+        <categoryLink id="24a2-0872-1a3e-3fab" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="608e-6aee-421f-3e30" name="Custodian Shield Captain" hidden="false" collective="false" import="false" targetId="bfaf-d07a-d3a5-c708" type="selectionEntry">
@@ -50,6 +51,7 @@
         <categoryLink id="e312-4038-319f-8798" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="5e05-1cfb-3fab-a389" name="HQ:" hidden="false" targetId="4f85-eb33-30c9-8f51" primary="true"/>
         <categoryLink id="0332-ccb5-ae69-b162" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/>
+        <categoryLink id="6f3a-667c-e1c8-5948" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="9ccf-710a-120d-b858" name="Hetaeron Guard Squad" hidden="false" collective="false" import="false" targetId="76da-acc0-3ffb-6161" type="selectionEntry">
@@ -344,7 +346,7 @@
       <profiles>
         <profile id="981e-5353-dd39-e63a" name="Golden Exemplar" hidden="false" typeId="a0e6-a7b4-d55d-85b8" typeName="Warlord Trait">
           <characteristics>
-            <characteristic name="Text" typeId="c68e-2cda-b67b-baca">Any combat with at least one friendly model within 12" of a Warlord with this Trait, or a combat which includes a Warlord with this Train, gains a bonus of +1 to the number of Wounds caused for the purposes of deciding which side has won the combat during the Assault phase. In addition, while engaged in a Challenge a Warlord with this Trait adds a bonus of +1 to their Attacks and Initiative Characteristics.
+            <characteristic name="Text" typeId="c68e-2cda-b67b-baca">Any combat with at least one friendly model within 12" of a Warlord with this Trait, or a combat which includes a Warlord with this Trait, gains a bonus of +1 to the number of Wounds caused for the purposes of deciding which side has won the combat during the Assault phase. In addition, while engaged in a Challenge a Warlord with this Trait adds a bonus of +1 to their Attacks and Initiative Characteristics.
 Furthermore, the first Reaction made in each Game Turn by this Warlord and any unit he has joined does not use up a point of the Controlling Player’s Reaction Allotment.</characteristic>
           </characteristics>
         </profile>
@@ -853,6 +855,29 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any u
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                 </selectionEntry>
+<selectionEntry id="1e3d-5a30-e43b-e91c" name="Magisterium Vexilla &amp; Paragon Blade" hidden="false" collective="false" import="true" type="model">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8adb-b989-d37a-fd81" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="f814-fe0d-d06d-2631" name="Paragon Blade" hidden="false" collective="false" import="true" targetId="2ab9-0e45-405e-056b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="423f-e860-24e4-3be6" type="min"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f5d5-ccdf-d744-34ae" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="9f42-3a72-b644-ada2" name="Magisterium Vexilla" hidden="false" collective="false" import="true" targetId="3ac5-b28c-104a-9de5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bd48-83f1-5806-1910" type="max"/>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6029-2176-356b-32d0" type="min"/>
+                        <constraint field="selections" scope="76da-acc0-3ffb-6161" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="b945-87f8-3fef-14f4" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </selectionEntry>
                 <selectionEntry type="upgrade" import="true" name="Paragon Blade and Vexilla" hidden="false" id="84f1-2c94-c533-fa0f">
                   <entryLinks>
                     <entryLink import="true" name="Magisterium Vexilla" hidden="false" id="1094-febd-fae9-494f" collective="false" targetId="3ac5-b28c-104a-9de5" type="selectionEntry">
@@ -955,7 +980,22 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any u
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="2bde-1635-a6df-55cb" name="Liber Imperatus: Any model in the unit may exchange their Paragon Blade for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="edab-c24f-44d2-4484" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="d993-8015-7b12-ffe8" name="Paragon Glaive" hidden="false" collective="false" import="true" targetId="a9fc-4298-7b35-8ef4" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="49b1-e752-39cb-5da3" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="567f-5f60-7b1c-a200" name="Praesidium Shield" hidden="false" collective="false" import="true" targetId="6f59-3dda-0590-37c7" type="selectionEntry">
               <modifiers>
@@ -1026,6 +1066,18 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any u
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
       </costs>
       <comment>Updated to Imperatus</comment>
+      <infoLinks>
+        <infoLink id="b255-63b3-ffa2-8f9b" name="Legio Custodes" hidden="false" targetId="6998-b328-c080-5341" type="rule"/>
+        <infoLink id="6a2f-e291-ea82-b721" name="Chosen Warriors" hidden="false" targetId="13d1-9270-6539-08ed" type="rule"/>
+        <infoLink id="32ef-d7b1-97db-4633" name="Relentless" hidden="false" targetId="7adf-ac9a-5035-522d" type="rule"/>
+        <infoLink id="1707-8f38-0f90-c0ca" name="Stubborn" hidden="false" targetId="7989-1f2c-a43d-82ae" type="rule"/>
+        <infoLink id="7a32-d322-6f1a-6705" name="Loyalist" hidden="false" targetId="d1de-a45d-2b9b-c878" type="rule"/>
+        <infoLink id="347e-c1dd-3140-dca6" name="Bulky (X)" hidden="false" targetId="676c-7b75-4b6f-9405" type="rule">
+          <modifiers>
+            <modifier type="set" field="name" value="Bulky (3)"/>
+          </modifiers>
+        </infoLink>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="258c-214d-bc9d-35e1" name="Aquilon Terminator Squad" publicationId="15a4-fc68-502d-48a9" page="23" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
@@ -1656,7 +1708,7 @@ Furthermore, the first Reaction made in each Game Turn by this Warlord and any u
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e9a1-52df-86a4-ab21" includeChildSelections="false"/>
                       </constraints>
                     </entryLink>
-                    <entryLink import="true" name="Sentinel Warblade" hidden="false" id="3cd5-a6e8-8825-61bc" type="selectionEntry" targetId="6909-d6c6-8d05-0e57">
+                    <entryLink import="true" name="Paragon Blade" hidden="false" id="3cd5-a6e8-8825-61bc" type="selectionEntry" targetId="2ab9-0e45-405e-056b">
                       <constraints>
                         <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="32b5-46f5-8c0b-6945" includeChildSelections="false"/>
                         <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8b83-a30-ac3c-c8b7" includeChildSelections="false"/>
@@ -3307,9 +3359,9 @@ the Front Armour during the same Phase.�</characteristic>
             <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="451d-faf2-9efc-aec4" type="min"/>
           </constraints>
           <selectionEntries>
-            <selectionEntry id="9554-470a-c5f6-d84c" name="Turret Mounted Illastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade">
+            <selectionEntry id="9554-470a-c5f6-d84c" name="Turret Mounted Iliastus Accelerator Cannon" hidden="false" collective="false" import="true" type="upgrade">
               <profiles>
-                <profile id="ae2f-6efc-fef0-2771" name="Illastus Accelerator Cannon" publicationId="15a4-fc68-502d-48a9" page="140" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
+                <profile id="ae2f-6efc-fef0-2771" name="Iliastus Accelerator Cannon" publicationId="15a4-fc68-502d-48a9" page="140" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
                   <characteristics>
                     <characteristic name="Range" typeId="95ba-cda7-b831-6066">48&quot;</characteristic>
                     <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">8</characteristic>

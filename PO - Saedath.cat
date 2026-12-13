@@ -1,7 +1,7 @@
 <?xml version="1.0" encoding="UTF-8" standalone="yes"?>
 <catalogue xmlns="http://www.battlescribe.net/schema/catalogueSchema" library="false" id="bd2b-c57-2ddd-4b7c" name="[Antiquia] Saedath" gameSystemId="66e4-4610-1d0e-3c25" gameSystemRevision="2001" revision="1" battleScribeVersion="2.03" type="catalogue">
   <sharedSelectionEntries>
-    <selectionEntry name="Troupe Master" type="unit" id="f0cf-4f35-42db-b967" page="114" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Troupe Master" type="unit" id="f0cf-4f35-42db-b967" page="114" publicationId="a368-64f0-10c7-c49d"><!--v110:Troupe Master-->
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="e854-5ebd-434f-af02"/>
         <categoryLink targetId="4f85-eb33-30c9-8f51" primary="true" id="6fb1-130a-485f-9012" name="HQ"/>
@@ -52,9 +52,9 @@
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a5c8-0956-44e6-a9fe"/>
               </constraints>
             </entryLink>
-          </entryLinks>
+          <entryLink name="The Mask of Many Faces" hidden="false" type="selectionEntry" targetId="8c01-e73c-4955-97b7" id="1fd8-da5a-bcbd-e66e"><modifiers><modifier type="set" field="name" value="Mask of Many Faces"/></modifiers><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="400b-3dbf-7089-9819"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="42ec-c0dd-d229-fd58"/></constraints></entryLink></entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="The Troupe Master may exchange their Shuriken Pistol for one of the following:" id="57aa-dbb8-460a-807b">
+            <selectionEntryGroup defaultSelectionEntryId="6cd4-12b3-4315-8bf2" name="The Troupe Master may exchange their Shuriken Pistol for one of the following:" id="57aa-dbb8-460a-807b"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="1735-a19f-6525-a914"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1b76-6fed-2ca2-3a4c"/></constraints>
               <entryLinks>
                 <entryLink name="Shuriken Pistol" hidden="false" type="selectionEntry" targetId="4608-8ef9-46c8-b15b" id="6cd4-12b3-4315-8bf2">
                   <constraints>
@@ -78,11 +78,9 @@
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e70a-2a1c-4d29-aa4c"/>
-              </constraints>
+              
             </selectionEntryGroup>
-            <selectionEntryGroup name="The Troupe Master may exchange their Power Sword for one of the following:" id="9c3a-ab4d-4c2f-9950">
+            <selectionEntryGroup defaultSelectionEntryId="01aa-8c6c-4472-bb5a" name="The Troupe Master may exchange their Power Sword for one of the following:" id="9c3a-ab4d-4c2f-9950"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b0f2-156d-5329-215f"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5fc2-d5ed-751d-c477"/></constraints>
               <entryLinks>
                 <entryLink name="Power Sword" hidden="false" type="selectionEntry" targetId="0738-277d-4fdc-b7c5" id="01aa-8c6c-4472-bb5a">
                   <constraints>
@@ -122,20 +120,11 @@
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="040c-94eb-4c36-9007"/>
-              </constraints>
+              
             </selectionEntryGroup>
             <selectionEntryGroup name="The Troupe Master may select any of the following:" id="1fc1-59a0-49ba-8e4a">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c9b2-0885-4ae9-940b"/>
-              </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Haywire Grenades
-	 Checked under Haywire Grenades
-Could not find wargear One Vortex Grenade
-	 Checked under One Vortex Grenade</comment>
-            </selectionEntryGroup>
+              
+            <entryLinks><entryLink name="Haywire Grenade" hidden="false" type="selectionEntry" targetId="9eab-36bd-453e-b49d" id="fc5d-6a89-8591-ad90"><modifiers><modifier type="set" field="name" value="Haywire Grenades"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f376-4237-9ddb-a7f3"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/></costs></entryLink><entryLink name="Vortex Grenade" hidden="false" type="selectionEntry" targetId="e06b-19f0-4465-a328" id="438e-ac03-857e-a2a6"><modifiers><modifier type="set" field="name" value="One Vortex Grenade"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e938-17ed-159e-4e01"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/></costs></entryLink></entryLinks></selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="38bf-b9f4-4b5e-8c7f" name="Infantry" primary="false"/>
@@ -143,11 +132,6 @@ Could not find wargear One Vortex Grenade
             <categoryLink targetId="59a4-7b61-600a-c457" id="7de6-f17a-46b4-97d6" name="Skirmish" primary="false"/>
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="fe26-3fd4-4943-acca" name="Character" primary="false"/>
           </categoryLinks>
-          <comment>!BSC Errors from 20240406-1603
-Could not find wargear Mask of Many Faces
-	 Checked under Mask of Many Faces
-Could not find wargear in The Troupe Master may select any of the following:
-Could not find wargear in The Troupe Master may select any of the following:</comment>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
@@ -171,7 +155,7 @@ Could not find wargear in The Troupe Master may select any of the following:</co
       </infoLinks>
       
     </selectionEntry>
-    <selectionEntry name="Shadowseer" type="unit" id="b139-833d-4e60-bf19" page="118" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Shadowseer" type="unit" id="b139-833d-4e60-bf19" page="118" publicationId="a368-64f0-10c7-c49d"><!--v110:Shadowseer-->
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="24b4-26de-4323-bfad"/>
         <categoryLink targetId="7aee-565f-b0ae-294e" primary="true" id="884a-23ff-4e05-9be1" name="Elites"/>
@@ -230,7 +214,7 @@ Could not find wargear in The Troupe Master may select any of the following:</co
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="A Shadowseer may exchange their Shuriken Pistol for the following:" id="3227-08c8-4b79-806b">
+            <selectionEntryGroup defaultSelectionEntryId="3f08-912c-4bf3-9458" name="A Shadowseer may exchange their Shuriken Pistol for the following:" id="3227-08c8-4b79-806b"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="0a83-c742-d27e-c792"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="0070-fe3c-d9c1-fab0"/></constraints>
               <entryLinks>
                 <entryLink name="Shuriken Pistol" hidden="false" type="selectionEntry" targetId="4608-8ef9-46c8-b15b" id="3f08-912c-4bf3-9458">
                   <constraints>
@@ -246,18 +230,13 @@ Could not find wargear in The Troupe Master may select any of the following:</co
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a378-bea1-4f37-b162"/>
-              </constraints>
+              
             </selectionEntryGroup>
             <selectionEntryGroup name="A Shadowseer may take the following:" id="ef24-2bb1-48eb-9bc5">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cb47-2c6b-45d0-992b"/>
               </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Haywire Grenades
-	 Checked under Haywire Grenades</comment>
-            </selectionEntryGroup>
+            <entryLinks><entryLink name="Haywire Grenade" hidden="false" type="selectionEntry" targetId="9eab-36bd-453e-b49d" id="5fdf-7ca9-ade1-4645"><modifiers><modifier type="set" field="name" value="Haywire Grenades"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="33a5-55ed-f805-de06"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/></costs></entryLink></entryLinks></selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="a43a-ad9a-49ae-a7b0" name="Infantry" primary="false"/>
@@ -266,8 +245,6 @@ Could not find wargear Haywire Grenades
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="f699-78ab-4c0c-9ba7" name="Character" primary="false"/>
             <categoryLink targetId="6e0c-29ba-a445-8321" id="51db-9e8f-4164-a883" name="Psyker" primary="false"/>
           </categoryLinks>
-          <comment>!BSC Errors from 20240406-1603
-Could not find wargear in A Shadowseer may take the following:</comment>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
@@ -280,7 +257,7 @@ Could not find wargear in A Shadowseer may take the following:</comment>
       </infoLinks>
       
     </selectionEntry>
-    <selectionEntry name="Death Jester" type="unit" id="e26c-73c8-46d2-a456" page="119" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Death Jester" type="unit" id="e26c-73c8-46d2-a456" page="119" publicationId="a368-64f0-10c7-c49d"><!--v110:Death Jester-->
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="b8ab-7388-42b9-b262"/>
         <categoryLink targetId="7aee-565f-b0ae-294e" primary="true" id="d890-73a1-465c-8216" name="Elites"/>
@@ -333,7 +310,7 @@ Could not find wargear in A Shadowseer may take the following:</comment>
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="A Death Jester exchange their Shrieker Cannon for one of the following:" id="fccb-3473-4c6c-a444">
+            <selectionEntryGroup defaultSelectionEntryId="84f7-8f1f-6fe4-c7f3" name="A Death Jester exchange their Shrieker Cannon for one of the following:" id="fccb-3473-4c6c-a444"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3b6b-30e1-0029-11d1"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="73b3-810a-5b61-2082"/></constraints>
               <entryLinks>
                 <entryLink name="Bright Lance" hidden="false" type="selectionEntry" targetId="b339-f2cd-40fc-962f" id="6e10-c75b-44f8-8aa3">
                   <constraints>
@@ -365,30 +342,14 @@ Could not find wargear in A Shadowseer may take the following:</comment>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d709-f4f2-4b80-a7ff"/>
                   </constraints>
                 </entryLink>
-              </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="eea4-c1a5-4029-ac03"/>
-              </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Shrieker Cannon
-	 Checked under Shrieker Cannon
-Could not find wargear Aeldari Missile Launcher (with Sunburst, Starshot, and Starhawk Missiles)
-	 Checked under Aeldari Missile Launcher (with Sunburst, Starshot, and Starhawk Missiles)
-Could not find wargear Fire Pike
-	 Checked under Fire Pike
-Could not find wargear Prism Rifle
-	 Checked under Prism Rifle
-Could not find wargear Reaper Launcher (with Starswarm, Starshot, and Starhawk Missiles)
-	 Checked under Reaper Launcher (with Starswarm, Starshot, and Starhawk Missiles)</comment>
-            </selectionEntryGroup>
+              <entryLink name="Firepike" hidden="false" type="selectionEntry" targetId="223c-f5f0-4fb9-a0d2" id="0242-551e-e95f-6bbe"><modifiers><modifier type="set" field="name" value="Fire Pike"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b8db-cef1-50b8-9ff7"/></constraints></entryLink></entryLinks>
+              
+            <selectionEntries><selectionEntry name="Shrieker Cannon" type="upgrade" hidden="false" id="84f7-8f1f-6fe4-c7f3"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3687-d2c2-a2ad-cfdd"/></constraints><entryLinks><entryLink name="Shrieker Cannon - Shuriken Volley" hidden="false" type="selectionEntry" targetId="223c-1d75-4ba1-916b" id="6c1d-efda-95b4-bd8b"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a9c7-5caf-1a79-ae18"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9263-0f7f-1737-2fb6"/></constraints></entryLink><entryLink name="Shrieker Cannon - Shrieker Fusillade" hidden="false" type="selectionEntry" targetId="cbc4-0505-4b25-b0f6" id="71e1-34d8-0ab2-cc36"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="afe4-2aa5-e4f0-d064"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="587f-8de1-ea48-f4c3"/></constraints></entryLink></entryLinks></selectionEntry><selectionEntry name="Aeldari Missile Launcher (with Sunburst, Starshot, and Starhawk Missiles)" type="upgrade" hidden="false" id="2e99-fa02-5823-1047"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="8279-7399-e20e-50b7"/></constraints><entryLinks><entryLink name="Aeldari Missile Launcher - Sunburst" hidden="false" type="selectionEntry" targetId="b889-584d-45c2-9d4a" id="3b17-2640-b065-4c1f"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="9a20-4d31-4b8a-9003"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="bc69-51ea-067d-f30c"/></constraints></entryLink><entryLink name="Aeldari Missile Launcher - Starshot" hidden="false" type="selectionEntry" targetId="aa23-3bd9-484e-ae22" id="8e06-9e0a-dc41-b632"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e615-39e9-730c-b158"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="74ed-6c4a-3ecc-56f8"/></constraints></entryLink><entryLink name="Aeldari Missile Launcher - Starhawk" hidden="false" type="selectionEntry" targetId="859a-f20a-4027-a801" id="1376-4fb0-e6d7-30fc"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a0de-30d7-59ef-c33a"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1e08-9431-4b12-bc0c"/></constraints></entryLink></entryLinks></selectionEntry><selectionEntry name="Prism Rifle" type="upgrade" hidden="false" id="b5dd-9cf9-b9f1-953e"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="4c88-7e62-6001-5ea1"/></constraints><entryLinks><entryLink name="Prism Rifle - Dispersed" hidden="false" type="selectionEntry" targetId="539f-34f6-402e-9469" id="e660-0faf-36e8-2a49"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="3440-4fde-310a-e698"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2de2-ebd3-097b-8e11"/></constraints></entryLink><entryLink name="Prism Rifle - Focused" hidden="false" type="selectionEntry" targetId="95e3-59dd-4f8c-9d3c" id="bf03-90c8-f58f-8199"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="2ec6-0e7a-2c76-6c9d"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="42b1-d8f5-fefd-65fb"/></constraints></entryLink></entryLinks></selectionEntry><selectionEntry name="Reaper Launcher (with Starswarm, Starshot, and Starhawk Missiles)" type="upgrade" hidden="false" id="df36-ba29-48bd-0042"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="6982-b8fc-f716-ffa6"/></constraints><entryLinks><entryLink name="Reaper Missile Launcher - Starswarm" hidden="false" type="selectionEntry" targetId="72ed-f279-4a15-bb70" id="aaac-debb-6912-d391"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="671a-e070-2b6d-415d"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5cb5-e966-93b9-2cd8"/></constraints></entryLink><entryLink name="Reaper Missile Launcher - Starshot" hidden="false" type="selectionEntry" targetId="0d21-6747-4c00-84c2" id="c0a2-653a-a9a9-1f38"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="169d-211d-eb0c-930c"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2064-9fc3-979b-22be"/></constraints></entryLink><entryLink name="Reaper Missile Launcher - Starhawk" hidden="false" type="selectionEntry" targetId="14a6-3782-4b99-844e" id="1d5a-8488-73e4-73de"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="680a-b49f-127c-c23f"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="75a7-5031-9ef0-1d75"/></constraints></entryLink></entryLinks></selectionEntry></selectionEntries></selectionEntryGroup>
             <selectionEntryGroup name="A Death Jester may take the following:" id="393c-b1e6-4be7-87c5">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="9db5-c890-40b9-8ed1"/>
               </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Haywire Grenades
-	 Checked under Haywire Grenades</comment>
-            </selectionEntryGroup>
+            <entryLinks><entryLink name="Haywire Grenade" hidden="false" type="selectionEntry" targetId="9eab-36bd-453e-b49d" id="28ed-2726-107c-1ec4"><modifiers><modifier type="set" field="name" value="Haywire Grenades"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="ec8a-811a-71bc-6222"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/></costs></entryLink></entryLinks></selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="ad8b-92d5-4229-820b" name="Infantry" primary="false"/>
@@ -396,13 +357,6 @@ Could not find wargear Haywire Grenades
             <categoryLink targetId="59a4-7b61-600a-c457" id="4c65-75a5-4359-96af" name="Skirmish" primary="false"/>
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="a56b-4d15-49f3-b2d6" name="Character" primary="false"/>
           </categoryLinks>
-          <comment>!BSC Errors from 20240406-1603
-Could not find wargear in A Death Jester exchange their Shrieker Cannon for one of the following:
-Could not find wargear in A Death Jester exchange their Shrieker Cannon for one of the following:
-Could not find wargear in A Death Jester exchange their Shrieker Cannon for one of the following:
-Could not find wargear in A Death Jester exchange their Shrieker Cannon for one of the following:
-Could not find wargear in A Death Jester exchange their Shrieker Cannon for one of the following:
-Could not find wargear in A Death Jester may take the following:</comment>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
@@ -541,7 +495,7 @@ Could not find wargear in A Death Jester may take the following:</comment>
       </infoLinks>
       
     </selectionEntry>
-    <selectionEntry name="Troupe" type="unit" id="3d96-f4c2-4c4c-a467" page="124" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Troupe" type="unit" id="3d96-f4c2-4c4c-a467" page="124" publicationId="a368-64f0-10c7-c49d"><!--v110:Troupe-->
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="1f0a-4e20-4d34-b292"/>
         <categoryLink targetId="9b5d-fac7-799b-d7e7" primary="true" id="b40b-a32b-4eeb-a1dd" name="Troops"/>
@@ -593,7 +547,7 @@ Could not find wargear in A Death Jester may take the following:</comment>
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Any model in the unit may exchange their Shuriken Pistol for one of the following:" id="0cc3-8d67-49c8-bd72">
+            <selectionEntryGroup defaultSelectionEntryId="4b3d-6529-4337-adb9" name="Any model in the unit may exchange their Shuriken Pistol for one of the following:" id="0cc3-8d67-49c8-bd72"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="722f-fc17-43af-6920"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f5c6-9e68-be82-dd83"/></constraints>
               <entryLinks>
                 <entryLink name="Shuriken Pistol" hidden="false" type="selectionEntry" targetId="4608-8ef9-46c8-b15b" id="4b3d-6529-4337-adb9">
                   <constraints>
@@ -617,11 +571,9 @@ Could not find wargear in A Death Jester may take the following:</comment>
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="11f9-c9d1-4130-af40"/>
-              </constraints>
+              
             </selectionEntryGroup>
-            <selectionEntryGroup name="Any model in the unit may exchange their Power Sword for one of the following:" id="f341-ee8e-40bb-8c17">
+            <selectionEntryGroup defaultSelectionEntryId="3031-2675-41b1-94d2" name="Any model in the unit may exchange their Power Sword for one of the following:" id="f341-ee8e-40bb-8c17"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e299-3473-61cd-cd26"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c8df-ae02-c360-9038"/></constraints>
               <entryLinks>
                 <entryLink name="Power Sword" hidden="false" type="selectionEntry" targetId="0738-277d-4fdc-b7c5" id="3031-2675-41b1-94d2">
                   <constraints>
@@ -653,9 +605,7 @@ Could not find wargear in A Death Jester may take the following:</comment>
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="e308-fbcf-446e-978e"/>
-              </constraints>
+              
             </selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
@@ -710,7 +660,7 @@ Could not find wargear in A Death Jester may take the following:</comment>
             </entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Any model in the unit may exchange their Shuriken Pistol for one of the following:" id="5e96-f882-4498-905d">
+            <selectionEntryGroup defaultSelectionEntryId="33ba-71c3-424b-afdf" name="Any model in the unit may exchange their Shuriken Pistol for one of the following:" id="5e96-f882-4498-905d"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="01c1-533c-aa01-43e3"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3896-7ccf-caf7-caed"/></constraints>
               <entryLinks>
                 <entryLink name="Shuriken Pistol" hidden="false" type="selectionEntry" targetId="4608-8ef9-46c8-b15b" id="33ba-71c3-424b-afdf">
                   <constraints>
@@ -734,11 +684,9 @@ Could not find wargear in A Death Jester may take the following:</comment>
                   </constraints>
                 </entryLink>
               </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="5a68-bfb0-4e4d-bf07"/>
-              </constraints>
+              
             </selectionEntryGroup>
-            <selectionEntryGroup name="Any model in the unit may exchange their Power Sword for one of the following:" id="3646-67e3-43d8-abb9">
+            <selectionEntryGroup defaultSelectionEntryId="34ea-0fae-4e0b-982e" name="Any model in the unit may exchange their Power Sword for one of the following:" id="3646-67e3-43d8-abb9"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="a09e-af53-0c15-36e3"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="a7e9-abc6-76a3-f552"/></constraints>
               <entryLinks>
                 <entryLink name="Power Sword" hidden="false" type="selectionEntry" targetId="0738-277d-4fdc-b7c5" id="34ea-0fae-4e0b-982e">
                   <constraints>
@@ -769,34 +717,22 @@ Could not find wargear in A Death Jester may take the following:</comment>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="854b-39d5-4bd0-858e"/>
                   </constraints>
                 </entryLink>
-              </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="18c5-d89f-4f26-b33d"/>
-              </constraints>
-            </selectionEntryGroup>
-            <selectionEntryGroup name="The Lead Player may exchange their Power Sword for one of the following:" id="e66a-b0dd-4866-9ffe">
-              <entryLinks>
-                <entryLink name="Harlequin’s Edge" hidden="false" type="selectionEntry" targetId="aa5b-53dc-4ba6-8d38" id="7107-fdb3-4b4f-921b">
+              <entryLink name="Harlequin’s Edge" hidden="false" type="selectionEntry" targetId="aa5b-53dc-4ba6-8d38" id="7107-fdb3-4b4f-921b">
                   <costs>
                     <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
                   </costs>
                   <constraints>
                     <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="c1b8-7d9b-4d31-a69c"/>
                   </constraints>
-                </entryLink>
-              </entryLinks>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d955-f05b-454f-ad3a"/>
-              </constraints>
+                </entryLink></entryLinks>
+              
             </selectionEntryGroup>
+            
             <selectionEntryGroup name="The Lead Player may select:" id="f503-f611-42e0-8eea">
               <constraints>
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fee3-55c6-4efb-9d83"/>
               </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Haywire Grenades
-	 Checked under Haywire Grenades</comment>
-            </selectionEntryGroup>
+            <entryLinks><entryLink name="Haywire Grenade" hidden="false" type="selectionEntry" targetId="9eab-36bd-453e-b49d" id="270c-08f1-f945-7473"><modifiers><modifier type="set" field="name" value="Haywire Grenades"/></modifiers><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b87a-1c57-2d95-69e5"/></constraints><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/></costs></entryLink></entryLinks></selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
             <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="88d7-ab74-480e-8afe" name="Infantry" primary="false"/>
@@ -804,8 +740,6 @@ Could not find wargear Haywire Grenades
             <categoryLink targetId="59a4-7b61-600a-c457" id="309d-0b7d-4d73-bfbc" name="Skirmish" primary="false"/>
             <categoryLink targetId="f75a-d5c1-59ba-5c5a" id="ed2d-6c60-4334-87e1" name="Character" primary="false"/>
           </categoryLinks>
-          <comment>!BSC Errors from 20240406-1603
-Could not find wargear in The Lead Player may select:</comment>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
@@ -816,9 +750,7 @@ Could not find wargear in The Lead Player may select:</comment>
         </infoLink>
         <infoLink name="Chosen Warriors" hidden="false" type="rule" targetId="13d1-9270-6539-08ed" id="3826-18db-477d-879a"/>
       </infoLinks>
-      <comment>!BSC Errors from 20240406-1603
-Power Sword is in two option lists for Lead Player, you will need to combine them by hand.</comment>
-    </selectionEntry>
+    <selectionEntryGroups><selectionEntryGroup id="865c-bdef-b4c0-eee8" name="Dedicated Transport (Troupe of no more than six models)" hidden="false" collective="false" import="true"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d770-e6fb-f453-396a"/></constraints><entryLinks><entryLink id="a98e-5538-f758-0283" name="Starweaver" hidden="false" collective="false" import="true" targetId="5698-f326-4032-b58d" type="selectionEntry"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="fde7-fad7-9d8b-08ca"/></constraints></entryLink></entryLinks></selectionEntryGroup></selectionEntryGroups></selectionEntry>
     <selectionEntry name="Starweaver" type="unit" id="5698-f326-4032-b58d" page="125" publicationId="a368-64f0-10c7-c49d">
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="f29e-5b9f-4714-ba5e"/>
@@ -1069,7 +1001,7 @@ Power Sword is in two option lists for Lead Player, you will need to combine the
         <infoLink name="Deep Strike" hidden="false" type="rule" targetId="f1e1-986f-c783-ca9e" id="e3f6-b441-4558-ae27"/>
       </infoLinks>
     </selectionEntry>
-    <selectionEntry name="Voidweaver" type="unit" id="c813-68bb-40e1-8053" page="132" publicationId="a368-64f0-10c7-c49d">
+    <selectionEntry name="Voidweaver" type="unit" id="c813-68bb-40e1-8053" page="132" publicationId="a368-64f0-10c7-c49d"><!--v110:Voidweaver-->
       <categoryLinks>
         <categoryLink targetId="36c3-e85e-97cc-c503" name="Unit:" primary="false" id="08d1-f71d-43b0-ae86"/>
         <categoryLink targetId="7031-469a-1aeb-eab0" primary="true" id="2042-2968-46b2-96cc" name="Heavy Support"/>
@@ -1101,12 +1033,7 @@ Power Sword is in two option lists for Lead Player, you will need to combine the
             <constraint type="max" value="3" field="selections" scope="parent" shared="true" id="51b0-57aa-4733-974d"/>
           </constraints>
           <entryLinks>
-            <entryLink name="Haywire Cannon" hidden="false" type="selectionEntry" targetId="5ebf-2dab-4f50-8cc4" id="f780-a65a-4e23-bdce">
-              <constraints>
-                <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="88c5-34c0-4df5-8d10"/>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2078-47f1-43ff-b21a"/>
-              </constraints>
-            </entryLink>
+            
             <entryLink name="Starweaver Skimmer" hidden="false" type="selectionEntry" targetId="6545-8eeb-4a07-962a" id="ee4a-f107-49ad-a115">
               <constraints>
                 <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="e856-9454-4063-b2f5"/>
@@ -1134,14 +1061,9 @@ Power Sword is in two option lists for Lead Player, you will need to combine the
             <entryLink id="e30c-d9ee-388e-9ecb" name="Mirage Launchers" hidden="false" collective="false" import="true" targetId="f35d-7ef9-444a-80bd" type="selectionEntry"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="81ed-4941-c8fb-8cad" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="404d-e229-21f9-a655" type="max"/></constraints></entryLink>
           </entryLinks>
           <selectionEntryGroups>
-            <selectionEntryGroup name="Any model in the unit may replace their Haywire Cannon with the following:" id="88c6-e999-4a5d-9563">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="2fe9-72f3-42b5-a935"/>
-              </constraints>
-              <comment>!BSC Errors from 20240406-1603
-Could not find wargear Prismatic Cannon
-	 Checked under Prismatic Cannon</comment>
-            </selectionEntryGroup>
+            <selectionEntryGroup defaultSelectionEntryId="df05-3b84-2996-5b53" name="Any model in the unit may replace their Haywire Cannon with the following:" id="88c6-e999-4a5d-9563"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="cd3e-bb5f-77c3-8362"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="cdfa-56c9-a0cf-302a"/></constraints>
+              
+            <entryLinks><entryLink name="Haywire Cannon" hidden="false" type="selectionEntry" targetId="5ebf-2dab-4f50-8cc4" id="df05-3b84-2996-5b53"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="1a6b-b912-5ead-4ce0"/></constraints></entryLink></entryLinks><selectionEntries><selectionEntry name="Prismatic Cannon" type="upgrade" hidden="false" id="f5ce-5110-bb8c-da69"><constraints><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3375-073a-1c0e-ccbb"/></constraints><entryLinks><entryLink name="Prismatic Cannon - Dispersed" hidden="false" type="selectionEntry" targetId="01e0-245e-46c9-86e7" id="4795-f8f5-79b8-ba73"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="b063-67bb-10b2-864b"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="861d-6c31-be9a-a2a8"/></constraints></entryLink><entryLink name="Prismatic Cannon - Focused" hidden="false" type="selectionEntry" targetId="9453-b3a6-48ee-98fe" id="5df6-990b-3b23-c008"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="fa64-adf9-a700-8efe"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="f1c2-668a-80fd-f659"/></constraints></entryLink><entryLink name="Prismatic Cannon - Lance" hidden="false" type="selectionEntry" targetId="b3e4-8cab-42d4-9df4" id="ccbf-30b4-d03f-cbe4"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="34f8-391b-aeab-b9a8"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="b782-995e-f968-ded6"/></constraints></entryLink></entryLinks><costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/></costs></selectionEntry></selectionEntries></selectionEntryGroup>
           </selectionEntryGroups>
           <categoryLinks>
             <categoryLink targetId="4303-1348-cce4-9501" id="fb81-6204-4eeb-99ac" name="Antigrav" primary="false"/>
@@ -1152,8 +1074,6 @@ Could not find wargear Prismatic Cannon
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="90"/>
           </costs>
-          <comment>!BSC Errors from 20240406-1603
-Could not find wargear in Any model in the unit may replace their Haywire Cannon with the following:</comment>
         </selectionEntry>
       </selectionEntries>
       <infoLinks>
@@ -1187,4 +1107,15 @@ Could not find wargear in Any model in the unit may replace their Haywire Cannon
   <catalogueLinks>
     <catalogueLink id="5f24-4626-0547-71c3" name="Panoptica Library" targetId="69b7-3f60-9f7f-8ce5" type="catalogue" importRootEntries="true"/>
   </catalogueLinks>
+  <!--v111-->
+  <selectionEntries><selectionEntry id="f90c-0d4f-b8fc-4a72" name="Saedath" hidden="false" collective="false" import="true" type="upgrade" publicationId="a368-64f0-10c7-c49d"><constraints><constraint type="min" value="1" field="selections" scope="parent" shared="true" id="f8b2-81ae-e5f4-774c"/><constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3e24-3337-18ce-cd54"/></constraints><rules><rule name="Saedathii Detachment" id="4243-c95f-ad9e-b3b5" hidden="false" page="107" publicationId="a368-64f0-10c7-c49d"><description>Instead of taking an Allied Detachment as normal, in order to select models of the Saedath Sub-faction, you must instead select a Saedathii Detachment. A Saedathii Detachment entirely replaces an Allied Detachment, though is counted as an Allied Detachment for the purposes of all Special Rules, Limitations, and Gameplay Interactions, including the Allies Matrix. A Detachment with the Saedath Sub-faction may not be taken as a Primary Detachment. No more than one Allied Detachment may be replaced in this manner by a Saedathii Detachment, if you are using a Force Organisation Chart which permits more than one Allied Detachment. You may also use a Saedathii Detachment in a game using the Zone Mortalis Game Mode - in this case, the Saedathii Detachment replaces the Zone Mortalis Engagement Force Organisation Chart - though you must still follow the normal rules on unit selection, such as not being permitted to select units with the Antigrav Unit Sub-type. It is important to note that this may prevent you from selecting some Grand Performances. When selecting a Saedathii Detachment, instead of using a Force Organisation chart of any kind, you must instead first select a Grand Performance. Each Grand Performance will present a unique set of Special Rules which provide objectives the player can complete to score additional Victory Points, as well as outlining units you are permitted to select as part of the Detachment. (Grand Performances are not built into this data: select the units by hand.)</description></rule></rules><categoryLinks><categoryLink id="7fb0-0128-ff23-5822" name="Allegiance:" hidden="false" targetId="e90d-e5a8-f42d-da84" primary="true"/></categoryLinks></selectionEntry></selectionEntries>
+  <entryLinks>
+    <entryLink id="45e7-a304-33dc-f375" name="Troupe Master" hidden="false" collective="false" import="true" targetId="f0cf-4f35-42db-b967" type="selectionEntry"><categoryLinks><categoryLink id="1f36-f899-00e9-c9e1" name="Compulsory HQ:" hidden="false" targetId="f823-8c1d-6a87-26a1" primary="false"/></categoryLinks></entryLink>
+    <entryLink id="177b-1b91-091c-93f1" name="Shadowseer" hidden="false" collective="false" import="true" targetId="b139-833d-4e60-bf19" type="selectionEntry"></entryLink>
+    <entryLink id="5d46-24dd-e662-a743" name="Death Jester" hidden="false" collective="false" import="true" targetId="e26c-73c8-46d2-a456" type="selectionEntry"></entryLink>
+    <entryLink id="704b-6053-50ff-3f6f" name="Arebennian" hidden="false" collective="false" import="true" targetId="9e18-8453-4172-84ed" type="selectionEntry"></entryLink>
+    <entryLink id="ad70-6f37-ada1-f3d0" name="Troupe" hidden="false" collective="false" import="true" targetId="3d96-f4c2-4c4c-a467" type="selectionEntry"><categoryLinks><categoryLink id="461b-076e-4d2b-bfc4" name="Compulsory Troops:" hidden="false" targetId="8f42-a824-fb5f-8fea" primary="false"/></categoryLinks></entryLink>
+    <entryLink id="29a8-f5a9-bebb-1ea0" name="Skyweavers" hidden="false" collective="false" import="true" targetId="be40-55f4-4220-963c" type="selectionEntry"></entryLink>
+    <entryLink id="0874-5b36-94e0-162a" name="Voidweaver" hidden="false" collective="false" import="true" targetId="c813-68bb-40e1-8053" type="selectionEntry"></entryLink>
+  </entryLinks>
 </catalogue>

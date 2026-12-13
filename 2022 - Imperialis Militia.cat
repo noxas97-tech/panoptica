@@ -1720,7 +1720,24 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
               </costs>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="7ed1-91fe-cd71-bdb8" name="Liber Imperatus: may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f7f6-6cf7-2ae2-5ec3" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="728f-5b8e-20eb-cfee" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="152f-ff1d-8ec8-c821" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="1194-f595-d71c-5542" name="Militia Medicae w/ Autopistol" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="12" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="7eda-ca3d-1122-1375" type="max"/>
@@ -1845,7 +1862,24 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
               </costs>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="f430-6b98-637c-93af" name="Liber Imperatus: may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ad29-b00f-5d0d-71ff" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="b382-f87b-6699-e9da" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2ef2-fc6f-76a3-79b1" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="6d16-885c-ef6c-49d6" name="Militia Medicae w/ Autopistol &amp; Chainaxe" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
@@ -1917,7 +1951,24 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
               <costs>
                 <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
               </costs>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="b2fa-6862-607c-1cb4" name="Liber Imperatus: may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7981-2884-2cd4-d1c3" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="8852-50b0-a332-1388" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4d95-265a-5e1d-a42c" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="498b-2927-6a08-712e" name="Militia Medicae w/ Laspistol &amp; Chainaxe" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="12" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="46fe-e705-56a9-cb2b" type="max"/>
@@ -1989,7 +2040,24 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                   </conditions>
                 </modifier>
               </modifiers>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="a998-5ab8-d3e6-3de7" name="Liber Imperatus: may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d9d5-c956-3415-5098" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="de37-f9e2-1e65-a7e7" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4e94-2d6f-b081-d566" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>
@@ -2469,6 +2537,8 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
             <modifier type="set" field="name" value="Furious Charge (1)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="09f3-2e91-7bd5-7546" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+        <infoLink id="13e7-f594-e292-1810" name="Household Retinue" hidden="false" targetId="8be9-1178-2057-cbf8" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="8fac-77b4-81d8-0791" name="Infantry:" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -2893,15 +2963,6 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="dae1-c226-906f-494d" type="max"/>
               </constraints>
               <selectionEntries>
-                <selectionEntry id="ec84-e9c6-027b-855f" name="Special Weapons (Submenu)" hidden="false" collective="false" import="true" type="upgrade">
-                  <constraints>
-                    <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="1799-2757-08de-5793" type="max"/>
-                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c096-da13-10a7-ed9e" type="max"/>
-                  </constraints>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-                  </costs>
-                </selectionEntry>
               </selectionEntries>
               <entryLinks>
                 <entryLink id="bf7c-8572-1628-4f7c" name="Lasgun" hidden="false" collective="false" import="true" targetId="376e-c5d6-99c3-49c9" type="selectionEntry"/>
@@ -2993,19 +3054,194 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="b6a8-c9a1-617c-44e3" name="1.4) One in every 5 Militia Bodyguards&apos; Special Weapon:" hidden="true" collective="false" import="true">
+            <selectionEntryGroup id="ace3-8637-aa46-d0b2" name="1.2) Exchange Combat Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="5e3d-102c-f7e1-0fa5">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5300-d1cb-bcf1-c79e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3707-7d7b-07aa-037e" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="5e3d-102c-f7e1-0fa5" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry"/>
+                <entryLink id="5d68-d38f-7654-bf8a" name="Chainaxe" hidden="false" collective="false" import="true" targetId="85b9-4e50-af11-c295" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="true">
+                      <conditions>
+                        <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5825-e777-2615-3d4d" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+          <categoryLinks>
+            <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="2d74-1fc2-43ec-963d" name="Infantry:" primary="false"/>
+            <categoryLink targetId="66b2-c457-4d5e-8041" id="5888-613a-4d53-bbf8" name="Militia Unit Sub-type" primary="false"/>
+          </categoryLinks>
+          <modifiers>
+            <modifier type="decrement" field="9cc5-995b-9a52-416d" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="21e0-2746-d602-9f9b" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+            <modifier type="decrement" field="d1f5-e68a-ce8a-f0c3" value="1">
+              <repeats>
+                <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="21e0-2746-d602-9f9b" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+        </selectionEntry>
+        <selectionEntry id="21e0-2746-d602-9f9b" name="Militia Bodyguard w/ Special Weapon (1 in 5)" hidden="false" collective="false" import="true" type="model">
+          <modifiers>
+            <modifier type="increment" field="75e8-6b7c-74c2-e838" value="1">
+              <repeats>
+                <repeat field="selections" scope="b179-24bb-a4b0-3eb4" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+              </repeats>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="75e8-6b7c-74c2-e838" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="4174-c847-e0a6-08e6" name="Militia Bodyguard" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
               <modifiers>
-                <modifier type="set" field="hidden" value="false">
+                <modifier type="set" field="e593-6b3c-f169-04f0" value="4+">
                   <conditions>
-                    <condition field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ec84-e9c6-027b-855f" type="equalTo"/>
+                    <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9ba1-7b0c-23d0-2e6b" type="equalTo"/>
+                  </conditions>
+                </modifier>
+                <modifier type="increment" field="e8a6-1da9-d384-8727" value="1">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b192-2b6f-ad8c-959f" type="equalTo"/>
+                  </conditions>
+                </modifier>
+                <modifier type="increment" field="74ae-c840-0036-d244" value="1">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b669-a356-d5d1-53b8" type="equalTo"/>
                   </conditions>
                 </modifier>
               </modifiers>
+              <modifierGroups>
+                <modifierGroup>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2bd7-54d3-b0a9-1e44" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                    <modifier type="decrement" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <modifiers>
+                    <modifier type="increment" field="e478-41d4-a092-48a8" value="1">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                    <modifier type="decrement" field="74ae-c840-0036-d244" value="1">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
+              <characteristics>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia)</characteristic>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">6</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">6</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="5076-2be7-f807-23a3" name="1.1) Weapon (Exchange Laspistol/Autopistol)" hidden="false" collective="false" import="true" defaultSelectionEntryId="a5bb-8606-fd30-80c1">
               <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6185-2ce4-de63-c9a2" type="max"/>
-                <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="27" percentValue="true" shared="true" includeChildSelections="true" includeChildForces="false" id="bbeb-ca9a-2f61-e78f" type="max">
-                  <comment>Panoptica 16</comment>
-                </constraint>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3272-7ef9-1c48-9add" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b52f-5283-9a09-87f0" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="a83e-e580-ea5a-73ea" name="Autopistol" hidden="false" collective="false" import="true" targetId="6ae1-a373-ee8e-79e5" type="selectionEntry"/>
+                <entryLink id="a5bb-8606-fd30-80c1" name="Laspistol" hidden="false" collective="false" import="true" targetId="654d-be88-b0a8-7ae5" type="selectionEntry"/>
+                <entryLink id="15f9-8d60-c087-e620" name="Needle Pistol" hidden="true" collective="false" import="true" targetId="fdd4-06c7-4608-b07f" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6085-84d6-3a4b-1212" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="7deb-12e6-b485-dc52" name="Volkite Serpenta" hidden="true" collective="false" import="true" targetId="d535-1da8-290d-69a6" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="false">
+                      <conditions>
+                        <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="6085-84d6-3a4b-1212" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="6673-2318-f60d-d81c" name="2) May Take" hidden="false" collective="false" import="true">
+              <entryLinks>
+                <entryLink id="188f-6d1d-3e6c-923b" name="Nuncio-Vox" hidden="false" collective="false" import="true" targetId="005e-aae6-ddac-bb45" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="1639-a7e9-b368-3775" type="max"/>
+                    <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="ce0e-dd2f-e32d-29d7" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="b581-a80e-a1fd-4df1" name="Militia Standard" hidden="false" collective="false" import="true" targetId="202b-d674-de59-7d85" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="c3cf-03de-5de8-5316" type="max"/>
+                    <constraint field="selections" scope="b179-24bb-a4b0-3eb4" value="1" percentValue="false" shared="false" includeChildSelections="true" includeChildForces="false" id="e437-fd3c-0154-cce0" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="4e9f-bd48-0d5d-5c75" name="1.2) Exchange Combat Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="1099-c638-fff7-c279">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a273-8f6e-9509-f036" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c5b1-b093-e7bd-ac54" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="1099-c638-fff7-c279" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry"/>
+                <entryLink id="9fec-ab48-e653-d2e8" name="Chainaxe" hidden="false" collective="false" import="true" targetId="85b9-4e50-af11-c295" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="hidden" value="true">
+                      <conditions>
+                        <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5825-e777-2615-3d4d" type="equalTo"/>
+                      </conditions>
+                    </modifier>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="b6a8-c9a1-617c-44e3" name="1.3) Special Weapon (replaces Lasgun)" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="97c3-f54f-353e-0bbe" type="max"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0d0d-b375-ba63-f8bd" type="min"/>
               </constraints>
               <entryLinks>
                 <entryLink id="19b8-9496-4df2-1134" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
@@ -3093,37 +3329,51 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-            <selectionEntryGroup id="ace3-8637-aa46-d0b2" name="1.2) Exchange Combat Weapon" hidden="false" collective="false" import="true" defaultSelectionEntryId="5e3d-102c-f7e1-0fa5">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5300-d1cb-bcf1-c79e" type="min"/>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3707-7d7b-07aa-037e" type="max"/>
-              </constraints>
-              <entryLinks>
-                <entryLink id="5e3d-102c-f7e1-0fa5" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry"/>
-                <entryLink id="5d68-d38f-7654-bf8a" name="Chainaxe" hidden="false" collective="false" import="true" targetId="85b9-4e50-af11-c295" type="selectionEntry">
-                  <modifiers>
-                    <modifier type="set" field="hidden" value="true">
-                      <conditions>
-                        <condition field="selections" scope="force" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="5825-e777-2615-3d4d" type="equalTo"/>
-                      </conditions>
-                    </modifier>
-                  </modifiers>
-                  <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="2"/>
-                  </costs>
-                </entryLink>
-              </entryLinks>
-            </selectionEntryGroup>
           </selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
           </costs>
           <categoryLinks>
-            <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="2d74-1fc2-43ec-963d" name="Infantry:" primary="false"/>
-            <categoryLink targetId="66b2-c457-4d5e-8041" id="5888-613a-4d53-bbf8" name="Militia Unit Sub-type" primary="false"/>
+            <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="4603-3de9-d7d2-ec4d" name="Infantry:" primary="false"/>
+            <categoryLink targetId="66b2-c457-4d5e-8041" id="1706-100a-4117-15b5" name="Militia Unit Sub-type" primary="false"/>
           </categoryLinks>
         </selectionEntry>
-      </selectionEntries>
+              <selectionEntry id="67be-11b2-4d2e-6e39" name="Liber Imperatus: Additional Militia Lieutenant (one per five models beyond the starting size)" publicationId="892-6266-f55f-1b9d" page="205" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c196-9eb5-febc-a4b1" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="a4c7-a046-3f90-a373" name="Additional Militia Lieutenant" publicationId="892-6266-f55f-1b9d" page="205" hidden="false" typeId="b46c-270c-d29e-f0ff" typeName="Ability">
+              <characteristics>
+                <characteristic name="Description" typeId="0982-427b-1d4a-d07c">For every five models in the unit beyond its original starting size, one Militia Bodyguard may be upgraded to a Militia Lieutenant for +10 points.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+                <modifiers>
+                  <modifier type="increment" field="c196-9eb5-febc-a4b1" value="1">
+                    <conditions>
+                      <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="atLeast"/>
+                    </conditions>
+                    <comment>v101 stepmax</comment>
+                  </modifier>
+                  <modifier type="increment" field="c196-9eb5-febc-a4b1" value="1">
+                    <conditions>
+                      <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="15" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="atLeast"/>
+                    </conditions>
+                    <comment>v101 stepmax</comment>
+                  </modifier>
+                  <modifier type="increment" field="c196-9eb5-febc-a4b1" value="1">
+                    <conditions>
+                      <condition field="selections" scope="b179-24bb-a4b0-3eb4" value="20" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" type="atLeast"/>
+                    </conditions>
+                    <comment>v101 stepmax</comment>
+                  </modifier>
+                </modifiers>
+        </selectionEntry>
+</selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="e1bd-2988-249c-2af7" name="3) Unit Armour" hidden="false" collective="false" import="true" defaultSelectionEntryId="c6fa-04d1-9371-6db1">
           <constraints>
@@ -4705,6 +4955,9 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
       </costs>
+      <infoLinks>
+        <infoLink id="eb9c-0b5a-e82a-59dd" name="Strength in Numbers" hidden="false" targetId="fcf6-c6e0-f85e-90da" type="rule"/>
+      </infoLinks>
     </selectionEntry>
     <selectionEntry id="c201-6fbc-a792-0509" name="IM - Grenadier Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
@@ -5112,7 +5365,22 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="f7e6-403c-69a0-8380" name="Liber Imperatus: may exchange their Lasgun with the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="83a0-db59-af33-557c" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="5cd6-b666-49d2-911f" name="Hot-Shot Lasgun" hidden="false" collective="false" import="true" targetId="15f3-cdb3-405e-8f92" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f48a-c0c5-1c7f-c411" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
           </costs>
@@ -5423,7 +5691,37 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="97e6-70c5-898d-5eb8" name="Liber Imperatus: may exchange their Lasgun with the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82b4-8446-a643-3e9d" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="ab86-4c8c-3ae4-63ef" name="Hot-Shot Lasgun" hidden="false" collective="false" import="true" targetId="15f3-cdb3-405e-8f92" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7e31-fe98-165a-1c42" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="f229-d089-dc79-a257" name="Liber Imperatus: The Grenadier Sergeant may exchange their Laspistol and/or Close Combat Weapon for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6325-d165-5807-b39a" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="3a6d-6e05-4a4c-54d5" name="Hot-Shot Laspistol" hidden="false" collective="false" import="true" targetId="2993-1344-4898-9517" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a450-e749-e529-2737" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
@@ -5488,7 +5786,19 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-      </selectionEntryGroups>
+                  <selectionEntryGroup id="5efb-f0c7-a443-bf6a" name="Liber Imperatus: Up to two Grenadiers may exchange a Plasma Gun for the following option:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5d2a-844a-86de-4392" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="c56e-3b88-3b77-8313" name="Hot-Shot Volley Gun" hidden="false" collective="false" import="true" targetId="1b5c-5980-4fdd-b123" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="91d7-d177-6c22-f122" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
       <entryLinks>
         <entryLink id="4306-f4e5-33c0-c120" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
           <constraints>
@@ -5587,6 +5897,7 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             <modifier type="set" field="name" value="Furious Charge (1)"/>
           </modifiers>
         </infoLink>
+        <infoLink id="7786-17f5-5def-84d5" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
       </infoLinks>
       <categoryLinks>
         <categoryLink id="544a-d5de-ad24-ccf1" name="Infantry:" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -5933,7 +6244,22 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-      </selectionEntryGroups>
+                  <selectionEntryGroup id="12b3-9dc7-73ba-c155" name="Liber Imperatus: The unit may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aed2-9617-8e1b-bdc9" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="e13b-4f36-3231-69bd" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="383d-c30d-221f-7d4a" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
       <entryLinks>
         <entryLink id="7205-3850-19d2-ec2f" name="Provenance Options" hidden="false" collective="false" import="true" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
       </entryLinks>
@@ -6317,7 +6643,22 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-      </selectionEntryGroups>
+                  <selectionEntryGroup id="1008-73ba-cb4b-aecb" name="Liber Imperatus: The unit may select the following option:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d204-6e46-8a65-8711" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="a8a7-a095-fea7-956c" name="Shroud Bombs" hidden="false" collective="false" import="true" targetId="1e81-33bc-4ee0-9444" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a2e1-e6bc-6b76-118f" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
       <entryLinks>
         <entryLink id="6269-cb6c-6b93-d6c0" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
           <constraints>
@@ -6644,7 +6985,7 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
       <profiles>
         <profile id="a27e-cead-d573-2463" name="Arvus Transport" publicationId="48c2-d023-0069-001a" page="25" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
           <characteristics>
-            <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Flyer, Thiird-line, Hover, Transport)</characteristic>
+            <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Flyer, Third-line, Hover, Transport)</characteristic>
             <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">20</characteristic>
             <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
             <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">11</characteristic>
@@ -6695,7 +7036,62 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
       <costs>
         <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="40"/>
       </costs>
-    </selectionEntry>
+    <selectionEntryGroups>
+            <selectionEntryGroup id="c9e6-cc2a-9685-7669" name="Liber Imperatus: An Arvus Transport may select one of the following options:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4dd0-f686-b252-df31" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="4ba9-ccfa-8355-e4e4" name="Hull (Front) Mounted Heavy Stubber" hidden="false" collective="false" import="true" targetId="c9b5-3aae-8e5e-9cb2" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9fa9-a6e9-b349-6793" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="d648-fc7a-720c-7240" name="Hull (Front) Mounted Multi-Laser" hidden="false" collective="false" import="true" targetId="c42f-f128-1321-40e0" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="238e-264b-6565-6f98" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="bb93-9c28-6bf1-cd33" name="Hull (Front) Mounted Autocannon" hidden="false" collective="false" import="true" targetId="577c-bfe1-49a8-d512" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1035-5bce-cc63-6fe5" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="e6e4-d1f2-236c-32bc" name="Hull (Front) Mounted Lascannon" hidden="false" collective="false" import="true" targetId="81b7-c3c4-cee1-415a" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="db54-38e3-8802-b388" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
+<selectionEntries>
+        <selectionEntry id="1308-e000-96de-2cff" name="Liber Imperatus: Twin-Linked (single Ranged Weapon)" publicationId="892-6266-f55f-1b9d" page="241" hidden="false" collective="false" import="true" type="upgrade">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="42fc-e5d3-8f95-dc1a" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="b116-a891-8293-c994" name="Twin-Linked" publicationId="892-6266-f55f-1b9d" page="241" hidden="false" typeId="b46c-270c-d29e-f0ff" typeName="Ability">
+              <characteristics>
+                <characteristic name="Description" typeId="0982-427b-1d4a-d07c">An Arvus Transport may choose to give a single Ranged Weapon it is equipped with the Twin-Linked Special Rule.</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+</selectionEntries>
+</selectionEntry>
     <selectionEntry id="866a-ed8e-0c2c-c030" name="IM - Cargo-8 Hauler Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="54c5-857f-e188-35c3" name="Vehicle:" hidden="false" targetId="e2b6-b770-784c-9e95" primary="false"/>
@@ -7158,7 +7554,36 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="ded1-f9a0-8aea-7358" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2b95-ebde-e784-b7af" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="8e8d-8581-9a8c-e896" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b52a-e89c-cb68-5ac3" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="8e5d-1b01-789c-6455" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8681-6511-ae00-14e0" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3250-6dc0-51bd-1db6" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="73df-4117-5275-c5af" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3a3c-f03d-ad69-30c2" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f5a0-2d5d-e208-b50f" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
           </costs>
@@ -7208,7 +7633,7 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             </entryLink>
             <entryLink id="d279-597c-f7b6-33e2" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
               <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="2">
                   <repeats>
                     <repeat field="selections" scope="ffb1-4b4b-b88c-832c" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
                   </repeats>
@@ -7223,39 +7648,6 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                   </repeats>
                 </modifier>
               </modifiers>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="1d96-081c-a63d-229b" name="2) For every five, one Militia Outrider in the unit may take one of the following:" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9479-cc12-2df3-8251" type="max"/>
-            <constraint field="selections" scope="ffb1-4b4b-b88c-832c" value="21" percentValue="true" shared="true" includeChildSelections="true" includeChildForces="false" id="7333-6de7-5cb5-9399" type="max"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="bae9-887f-1478-9194" name="Grenade Launcher" hidden="false" collective="false" import="true" targetId="e0f3-3743-a9d0-f5f1" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-            <entryLink id="df84-bc68-3b75-dadf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-            </entryLink>
-            <entryLink id="a0a2-ac40-f46a-6a90" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-              </costs>
-            </entryLink>
-            <entryLink id="62af-8dcd-d230-bcc8" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-            <entryLink id="c036-f71d-e47c-f5c5" name="Melta Lance" hidden="false" collective="false" import="true" targetId="3926-1557-4647-d4a6" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
@@ -7302,7 +7694,153 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="46d2-b475-463f-9ecb" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="59a4-7b61-600a-c457" id="e659-8c6e-e593-f2f3" primary="false" name="Skirmish Sub-type:"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="af51-e6c7-bbd8-d062" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5130-af95-12e1-5d5c" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="e8dc-5ac8-2922-d5e4" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e6c6-b94c-76fb-fb7a" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="651d-de17-31b9-cc27" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b944-2279-39e5-c669" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6ca7-8df6-c132-1da9" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="bf40-df97-27d6-1be8" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3ef9-d96b-fe98-1fec" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4b8a-b107-a871-3ca8" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+              <modifiers>
+                <modifier type="decrement" field="358b-2203-7081-7888" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5027-16c0-4634-9fc2" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+</selectionEntry>
+            <selectionEntry id="5027-16c0-4634-9fc2" name="Outrider w/ Special Weapon (1 in 5)" hidden="false" collective="false" import="true" type="model">
+              <modifiers>
+                <modifier type="increment" field="0503-e406-23f2-6e42" value="1">
+                  <repeats>
+                    <repeat field="selections" scope="ffb1-4b4b-b88c-832c" value="5" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
+                  </repeats>
+                </modifier>
+              </modifiers>
+              <constraints>
+                <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0503-e406-23f2-6e42" type="max"/>
+              </constraints>
+              <infoLinks>
+                <infoLink id="23df-9ec8-8d6c-015d" name="Militia Cavalry Mount" hidden="false" targetId="ac7b-72f5-82f9-23d6" type="rule"/>
+                <infoLink id="d941-23b5-82de-93b7" name="Outrider" hidden="false" targetId="78e1-37b3-e7bf-5f86" type="profile"/>
+              </infoLinks>
+              <entryLinks>
+                <entryLink id="1cc7-14e9-e2af-2891" name="Flak Armour" hidden="false" collective="false" import="true" targetId="0251-8365-9efb-61a7" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="70c1-9514-b8bd-218e" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="9bad-0734-74a7-a27e" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="9c67-e646-1c87-7c0d" name="Laspistol" hidden="false" collective="false" import="true" targetId="3cf9-eb36-3bfe-4970" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="243e-0daa-bd6f-9e88" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="729b-fc83-e9c3-55e1" type="max"/>
+                  </constraints>
+                </entryLink>
+                <entryLink id="f61c-0504-1d05-18f2" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="19ab-4d64-f6a7-9f81" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="9463-a422-46cd-c37d" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="3d11-7e72-4ed7-fbfb" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="8"/>
+              </costs>
+              <categoryLinks>
+                <categoryLink targetId="6d79-a3e4-381f-7b0f" id="be57-2bf7-c25c-e35e" name="Cavalry Unit-type:" primary="false"/>
+                <categoryLink targetId="bff2-ae16-74a8-8712" id="e613-fdc7-a7a7-ffab" name="Light Sub-type:" primary="false"/>
+                <categoryLink targetId="66b2-c457-4d5e-8041" id="6166-57fa-78e8-cc6d" name="Militia Unit Sub-type" primary="false"/>
+                <categoryLink targetId="59a4-7b61-600a-c457" id="62bd-4da5-dd7e-1024" primary="false" name="Skirmish Sub-type:"/>
+              </categoryLinks>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="f04c-427d-c8ec-f2ca" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0cfe-e148-232f-773a" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="9b6b-f7e6-5750-80da" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="477f-83ac-4d20-ab3d" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="1573-1d98-df4a-b90d" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4f89-9a49-480e-ac91" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5652-e94e-4577-06bb" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="8b59-fb4c-31fd-dd01" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="85d2-64e9-1f83-f89f" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="60f4-4f6e-71ae-8129" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="1d96-081c-a63d-229b" name="2) For every five, one Militia Outrider in the unit may take one of the following:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bb2f-9208-5f8c-c363" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="bae9-887f-1478-9194" name="Grenade Launcher" hidden="false" collective="false" import="true" targetId="e0f3-3743-a9d0-f5f1" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="df84-bc68-3b75-dadf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="a0a2-ac40-f46a-6a90" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="62af-8dcd-d230-bcc8" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="c036-f71d-e47c-f5c5" name="Melta Lance" hidden="false" collective="false" import="true" targetId="3926-1557-4647-d4a6" type="selectionEntry">
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="688b-7dee-f649-d1ec" name="Outrider w/ Autopistol" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="14" percentValue="false" shared="false" includeChildSelections="false" includeChildForces="false" id="87da-7eb7-7ac9-91b7" type="max"/>
@@ -7353,7 +7891,7 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                     </modifierGroup>
                   </modifierGroups>
                   <characteristics>
-                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish, Character)</characteristic>
+                    <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish)</characteristic>
                     <characteristic name="Move" typeId="893e-2d76-8f04-44e5">14</characteristic>
                     <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">3</characteristic>
                     <characteristic name="BS" typeId="74ae-c840-0036-d244">3</characteristic>
@@ -7393,7 +7931,38 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="f91e-8dd5-45a4-9546" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="59a4-7b61-600a-c457" id="682e-79d3-c2f1-eed9" primary="false" name="Skirmish Sub-type:"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="831a-3fdd-fc7e-6cd9" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="281c-4d50-e5d2-37d2" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="755e-e7c6-1150-23bd" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7afd-9f8b-2733-ae1b" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="6756-5b64-b01f-7bf0" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b518-74ff-5015-c870" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff40-b3ad-5ef2-e0d7" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="ab36-62e9-8ef1-e273" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b42d-e9c1-72f3-3331" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bb8c-3d5f-dfa1-909c" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="a956-492e-0dcd-0191" name="Outrider w/ Laspistol &amp; Chainaxe" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
@@ -7441,7 +8010,38 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="cb16-531d-4113-a127" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="59a4-7b61-600a-c457" id="4c40-1403-bf92-9bb5" primary="false" name="Skirmish Sub-type:"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="10f2-d247-3b31-7b5b" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2906-b40b-4321-989d" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="634d-17d5-7048-f65f" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ad91-6edb-5f2b-80ff" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="63b2-ff53-9df5-185a" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="478a-445e-6d68-fc7a" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1ca2-bd4a-5434-e7ae" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="e882-22dc-a718-b928" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f815-c85c-e2a7-c292" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="afb0-4bf6-bb74-7ed4" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="2c47-a35f-14c2-c8c9" name="Outrider w/ Autopistol &amp; Chainaxe" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="set" field="hidden" value="true">
@@ -7489,7 +8089,38 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="12d7-b3f2-44c9-9d80" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="59a4-7b61-600a-c457" id="37cd-7a19-61b8-ad8" primary="false" name="Skirmish Sub-type:"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="5bee-e68d-33be-cb41" name="Liber Imperatus: All models in a unit which has not selected Shotguns, Stubcarbines, Lascarbines, or Militia Lances may select the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b5aa-5e7a-a951-3476" type="max"/>
+                  </constraints>
+                  <selectionEntries>
+                    <selectionEntry id="75d2-e0e0-cc28-4e18" name="Militia Lance and Lascarbine (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="971d-15d6-65ce-f4a7" type="max"/>
+                      </constraints>
+                      <entryLinks>
+                        <entryLink id="fb1a-b9ab-ece7-d42b" name="Militia Lance" hidden="false" collective="false" import="true" targetId="2304-c98f-01a8-f0c1" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e3f8-c92d-fe95-63bf" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6a0a-e7b3-5376-fe06" type="max"/>
+                          </constraints>
+                        </entryLink>
+                        <entryLink id="99d2-62f3-ff7d-e3b4" name="Lascarbine" hidden="false" collective="false" import="true" targetId="d68e-ce5a-000c-c322" type="selectionEntry">
+                          <constraints>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="84e7-beac-8ab5-a2fa" type="min"/>
+                            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3c1c-68c5-c560-4cad" type="max"/>
+                          </constraints>
+                        </entryLink>
+                      </entryLinks>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="6"/>
+                      </costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
           </selectionEntries>
           <categoryLinks>
             <categoryLink targetId="59a4-7b61-600a-c457" id="65af-8fa9-d5c1-761a" primary="false" name="Skirmish Sub-type:"/>
@@ -8045,7 +8676,181 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
       <rules>
         <rule id="b75b-c314-88a5-2591" name="Errata: Imperialis Militia Beastmasters" publicationId="f856-58d6-ef02-7d3e" hidden="false"><description>Fleet (1) (Militia Handlers only).</description></rule>
       </rules>
-    </selectionEntry>
+    <selectionEntries>
+        <selectionEntry id="1630-a6ef-83c6-5076" name="Arachnid" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="43db-91d0-d6a3-d3e2" type="min"/>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c7b1-5baa-7b85-64a2" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="8bff-1665-19c1-5e08" name="Arachnid" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">4</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">3</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">5</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Light, Skirmish)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="c118-6acf-27c0-eb9f" name="Poisoned (X)" hidden="false" targetId="e70e-23ea-3251-0edb" type="rule"/>
+            <infoLink id="b0d2-8b8f-b1e7-75eb" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="9ee8-23eb-dee0-bcff" name="Infantry" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="a760-e3ad-8a59-eeb3" name="Light" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
+            <categoryLink id="cec4-56d5-23d2-8cba" name="Skirmish" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="8c11-9e27-9377-b9a6" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2677-bf42-3c65-40fc" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="89a2-10c7-cf89-445b" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a845-e04b-5ff7-cac3" name="Wurm" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5635-3253-934e-7d42" type="min"/>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4baf-74d8-6dfb-369f" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="ec57-5a02-2b2d-d782" name="Wurm" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">5</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Light, Skirmish)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="6427-1c7b-74bf-9197" name="Pathfinder" hidden="false" targetId="ec97-7aa8-49f5-b298" type="rule"/>
+            <infoLink id="fd62-9ae5-145e-ecb6" name="Sudden Strike (X)" hidden="false" targetId="58b3-7d84-b92d-1363" type="rule"/>
+            <infoLink id="d182-4df4-b2b9-6c55" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="a5b2-f43a-2bc8-71a0" name="Infantry" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="358b-12e3-b04d-2e90" name="Light" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
+            <categoryLink id="3ddf-8779-9fc7-8972" name="Skirmish" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="550c-7790-c6de-4e97" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bec3-7b94-233a-69b8" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f38d-6572-68d5-6cbf" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="966b-4e2d-61bd-d82d" name="Acteniceride" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13ef-3db5-563a-33e4" type="min"/>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fde5-43f7-360b-5b0b" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="d340-c953-469b-70cc" name="Acteniceride" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">8</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">3</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">4</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">5</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Light, Skirmish)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="8304-5f5e-85f5-b438" name="Crusader" hidden="false" targetId="c705-0829-75f6-a785" type="rule"/>
+            <infoLink id="ec15-6f93-4800-bc7c" name="Fleet (X)" hidden="false" targetId="ddc9-0b4b-78da-bbd2" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="980c-be41-7d00-e87d" name="Infantry" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="bf84-c484-7032-ccb4" name="Light" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
+            <categoryLink id="681e-3156-bfdb-4049" name="Skirmish" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="85d3-b536-9a5a-9eea" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7168-82ae-ebc0-ca8d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1889-e7a0-7d7c-aa63" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="12"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="6746-b8eb-97cf-28cf" name="Crustacean" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="22d3-75f3-131f-2623" type="min"/>
+            <constraint field="selections" scope="parent" value="10" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="33dd-5c68-771f-91ab" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="ae7f-b186-45bc-b106" name="Crustacean" publicationId="892-6266-f55f-1b9d" page="228" hidden="false" typeId="4bb2-cb95-e6c8-5a21" typeName="Unit">
+              <characteristics>
+                <characteristic name="Move" typeId="893e-2d76-8f04-44e5">7</characteristic>
+                <characteristic name="WS" typeId="cc42-7ed5-7092-5c84">4</characteristic>
+                <characteristic name="BS" typeId="74ae-c840-0036-d244">-</characteristic>
+                <characteristic name="S" typeId="e478-41d4-a092-48a8">5</characteristic>
+                <characteristic name="T" typeId="c32b-5fdd-3fbe-9b1f">4</characteristic>
+                <characteristic name="W" typeId="57ee-1126-32a9-5672">1</characteristic>
+                <characteristic name="I" typeId="62d3-22d7-2d49-52dc">3</characteristic>
+                <characteristic name="A" typeId="f111-2ce5-dd12-d6b0">2</characteristic>
+                <characteristic name="Ld" typeId="e8a6-1da9-d384-8727">5</characteristic>
+                <characteristic name="Save" typeId="e593-6b3c-f169-04f0">4+</characteristic>
+                <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Light, Skirmish)</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <infoLinks>
+            <infoLink id="7641-a9ac-e285-2f72" name="Murderous Strike (X)" hidden="false" targetId="93b9-1454-0e7c-42ae" type="rule"/>
+          </infoLinks>
+          <categoryLinks>
+            <categoryLink id="397f-9c63-9a95-b347" name="Infantry" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
+            <categoryLink id="e9c9-d3c6-e44c-3d48" name="Light" hidden="false" targetId="bff2-ae16-74a8-8712" primary="false"/>
+            <categoryLink id="aa0b-b72b-77ae-fdbd" name="Skirmish" hidden="false" targetId="59a4-7b61-600a-c457" primary="false"/>
+          </categoryLinks>
+          <entryLinks>
+            <entryLink id="32a5-bc6b-6cfa-1632" name="Close Combat Weapon" hidden="false" collective="false" import="true" targetId="3d50-2f85-06ff-6aee" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5ee1-d5eb-d61b-5e10" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f59a-8084-eb23-9390" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </selectionEntry>
+</selectionEntries>
+</selectionEntry>
     <selectionEntry id="987d-3f99-2c52-3da4" name="IM - Sentinel Squadron" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <categoryLinks>
         <categoryLink id="8ddc-34ec-2e49-d605" name="Infantry:" hidden="false" targetId="8b4f-bfe2-ce7b-f1b1" primary="false"/>
@@ -8094,7 +8899,73 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             <categoryLink targetId="59a4-7b61-600a-c457" id="2084-071b-4e73-836f" name="Skirmish Sub-type:" primary="false"/>
             <categoryLink targetId="e929-a5c3-451c-6f19" id="de39-9b3c-4fb5-8cfa" name="Mechanised Unit Sub-type" primary="false"/>
           </categoryLinks>
-        </selectionEntry>
+        <selectionEntryGroups>
+                <selectionEntryGroup id="375c-2a7b-ba34-3c1d" name="Liber Imperatus: Any Militia Sentinel may replace its Multi-Laser with one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4aa6-c647-c7be-a148" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="e4bf-1608-8bae-d0a9" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3512-ed74-5bf3-9beb" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="7c65-65e5-495d-daa4" name="Multiple Rocket Pod" hidden="false" collective="false" import="true" targetId="fd76-ec3d-bd47-7564" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="709d-1cb1-56b2-a78d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f6f0-9198-78a6-248d" name="Sentinel Powerlifter" hidden="false" collective="false" import="true" targetId="e7b9-596f-4180-9e7e" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4c0d-bf59-9d25-6bf6" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="7095-5ef7-1527-2bfe" name="Plasma Cannon" hidden="false" collective="false" import="true" targetId="bdc7-3f9b-4c67-8641" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f4c5-f550-3e5f-ce38" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="39a5-8b9a-1e02-fb2c" name="Liber Imperatus: Any Militia Sentinel may select any of the following options:" hidden="false" collective="false" import="true">
+                  <entryLinks>
+                    <entryLink id="904d-ae64-2b42-52cd" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="72ae-68e6-ce18-d372" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="be14-1dda-77d4-7149" name="Searchlights" hidden="false" collective="false" import="true" targetId="a280-c496-4014-aca3" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5ae7-d551-d54c-fe89" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="695c-4bec-8afa-8472" name="Heavy Chainsword" hidden="false" collective="false" import="true" targetId="31bb-957a-4e86-b6ca" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e2ef-b2a4-d321-d937" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
       </selectionEntries>
       <selectionEntryGroups>
         <selectionEntryGroup id="f407-5173-bb97-fcdb" name="Sentinal Weapons:" hidden="false" collective="false" import="true">
@@ -8515,7 +9386,22 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
             </entryLink>
           </entryLinks>
         </selectionEntryGroup>
-      </selectionEntryGroups>
+                  <selectionEntryGroup id="22f5-8e73-57a2-966b" name="Liber Imperatus: All Militia Gunners in the unit may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4743-7eff-d9d5-5711" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ecb7-5c1c-dda1-13e2" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cbb4-8a0a-6844-6038" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
       <entryLinks>
         <entryLink id="7e9f-f821-5f72-ef7a" name="Provenance Options" hidden="false" collective="false" import="true" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
       </entryLinks>
@@ -8527,21 +9413,179 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
       </categoryLinks>
     </selectionEntry>
     <selectionEntry id="37f6-34e9-4938-0ff6" name="IM - Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
-      <profiles>
-        <profile id="eeda-ee0e-9834-1f99" name="Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" page="32" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
-          <characteristics>
-            <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Third-line, Fast, Reinforced)</characteristic>
-            <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">14</characteristic>
-            <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
-            <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">13</characteristic>
-            <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">13</characteristic>
-            <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">12</characteristic>
-            <characteristic name="HP" typeId="a76c-83b1-602f-9e62">5</characteristic>
-            <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
-            <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
-          </characteristics>
-        </profile>
-      </profiles>
+      <selectionEntries>
+        <!--IM-MALC-SQN: Liber Imperatus lets the unit include up to two additional Malcador Heavy Tanks at +160 each-->
+        <selectionEntry id="6110-1af9-d217-e28d" name="Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="model">
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="318d-4f14-3648-56c1" type="min"/>
+            <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3ff0-b500-9a15-356e" type="max"/>
+          </constraints>
+          <profiles>
+            <profile id="eeda-ee0e-9834-1f99" name="Malcador Heavy Tank" publicationId="48c2-d023-0069-001a" page="32" hidden="false" typeId="2fae-b053-3f78-e7b2" typeName="Vehicle">
+              <characteristics>
+                <characteristic name="Unit Type" typeId="e555-4aed-dfcc-c0b4">Vehicle (Third-line, Reinforced)</characteristic>
+                <characteristic name="Move" typeId="3614-4a2d-bffb-90e4">14</characteristic>
+                <characteristic name="BS" typeId="51fb-b7d9-aa59-863d">3</characteristic>
+                <characteristic name="Front" typeId="0ef8-a648-01d0-08ee">13</characteristic>
+                <characteristic name="Side" typeId="f150-c0dc-c192-9cb3">13</characteristic>
+                <characteristic name="Rear" typeId="8d4e-2aea-fffc-d556">12</characteristic>
+                <characteristic name="HP" typeId="a76c-83b1-602f-9e62">5</characteristic>
+                <characteristic name="Transport Capacity" typeId="0c90-79e2-f768-e547">-</characteristic>
+                <characteristic name="Access Points" typeId="e217-1b1e-9494-3e3e">-</characteristic>
+              </characteristics>
+            </profile>
+          </profiles>
+          <selectionEntryGroups>
+            <selectionEntryGroup id="1acb-b4b5-6e27-78fd" name="1) May exchange its Hull (Front) Mounted battlecannon for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="abdb-32fb-e348-8145">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1cd3-036b-94aa-d8c7" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a07f-714f-ee71-a192" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="abdb-32fb-e348-8145" name="Battle Cannon" hidden="false" collective="false" import="true" targetId="7638-4f76-51f0-b0fa" type="selectionEntry"/>
+                <entryLink id="88de-8066-537c-a1a0" name="Vanquisher Battle Cannon" hidden="false" collective="false" import="true" targetId="196c-cb26-f3e0-e0db" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="2e66-ab8b-9d9a-4c8e" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="fb90-1c3e-4993-6023" name="2) May exchange its Hull (Front) Mounted heavy bolter for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="9570-b2d9-0d35-c00e">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1a23-68f3-29c2-cb54" type="max"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="571d-718f-73c9-3183" type="min"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="9570-b2d9-0d35-c00e" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry"/>
+                <entryLink id="8830-7f3d-2676-5037" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry"/>
+                <entryLink id="cbf6-a860-d07e-9f3c" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry"/>
+                <entryLink id="0448-b4e1-c1f0-d8b4" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry"/>
+                <entryLink id="66b0-8abd-3750-ea6d" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="4341-916e-2971-4715" name="Demolisher Cannon" hidden="false" collective="false" import="true" targetId="1d4a-05a3-1589-915d" type="selectionEntry" publicationId="9fab-fea7-a93c-2074" page="154">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="1e73-8b3b-dd65-6cc0" name="3) May exchange its Hull (Left) &amp; Hull (Right) Mounted heavy bolters for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="e3ec-edd2-7ad8-24ab">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e443-9b9d-a54b-e78e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="851b-3d53-0fff-b5dc" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="e3ec-edd2-7ad8-24ab" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Heavy Bolter"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="aee3-71d3-2b16-0eb3" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Autocannon"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="6ae9-37a7-a7d2-20c9" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Multi-Laser"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="5aa4-2c38-d873-8983" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Heavy Flamer"/>
+                  </modifiers>
+                </entryLink>
+                <entryLink id="c533-875f-79f8-9270" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry" publicationId="9fab-fea7-a93c-2074" page="154">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Lascannon"/>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="94e8-97c0-4e49-bcd7" name="4) May take one of the following Pintle Mounted weapon:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="03ab-65db-2f2f-6d69" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="971b-5dd7-1219-2f99" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Heavy Stubber"/>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="a2dc-cfdc-6585-7cac" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Multi-Laser"/>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="d148-83d7-d3e2-7a62" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
+                  <modifiers>
+                    <modifier type="set" field="name" value="Pintle Mounted Heavy Flamer"/>
+                  </modifiers>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+            <selectionEntryGroup id="5303-5faf-e5c6-b39b" name="5) May take any of the following:" hidden="false" collective="false" import="true">
+              <entryLinks>
+                <entryLink id="3e49-9c1f-6cb8-7228" name="Dozer Blade" hidden="false" collective="false" import="true" targetId="42e1-f6cf-1f2b-a492" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="febf-2d10-b8b4-516c" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+                <entryLink id="ad26-189e-a5ea-7ca5" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="831e-c358-6a8b-fdfb" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                  </costs>
+                </entryLink>
+                <entryLink import="true" name="Searchlights" hidden="false" id="20eb-aae-892a-7ebc" type="selectionEntry" targetId="4ae3-79b4-6051-505e">
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="64-4403-8bd3-8a8d" includeChildSelections="false"/>
+                  </constraints>
+                </entryLink>
+                <entryLink import="true" name="Smoke Launchers" hidden="false" id="4c53-402f-4f82-8293" type="selectionEntry" targetId="0873-34dd-e52d-d33c">
+                  <constraints>
+                    <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d9a7-b0f0-e7e8-2e79" includeChildSelections="false"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+          </selectionEntryGroups>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="160"/>
+          </costs>
+        </selectionEntry>
+      </selectionEntries>
       <infoLinks>
         <infoLink id="5ee1-217d-bbbf-01be" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
         <infoLink id="6b86-310f-4740-fbb7" name="Independent Fire Control" hidden="false" type="rule" targetId="64ca-719e-b563-e3df"></infoLink>
@@ -8552,156 +9596,9 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
         <categoryLink id="c98c-1e49-f597-b96b" name="Third-line Unit Sub-type" hidden="false" targetId="cdaa-645b-fda7-8556" primary="false"/>
         <categoryLink id="1dd4-afa1-484c-6dc2" name="Reinforced Sub-type:" hidden="false" targetId="9b0d-738c-10e4-4ec1" primary="false"/>
         <categoryLink name="SA or IM Unit" hidden="false" id="6fd7-ced4-3f66-597b" targetId="4aca-2849-7f41-0200" primary="false"/>
-        <categoryLink targetId="0ea2-efb5-b7af-226e" id="f1ad-6221-eddc-5565" primary="false" name="Fast Sub-type:"/>
       </categoryLinks>
-      <selectionEntryGroups>
-        <selectionEntryGroup id="1acb-b4b5-6e27-78fd" name="1) May exchange its Hull (Front) Mounted battlecannon for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="abdb-32fb-e348-8145">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1cd3-036b-94aa-d8c7" type="min"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a07f-714f-ee71-a192" type="max"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="abdb-32fb-e348-8145" name="Battle Cannon" hidden="false" collective="false" import="true" targetId="7638-4f76-51f0-b0fa" type="selectionEntry"/>
-            <entryLink id="88de-8066-537c-a1a0" name="Vanquisher Battle Cannon w/ Co-Axial Autocannon" hidden="false" collective="false" import="true" targetId="ea4a-7e8d-4ea3-a24c" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
-              </costs>
-            </entryLink>
-            <entryLink id="2e66-ab8b-9d9a-4c8e" name="Gravis Lascannon" hidden="false" collective="false" import="true" targetId="1fe0-7c96-5200-0e39" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="fb90-1c3e-4993-6023" name="2) May exchange its Hull (Front) Mounted heavy bolter for one of the following:" hidden="false" collective="false" import="true" defaultSelectionEntryId="9570-b2d9-0d35-c00e">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1a23-68f3-29c2-cb54" type="max"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="571d-718f-73c9-3183" type="min"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="9570-b2d9-0d35-c00e" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry"/>
-            <entryLink id="8830-7f3d-2676-5037" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry"/>
-            <entryLink id="cbf6-a860-d07e-9f3c" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry"/>
-            <entryLink id="0448-b4e1-c1f0-d8b4" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry"/>
-            <entryLink id="66b0-8abd-3750-ea6d" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-            <entryLink id="4341-916e-2971-4715" name="Demolisher Cannon" hidden="false" collective="false" import="true" targetId="1d4a-05a3-1589-915d" type="selectionEntry" publicationId="9fab-fea7-a93c-2074" page="154">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="1e73-8b3b-dd65-6cc0" name="3) May exchange its Hull (Left) &amp; Hull (Right) Mounted heavy bolters for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="e3ec-edd2-7ad8-24ab">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e443-9b9d-a54b-e78e" type="min"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="851b-3d53-0fff-b5dc" type="max"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="e3ec-edd2-7ad8-24ab" name="Heavy Bolter" hidden="false" collective="false" import="true" targetId="07fd-c24a-9235-4206" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Heavy Bolter"/>
-              </modifiers>
-            </entryLink>
-            <entryLink id="aee3-71d3-2b16-0eb3" name="Autocannon" hidden="false" collective="false" import="true" targetId="56b3-de09-9fea-deb6" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Autocannon"/>
-              </modifiers>
-            </entryLink>
-            <entryLink id="6ae9-37a7-a7d2-20c9" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Multi-Laser"/>
-              </modifiers>
-            </entryLink>
-            <entryLink id="5aa4-2c38-d873-8983" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Heavy Flamer"/>
-              </modifiers>
-            </entryLink>
-            <entryLink id="c533-875f-79f8-9270" name="Lascannon" hidden="false" collective="false" import="true" targetId="b252-5a86-6e0f-218b" type="selectionEntry" publicationId="9fab-fea7-a93c-2074" page="154">
-              <modifiers>
-                <modifier type="set" field="name" value="Hull (Left) &amp; Hull (Right) Mounted Lascannon"/>
-              </modifiers>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="94e8-97c0-4e49-bcd7" name="4) May take one of the following Pintle Mounted weapon:" hidden="false" collective="false" import="true">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="03ab-65db-2f2f-6d69" type="max"/>
-          </constraints>
-          <entryLinks>
-            <entryLink id="971b-5dd7-1219-2f99" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Pintle Mounted Heavy Stubber"/>
-              </modifiers>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-            </entryLink>
-            <entryLink id="a2dc-cfdc-6585-7cac" name="Multi-Laser" hidden="false" collective="false" import="true" targetId="003b-af4b-0094-f5c3" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Pintle Mounted Multi-Laser"/>
-              </modifiers>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-            <entryLink id="d148-83d7-d3e2-7a62" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
-              <modifiers>
-                <modifier type="set" field="name" value="Pintle Mounted Heavy Flamer"/>
-              </modifiers>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-        <selectionEntryGroup id="5303-5faf-e5c6-b39b" name="5) May take any of the following:" hidden="false" collective="false" import="true">
-          <entryLinks>
-            <entryLink id="3e49-9c1f-6cb8-7228" name="Dozer Blade" hidden="false" collective="false" import="true" targetId="42e1-f6cf-1f2b-a492" type="selectionEntry">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="febf-2d10-b8b4-516c" type="max"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-            </entryLink>
-            <entryLink id="ad26-189e-a5ea-7ca5" name="Hunter-Killer Missile" hidden="false" collective="false" import="true" targetId="1bf8-72f8-c331-6900" type="selectionEntry">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="831e-c358-6a8b-fdfb" type="max"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
-              </costs>
-            </entryLink>
-            <entryLink import="true" name="Searchlights" hidden="false" id="20eb-aae-892a-7ebc" type="selectionEntry" targetId="4ae3-79b4-6051-505e">
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="64-4403-8bd3-8a8d" includeChildSelections="false"/>
-              </constraints>
-            </entryLink>
-            <entryLink import="true" name="Smoke Launchers" hidden="false" id="4c53-402f-4f82-8293" type="selectionEntry" targetId="0873-34dd-e52d-d33c">
-              <constraints>
-                <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="d9a7-b0f0-e7e8-2e79" includeChildSelections="false"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
-              </costs>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
-      </selectionEntryGroups>
       <costs>
-        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="185"/>
+        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
       </costs>
     </selectionEntry>
     <selectionEntry id="4f35-c44e-4456-31f4" name="IM - Leman Russ" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
@@ -8785,7 +9682,7 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
           <entryLinks>
             <entryLink id="be80-aa31-a7f1-a4fb" name="Heavy Flamer" hidden="false" collective="false" import="true" targetId="5507-b432-3b4c-df12" type="selectionEntry">
               <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
               </costs>
             </entryLink>
             <entryLink id="a5d6-4b05-d208-99e3" name="Heavy Stubber" hidden="false" collective="false" import="true" targetId="f227-a61a-3215-932b" type="selectionEntry">
@@ -8945,9 +9842,30 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                   </modifiers>
                 </infoLink>
               </infoLinks>
-              <entryLinks>
-                <entryLink import="true" name="Earthshaker Cannon" hidden="false" id="1f4-e2f8-5b0-b3df" type="selectionEntry" targetId="cc2e-df5f-1778-29d8"/>
-              </entryLinks>
+              <selectionEntryGroups>
+                <!--IM-ORD-SWAP-->
+                <selectionEntryGroup id="d041-bda5-e0df-0c1e" name="Liber Imperatus: Any Gun Carriage may exchange its Earthshaker Cannon for one of the following options:" hidden="false" collective="false" import="true" defaultSelectionEntryId="1f4-e2f8-5b0-b3df">
+                  <constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e47f-a8bc-d2c8-4c8c" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="910f-1147-e489-19ae" type="max"/></constraints>
+                  <selectionEntries>
+                    <selectionEntry id="f94f-715e-1a6c-edf1" name="Anvilus Autocannon Battery and Helical Targeting Array (Sub-menu)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1a04-a130-3771-ddb0" type="max"/></constraints>
+                      <entryLinks>
+                        <entryLink id="68b4-d581-7f07-5255" name="Turret Mounted Anvilus Autocannon Battery" hidden="false" collective="false" import="true" targetId="9bc8-9e49-6666-8814" type="selectionEntry"><modifiers><modifier type="set" field="name" value="Anvilus Autocannon Battery"/></modifiers><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="88af-f29c-312a-3458" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1460-58bc-4f2f-da90" type="max"/></constraints></entryLink>
+                        <entryLink id="53d2-dcef-dd4a-90d0" name="Helical Targeting Array" hidden="false" collective="false" import="true" targetId="8bad-5774-4ce5-bd19" type="selectionEntry"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0c04-bed0-6090-2cc6" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5f1c-87bf-f311-1268" type="max"/></constraints></entryLink>
+                      </entryLinks>
+                      <costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/></costs>
+                    </selectionEntry>
+                    <selectionEntry id="8839-d509-df00-5702" name="Manticore Missile Launcher (with Four Storm Eagle Missiles)" hidden="false" collective="false" import="true" type="upgrade"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4280-aab2-1ac4-04d7" type="max"/></constraints>
+                      <entryLinks>
+                        <entryLink id="4e09-a116-7b33-11c5" name="Storm Eagle Missile" hidden="false" collective="false" import="true" targetId="a976-859e-2a64-1c11" type="selectionEntry"><modifiers><modifier type="set" field="name" value="Storm Eagle Missile (x4)"/></modifiers><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0974-ca58-cd37-ca90" type="min"/><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4d59-a197-705e-d6f2" type="max"/></constraints></entryLink>
+                      </entryLinks>
+                      <costs><cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/></costs>
+                    </selectionEntry>
+                  </selectionEntries>
+                  <entryLinks>
+                    <entryLink import="true" name="Earthshaker Cannon" hidden="false" id="1f4-e2f8-5b0-b3df" type="selectionEntry" targetId="cc2e-df5f-1778-29d8"><constraints><constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9b16-58cd-6aa4-3a1f" type="max"/></constraints></entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+              </selectionEntryGroups>
             </selectionEntry>
             <selectionEntry id="0b06-8fcf-968f-9ca3" name="Medusa Gun Carriage" hidden="false" collective="true" import="true" type="model">
               <constraints>
@@ -9109,7 +10027,22 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
             </selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
-      </selectionEntryGroups>
+                  <selectionEntryGroup id="9eef-eb5c-f708-d5b4" name="Liber Imperatus: All Militia Gunners in the unit may exchange their Flak Armour for the following option:" hidden="false" collective="false" import="true">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eb9f-aa3c-9507-3fb3" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="c81b-166d-5456-f652" name="Carapace Armour" hidden="false" collective="false" import="true" targetId="9ba1-7b0c-23d0-2e6b" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fac6-d787-f70f-7337" type="max"/>
+                  </constraints>
+                  <costs>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                  </costs>
+                </entryLink>
+              </entryLinks>
+            </selectionEntryGroup>
+</selectionEntryGroups>
       <entryLinks>
         <entryLink id="4903-eb7e-e808-a8d8" name="Provenance Options" hidden="false" collective="false" import="true" targetId="5fb4-282e-7957-1492" type="selectionEntryGroup"/>
       </entryLinks>
@@ -9875,7 +10808,171 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="fc70-8151-a5d0-8e4f" name="Liber Imperatus: may exchange a Basic Close Combat Weapon for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d4f5-9fb5-6219-b638" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="fd23-d0fe-bcfa-9418" name="Ripper Gun" hidden="false" collective="false" import="true" targetId="11d3-a8aa-43f2-bc61" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9aa5-3d99-5d8f-6b97" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="edb9-9d96-4923-bd8a" name="Thunderstub" hidden="false" collective="false" import="true" targetId="bbc4-b218-ade0-80a1" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9fdf-437e-eb47-57b8" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="1470-652e-5e7c-cec0" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5a61-10b5-e502-484d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="bd34-243e-ed4e-b6a2" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c04d-782e-d378-2a36" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="9dbf-3e61-7b84-84d4" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f09a-41fc-5e73-a835" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f0b8-8a65-12e9-c055" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="55a1-9f4e-d389-af6d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="8a7e-baf9-7032-81fb" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bdf2-cf60-d5ce-a466" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="2416-7dab-4017-2330" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="af3d-d95f-c560-be7c" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="5b48-acae-7c32-23a2" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b89f-fc69-c3dc-cce7" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="1900-9041-1d81-80c1" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d8f1-42c0-d7d8-f180" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="8164-58c6-6f4b-973e" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c293-bcfc-d093-ccd3" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="3be5-cd38-77c0-e8d3" name="Augmetic Fist" hidden="false" collective="false" import="true" targetId="651b-41d8-4152-bcca" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="31e7-f21a-7e42-61be" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="32e8-f1a2-9152-51cb" name="Storm-Welder" hidden="false" collective="false" import="true" targetId="d13c-41ad-40e7-a432" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="23b8-c82b-6181-d751" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="d452-5652-1c10-907b" name="Liber Imperatus: The Ogryn Boss may exchange a Basic Close Combat Weapon for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a808-d105-1c42-17b3" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="8a8c-eb28-1bbd-cb08" name="Seismic Cannon" hidden="false" collective="false" import="true" targetId="1bc8-60c5-e2bd-b2ae" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8051-e281-5dde-c6e7" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="db3d-a380-d342-d3d6" name="Mining Laser" hidden="false" collective="false" import="true" targetId="806a-0f5c-435d-8ac5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fee9-8813-6e9f-e124" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="362d-897a-e4b8-676f" name="Arc Welder" hidden="false" collective="false" import="true" targetId="3ac3-2388-42d3-9175" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ee4e-d3f6-6ccc-48e2" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="2864-5ced-a5f5-f512" name="Heavy Rock Cutter" hidden="false" collective="false" import="true" targetId="c571-4c2d-45f9-83d5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a5d5-d265-a90e-5f25" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="da5b-877f-20a0-9b5f" name="Heavy Rock Drill" hidden="false" collective="false" import="true" targetId="d26e-bf4d-4666-b260" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8ab7-8ce5-65ae-b79a" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="38d5-dd8f-14ea-65f8" name="Heavy Rock Saw" hidden="false" collective="false" import="true" targetId="a331-c827-457c-9f6a" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4e4b-783c-6247-ac73" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <costs>
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
           </costs>
@@ -10117,7 +11214,118 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="710d-077a-4973-9999" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="7d95-f9d1-440a-67bd" id="78fc-4d53-42fb-84cc" name="Monstrous Sub-type:" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="8fe5-c5f8-883a-98b8" name="Liber Imperatus: may exchange a Basic Close Combat Weapon for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b73b-719c-5d34-6d2c" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="bc55-88ff-cb19-245b" name="Ripper Gun" hidden="false" collective="false" import="true" targetId="11d3-a8aa-43f2-bc61" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a746-80ac-d648-30cd" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="18cd-401c-f340-4f1f" name="Thunderstub" hidden="false" collective="false" import="true" targetId="bbc4-b218-ade0-80a1" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bfd1-51b2-4033-2246" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="7af3-a609-764a-aac4" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b86d-8ec9-1caa-5e1d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="7b36-dc24-46ee-6672" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8702-6cca-4fc3-2948" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="11a5-7be9-2edd-1403" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5a8e-2bff-d5fd-76ef" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f53f-3186-c10b-58f7" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ddcf-a8bb-f8e5-2918" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="5788-818f-f430-14aa" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b84b-d3b6-49a2-180c" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="fd5f-3761-fa8c-2b58" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4c2f-1eb5-fdb5-3646" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="a1aa-3932-3ee2-6356" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ce57-ea73-ac1d-fb6a" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="603a-4559-3a25-f917" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="202b-f5ee-32b4-982a" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="a260-7466-d582-792f" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aaf0-d6a8-6592-88fe" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="8c4e-3dfe-3cf4-a0ef" name="Augmetic Fist" hidden="false" collective="false" import="true" targetId="651b-41d8-4152-bcca" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="330c-c283-3473-753f" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="f7b4-2e99-e005-4cd0" name="Storm-Welder" hidden="false" collective="false" import="true" targetId="d13c-41ad-40e7-a432" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f726-3d49-fb79-b759" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="4a39-aeb5-4a66-98bb" name="Ogryn Brute w/ Chainaxe (Feral Warriors)" hidden="false" collective="false" import="true" type="model">
               <modifiers>
                 <modifier type="decrement" field="e294-7438-2d2c-2253" value="1">
@@ -10175,7 +11383,118 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                 <categoryLink targetId="66b2-c457-4d5e-8041" id="8bce-024a-4987-8fb4" name="Militia Unit Sub-type" primary="false"/>
                 <categoryLink targetId="7d95-f9d1-440a-67bd" id="f48f-639e-4003-bff2" name="Monstrous Sub-type:" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="eecf-404a-f6b9-a4bc" name="Liber Imperatus: may exchange a Basic Close Combat Weapon for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="64db-ac6e-e8c6-ef5b" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="6104-1607-7773-888f" name="Ripper Gun" hidden="false" collective="false" import="true" targetId="11d3-a8aa-43f2-bc61" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9f84-8d99-9525-96b6" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="616a-49c9-eacc-b78b" name="Thunderstub" hidden="false" collective="false" import="true" targetId="bbc4-b218-ade0-80a1" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8cbe-901a-af29-ae65" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="2d31-7b05-45fd-a34d" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1d91-5d29-2acc-3b9d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="926f-f682-d09d-781c" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f908-f651-caaf-7365" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="753d-7ea4-9b0e-a0cf" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ed59-7452-58b2-f269" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="96e1-868f-daf6-cb0c" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ade8-8426-e144-3aab" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="9a90-a58e-177e-b6de" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3b4e-48ba-5016-1a87" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="be20-a515-3e3e-75b2" name="Lascutter" hidden="false" collective="false" import="true" targetId="6331-c1b9-bf0e-d0e5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="69c5-2580-b6d8-5ae8" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="b3f5-f309-c6a8-22e4" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="98c5-46c7-c9a3-845d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="dd0d-d69c-c1ac-29bb" name="Heavy Power Weapon" hidden="false" collective="false" import="true" targetId="0170-fa38-4c12-b28b" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f4bc-900f-cfc5-d29b" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="35"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+                <selectionEntryGroup id="b00d-97ed-ce40-65b4" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c2dd-7d5c-23b1-2ff7" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="4f7e-ee81-3d1d-fb14" name="Augmetic Fist" hidden="false" collective="false" import="true" targetId="651b-41d8-4152-bcca" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="80e2-9f6d-b288-cbd8" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="d9af-bf29-a231-88f8" name="Storm-Welder" hidden="false" collective="false" import="true" targetId="d13c-41ad-40e7-a432" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e58f-b8b8-be15-9d42" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
           </selectionEntries>
         </selectionEntryGroup>
       </selectionEntryGroups>

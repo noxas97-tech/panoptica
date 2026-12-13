@@ -79,6 +79,7 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
       <categoryLinks>
         <categoryLink id="20a0-6e34-6609-9a14" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="0e45-0e50-8e46-3cd8" name="Elites:" hidden="false" targetId="7aee-565f-b0ae-294e" primary="true"/>
+        <categoryLink id="651d-70c0-57a6-b557" name="Independent Character" hidden="false" targetId="4f07-3d45-4f28-a0c6" primary="false"/>
       </categoryLinks>
     </entryLink>
     <entryLink id="cd35-7c55-1065-0fca" name="Clade Assassins (Loyalist)" hidden="false" collective="false" import="false" targetId="7363-5a05-4102-24fa" type="selectionEntry">
@@ -1191,7 +1192,19 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
                 <entryLink id="46fb-c09c-62d0-104f" name="Raptora Cadre" hidden="false" collective="false" import="true" targetId="7117-e1f5-1a14-9716" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="cc6e-66e9-4f32-81fc" name="Liber Imperatus: may exchange her Execution Blade and/or Bolt Pistol for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8874-3690-f04d-226e" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="a632-6c92-e260-ae30" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3780-4748-5c3b-f89c" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="5f4e-e93e-6483-8062" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
               <constraints>
@@ -2570,110 +2583,6 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
         <categoryLink id="5526-deb2-d4aa-dff7" name="Anathema Sub-type" hidden="false" targetId="7e5d-d73e-8ff4-7345" primary="false"/>
       </categoryLinks>
       <selectionEntryGroups>
-        <selectionEntryGroup id="63c8-c778-befe-4cb5" name="The entire unit may exchange their Vratine bolters for:" hidden="false" collective="false" import="true" defaultSelectionEntryId="129a-c1a9-4c42-49c2">
-          <constraints>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c532-dc0a-182a-b57c" type="max"/>
-            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82cf-0de9-a9c2-814a" type="min"/>
-          </constraints>
-          <selectionEntries>
-            <selectionEntry id="ed01-9d1d-6827-68bc" name="Two Pistols (default Bolt Pistols)" hidden="false" collective="false" import="true" type="upgrade">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f7c-9941-e2d1-00b4" type="max"/>
-              </constraints>
-              <costs>
-                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
-              </costs>
-            </selectionEntry>
-          </selectionEntries>
-          <entryLinks>
-            <entryLink id="9094-b7f2-a68e-dc3a" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="f611-cb6b-d269-2dcf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="2cc0-f036-4545-8565" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="181f-1c11-f7ed-1942" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="2f90-3c24-59e8-4a25" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="31a1-b9e1-2fd9-a7c5" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="f9bb-0d1b-2fcc-8031" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="74f6-2aa1-4a52-57c8" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="fb22-cfd0-73c4-7877" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
-              <modifiers>
-                <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
-                  <repeats>
-                    <repeat field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="model" repeats="1" roundUp="false"/>
-                  </repeats>
-                </modifier>
-              </modifiers>
-            </entryLink>
-            <entryLink id="129a-c1a9-4c42-49c2" name="Vratine Bolter" hidden="false" collective="false" import="true" targetId="b48a-f5cb-983d-3832" type="selectionEntry">
-              <constraints>
-                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dfe-c54d-977a-dcd5" type="max"/>
-              </constraints>
-            </entryLink>
-          </entryLinks>
-        </selectionEntryGroup>
         <selectionEntryGroup id="eb84-e14a-dc5b-9bcd" name="1) Questora" hidden="false" collective="false" import="true" defaultSelectionEntryId="687d-f5f7-0bf4-a89f">
           <constraints>
             <constraint field="selections" scope="parent" value="3" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6363-347a-80a0-a798" type="min"/>
@@ -2685,64 +2594,7 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
             </rule>
           </rules>
           <selectionEntries>
-            <selectionEntry id="687d-f5f7-0bf4-a89f" name="1) Questora w/ Unit Option" hidden="false" collective="false" import="true" type="model">
-              <modifiers>
-                <modifier type="set" field="name" value="Questora w/ Charnabal Sabre">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="30c2-57eb-5bbe-be0b" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Power Axe">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c066-2ace-f68c-e440" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Vratine Bolter">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b48a-f5cb-983d-3832" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Power Lance">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a4c8-c8ff-87f2-1ac9" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Charnabal Tabar">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4611-c33e-f360-7246" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Assault Needler">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="e017-f671-bcf1-0179" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Charnabal Glaive">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="c07c-35e6-4616-ef25" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Power Sword">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a3cd-aa97-a148-2309" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Power Maul">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="0df4-c67e-cf64-82e0" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="name" value="Questora w/ Flamer">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="9f41-82e2-90f6-973a" type="equalTo"/>
-                  </conditions>
-                </modifier>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
+            <selectionEntry id="687d-f5f7-0bf4-a89f" name="1) Questora w/ Vratine Bolter (or exchange)" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0a55-08d6-0507-c618" type="max"/>
               </constraints>
@@ -2827,6 +2679,73 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
                 <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="b746-2c0a-4785-b50b" name="Infantry:" primary="false"/>
               </categoryLinks>
               <selectionEntryGroups>
+                <selectionEntryGroup id="63c8-c778-befe-4cb5" name="Any model in the unit may exchange their Vratine Bolter for one of the following options:" hidden="false" collective="false" import="true" defaultSelectionEntryId="129a-c1a9-4c42-49c2">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c532-dc0a-182a-b57c" type="max"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="82cf-0de9-a9c2-814a" type="min"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="9094-b7f2-a68e-dc3a" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="f611-cb6b-d269-2dcf" name="Flamer" hidden="false" collective="false" import="true" targetId="9f41-82e2-90f6-973a" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="2cc0-f036-4545-8565" name="Power Axe" hidden="false" collective="false" import="true" targetId="c066-2ace-f68c-e440" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="181f-1c11-f7ed-1942" name="Power Maul" hidden="false" collective="false" import="true" targetId="0df4-c67e-cf64-82e0" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="2f90-3c24-59e8-4a25" name="Power Lance" hidden="false" collective="false" import="true" targetId="a4c8-c8ff-87f2-1ac9" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="31a1-b9e1-2fd9-a7c5" name="Power Sword" hidden="false" collective="false" import="true" targetId="a3cd-aa97-a148-2309" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="f9bb-0d1b-2fcc-8031" name="Charnabal Glaive" hidden="false" collective="false" import="true" targetId="c07c-35e6-4616-ef25" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="74f6-2aa1-4a52-57c8" name="Charnabal Sabre" hidden="false" collective="false" import="true" targetId="30c2-57eb-5bbe-be0b" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="fb22-cfd0-73c4-7877" name="Charnabal Tabar" hidden="false" collective="false" import="true" targetId="4611-c33e-f360-7246" type="selectionEntry">
+                      <modifiers>
+                        <modifier type="increment" field="d2ee-04cb-5f8a-2642" value="5">
+                        </modifier>
+                      </modifiers>
+                    </entryLink>
+                    <entryLink id="129a-c1a9-4c42-49c2" name="Vratine Bolter" hidden="false" collective="false" import="true" targetId="b48a-f5cb-983d-3832" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dfe-c54d-977a-dcd5" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
                 <selectionEntryGroup name="Any model in the unit may exchange a bolt pistol for one of the following:" id="7496-6493-5830-79f1" hidden="false" collective="false" import="true" defaultSelectionEntryId="7312-d7d7-7c7b-b0f2">
                   <constraints>
                     <constraint type="min" value="1" field="selections" scope="parent" shared="true" id="5306-6e1f-1fff-a3eb" percentValue="false" includeChildSelections="false" includeChildForces="false"/>
@@ -2851,16 +2770,48 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
+                              <selectionEntryGroup id="5a5c-aa24-fbbc-6e6b" name="Liber Imperatus: may exchange their Vratine Bolter for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5b27-cf92-a686-363b" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="4b2a-8624-db06-9caf" name="Minor Combi-Weapon" hidden="false" collective="false" import="true" targetId="22e1-bc12-d29f-5f22" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c4be-1286-e72b-41c0" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="3222-3fb7-bc1a-4704" name="Magna Combi-Weapon" hidden="false" collective="false" import="true" targetId="b292-5b1b-5699-88b5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="27c8-7427-9216-4794" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="6499-5eca-d49d-3616" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1f13-be1f-b4b2-8267" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="d5b7-4494-a197-8ed6" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b419-a094-7a75-763e" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
             </selectionEntry>
             <selectionEntry id="ab3d-ff19-d1d7-5aee" name="1) Questora w/ Pistols" hidden="false" collective="false" import="true" type="model">
-              <modifiers>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="0" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="185e-b4cd-9ca0-db2b" type="max"/>
               </constraints>
@@ -2946,7 +2897,46 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
+                              <selectionEntryGroup id="c140-c929-d525-414a" name="Liber Imperatus: may exchange their Vratine Bolter for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4f35-6430-28e3-f899" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="1f53-fcbf-bda6-8630" name="Minor Combi-Weapon" hidden="false" collective="false" import="true" targetId="22e1-bc12-d29f-5f22" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5f33-a5a2-6e38-1111" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="b3cb-3dd8-28d6-b1b1" name="Magna Combi-Weapon" hidden="false" collective="false" import="true" targetId="b292-5b1b-5699-88b5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9def-2e3c-da21-990f" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="72c7-4695-f279-6c5c" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1279-86f7-4fc1-5c44" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="c44d-1362-b486-ebca" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a81a-b4ae-28dc-2ceb" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
               <entryLinks>
                 <entryLink id="caf1-bdc6-ac3a-df9e" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="4fd8-9e1f-ae28-3004" type="selectionEntry">
                   <constraints>
@@ -2990,13 +2980,6 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
               </categoryLinks>
             </selectionEntry>
             <selectionEntry id="ee7c-6dad-729c-2139" name="2) Questora w/ Special Options" hidden="false" collective="false" import="true" type="model">
-              <modifiers>
-                <modifier type="set" field="hidden" value="true">
-                  <conditions>
-                    <condition field="selections" scope="693f-759a-8637-d6ea" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="ed01-9d1d-6827-68bc" type="equalTo"/>
-                  </conditions>
-                </modifier>
-              </modifiers>
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8ba8-996c-d2ae-cc55" type="max"/>
               </constraints>
@@ -3159,7 +3142,46 @@ In addition, the Leadership Characteristic of a model with the Anathema Unit Sub
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
+                              <selectionEntryGroup id="3fcc-22c5-d923-37cb" name="Liber Imperatus: may exchange their Vratine Bolter for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dcbb-493c-d90a-746d" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="a9b9-6777-50dc-304f" name="Minor Combi-Weapon" hidden="false" collective="false" import="true" targetId="22e1-bc12-d29f-5f22" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fe15-238e-37b2-d014" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="787c-ff94-75aa-1ad4" name="Magna Combi-Weapon" hidden="false" collective="false" import="true" targetId="b292-5b1b-5699-88b5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b149-a71d-c702-a763" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="1a1d-3d29-b964-3be1" name="Plasma Gun" hidden="false" collective="false" import="true" targetId="f0d1-332b-c719-ede7" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cfa3-681c-1fd9-d02f" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="c8fc-c495-152f-2954" name="Meltagun" hidden="false" collective="false" import="true" targetId="4ebd-57e0-3560-e568" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3ff9-f9f6-b203-5e0d" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
               <entryLinks>
                 <entryLink id="d95e-2ac0-45a1-cbff" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="4fd8-9e1f-ae28-3004" type="selectionEntry">
                   <constraints>
@@ -3418,7 +3440,22 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="2781-a832-1b3e-ec05" name="Liber Imperatus: may exchange their Vratine Armour for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8d22-6ad4-f8be-a2d7" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="7f5b-8173-beb4-db74" name="Artificer Armour" hidden="false" collective="false" import="true" targetId="583e-62cb-53f1-f952" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7195-d34b-79bd-24f2" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="0cb3-0ae8-2054-987b" name="Frag Grenades" hidden="false" collective="false" import="true" targetId="cf9c-327b-3449-00d7" type="selectionEntry">
               <constraints>
@@ -3599,7 +3636,7 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                     <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7ac4-f953-a658-d572" type="max"/>
                   </constraints>
                   <costs>
-                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                    <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
                   </costs>
                 </entryLink>
               </entryLinks>
@@ -4008,7 +4045,22 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="970b-1e42-a191-1040" name="Liber Imperatus: may exchange their Vratine Bolter for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e0ab-e4a0-9b43-581d" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="2309-d01b-8e18-5598" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d428-f73b-a332-9103" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="339d-1d0b-0db3-89fc" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
               <constraints>
@@ -4108,7 +4160,24 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <categoryLink targetId="7e5d-d73e-8ff4-7345" id="20d5-118b-494f-9305" name="Anathema Sub-type" primary="false"/>
                 <categoryLink targetId="8b4f-bfe2-ce7b-f1b1" id="4b1b-6dea-4456-9b5d" name="Infantry Unit Type" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="d957-20de-9d00-c8a5" name="Liber Imperatus: may exchange their Vratine Bolter for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8d68-b532-e4d0-1bbb" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="eaed-61ac-57c9-5864" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8089-8af6-8c5d-4186" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="1535-2e39-86f7-d64e" name="Eradicator w/ options" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="36c8-870d-6108-c88e" type="max"/>
@@ -4176,7 +4245,22 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
+                              <selectionEntryGroup id="79ec-fb24-c6c4-ed6d" name="Liber Imperatus: may exchange their Vratine Bolter for the following option:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b0eb-aa15-ba48-3513" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="f158-953f-5ae6-1111" name="Assault Needler" hidden="false" collective="false" import="true" targetId="e017-f671-bcf1-0179" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3bad-3d5b-77a1-2531" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
               <entryLinks>
                 <entryLink id="fe97-0f0e-1a69-fda4" name="Krak Grenades" hidden="false" collective="false" import="true" targetId="99df-2421-acf7-a5ad" type="selectionEntry">
                   <constraints>
@@ -5060,6 +5144,9 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
       <rules>
         <rule id="e946-78a7-2402-4a16" name="Pursuit Beasts" publicationId="15a4-fc68-502d-48a9" hidden="false">
           <description>A Pursuer Cadre may include a number of Pursuit Beasts</description>
+        </rule>
+        <rule id="1821-b5b6-56d6-07b7" name="Cerebral Pacifiers" hidden="false">
+          <description>A model with this special rule never suffers any penalties to its Leadership Characteristic from the Anathema Unit Sub-type.</description>
         </rule>
       </rules>
       <infoLinks>
@@ -6213,7 +6300,30 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <constraint type="max" value="1" field="selections" scope="parent" shared="true" id="3a64-d118-55d8-3ec1" includeChildSelections="false"/>
               </constraints>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="8ece-770b-e7fb-add8" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1637-3c57-d3f4-9dae" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="999f-9a1a-5372-6b4f" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a15f-2576-8c5a-cf16" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="7b4a-dc45-caf8-ac86" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="64ea-a067-a5e1-92a6" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
         </selectionEntry>
         <selectionEntry id="39a2-688f-ecfc-33e3" name="Subjugator Mistress" hidden="false" collective="false" import="true" type="model">
           <constraints>
@@ -6336,7 +6446,30 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 </entryLink>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="fc0f-22a0-77e3-1ede" name="Liber Imperatus: may select one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d2a2-1b1e-dd34-a437" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="4165-7443-195d-aa14" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8e3f-d577-87c4-7fe7" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                    <entryLink id="d11f-755c-3d8d-bda4" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7143-b32a-826d-b53b" type="max"/>
+                      </constraints>
+                      <costs>
+                        <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+                      </costs>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="251e-76cd-d7b5-04b1" name="Vratine Armour" hidden="false" collective="false" import="true" targetId="d466-63c8-7784-cd84" type="selectionEntry">
               <constraints>
@@ -7800,7 +7933,19 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <entryLink id="82f9-9a9f-9f68-6f01" name="Raptora Cadre" hidden="false" collective="false" import="true" targetId="7117-e1f5-1a14-9716" type="selectionEntry"/>
               </entryLinks>
             </selectionEntryGroup>
-          </selectionEntryGroups>
+                          <selectionEntryGroup id="cdb1-ec9e-cd13-4185" name="Liber Imperatus: may exchange her Execution Blade and/or Bolt Pistol for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="99e8-231d-2c1c-8ee9" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="cae0-729c-eb0f-217f" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="4124-7f8f-142d-b554" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
           <entryLinks>
             <entryLink id="539a-7d21-c4ba-4eec" name="Silent Sisterhood (Chamber of Obivion)" hidden="false" collective="false" import="true" targetId="7856-71cb-a1fb-bc43" type="selectionEntry">
               <constraints>
@@ -7985,7 +8130,31 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <categoryLink targetId="6399-5c65-7833-1025" id="b191-5e2a-48c5-abdf" name="Line Sub-type:" primary="false"/>
                 <categoryLink targetId="7e5d-d73e-8ff4-7345" id="1aec-d49e-49d2-aa1a" name="Anathema Sub-type" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="55be-256d-dd6d-4e1c" name="Liber Imperatus: may exchange their Execution Blade for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="64be-b5b3-b0d5-f9bb" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="59cb-7b22-fc5c-4e3e" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cd87-a235-88b3-40fe" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="14b8-f865-731e-909e" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="97d2-c9b3-bfd8-37d5" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="37db-18bb-4b9f-5d61" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6683-2e1e-556e-4bf0" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="feee-7064-0491-2bba" name="Raptora w/ Hand Flamer &amp; Execution Blade" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="104e-e780-9244-9707" type="max"/>
@@ -8049,7 +8218,31 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <categoryLink targetId="6399-5c65-7833-1025" id="b59c-e5f4-42e4-9123" name="Line Sub-type:" primary="false"/>
                 <categoryLink targetId="7e5d-d73e-8ff4-7345" id="a371-7b59-4f08-a418" name="Anathema Sub-type" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="83a7-ac26-a146-4b04" name="Liber Imperatus: may exchange their Execution Blade for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7936-3d56-ec94-280d" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="9f8d-2876-4987-d503" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d3f6-641f-6e4b-eab8" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="5a81-4473-9bc7-dafd" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5e51-1c28-4da3-5544" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="db14-5f33-12bc-ab6a" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bf2a-3a32-56da-7e5a" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="b391-8afe-9d4f-c87a" name="Raptora w/ Needle Pistol &amp; Execution Blade" hidden="false" collective="false" import="true" type="model">
               <constraints>
                 <constraint field="selections" scope="parent" value="9" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="05ed-07c2-e6ed-e081" type="max"/>
@@ -8113,7 +8306,31 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                 <categoryLink targetId="6399-5c65-7833-1025" id="7804-ee65-437a-9715" name="Line Sub-type:" primary="false"/>
                 <categoryLink targetId="7e5d-d73e-8ff4-7345" id="7dd9-b381-4011-af51" name="Anathema Sub-type" primary="false"/>
               </categoryLinks>
-            </selectionEntry>
+            <selectionEntryGroups>
+                <selectionEntryGroup id="2fe3-f53e-3704-aebb" name="Liber Imperatus: may exchange their Execution Blade for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7985-8b39-180d-1aa2" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="3427-4077-c122-f1fd" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1a1f-29dd-d2da-f5b2" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="1cf9-7cde-38df-2c07" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="25eb-5246-8282-b3c9" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="93b0-b4bd-7b47-ea51" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="983f-fcd3-6c73-54ec" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
+</selectionEntry>
             <selectionEntry id="15a2-7606-593d-23ee" name="Raptora w/ Options" hidden="false" collective="false" import="true" type="model">
               <infoLinks>
                 <infoLink id="fe8b-2233-0059-b822" name="Raptora" hidden="false" targetId="f95e-9b9e-28c7-65e4" type="profile"/>
@@ -8211,7 +8428,29 @@ No more than one Knight Vestal may be assigned to any given unit. Once assigned
                     </entryLink>
                   </entryLinks>
                 </selectionEntryGroup>
-              </selectionEntryGroups>
+                              <selectionEntryGroup id="5ccc-8db6-bc26-bdbb" name="Liber Imperatus: may exchange their Execution Blade for one of the following options:" hidden="false" collective="false" import="true">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a4fe-8804-3404-92df" type="max"/>
+                  </constraints>
+                  <entryLinks>
+                    <entryLink id="1f8f-6b5f-8af8-f872" name="Power Weapon" hidden="false" collective="false" import="true" targetId="d2db-7598-f55f-86fe" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="532c-5cc0-a6f2-2f19" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="f136-a552-2efc-f4e6" name="Charnabal Weapon" hidden="false" collective="false" import="true" targetId="e749-ba9b-bb76-a7d9" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e32d-5d41-8289-759b" type="max"/>
+                      </constraints>
+                    </entryLink>
+                    <entryLink id="d548-6d9c-8aa2-c01f" name="Indictor Axe" hidden="false" collective="false" import="true" targetId="728a-1812-449c-bba5" type="selectionEntry">
+                      <constraints>
+                        <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fd29-8b23-5838-8bb7" type="max"/>
+                      </constraints>
+                    </entryLink>
+                  </entryLinks>
+                </selectionEntryGroup>
+</selectionEntryGroups>
               <entryLinks>
                 <entryLink id="a548-192f-125c-562c" name="Voidsheen Cloak" hidden="false" collective="false" import="true" targetId="9449-eb87-30c1-43c0" type="selectionEntry">
                   <constraints>
