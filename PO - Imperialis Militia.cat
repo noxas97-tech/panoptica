@@ -403,6 +403,17 @@
                 <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Character, Light, Skirmish, Militia)</characteristic>
               </characteristics>
+              <modifierGroups>
+                <modifierGroup>
+                  <comment>v114-ch-2</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b669-a356-d5d1-53b8" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+              </modifierGroups>
             </profile>
           </profiles>
           <infoLinks>
@@ -685,6 +696,17 @@
                     <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish)</characteristic>
                   </characteristics>
+                  <modifierGroups>
+                    <modifierGroup>
+                      <comment>v114-ch-2</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b669-a356-d5d1-53b8" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                      </modifiers>
+                    </modifierGroup>
+                  </modifierGroups>
                 </profile>
               </profiles>
               <infoLinks>
@@ -833,6 +855,17 @@
                     <characteristic name="Save" typeId="e593-6b3c-f169-04f0">5+</characteristic>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish)</characteristic>
                   </characteristics>
+                  <modifierGroups>
+                    <modifierGroup>
+                      <comment>v114-ch-2</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="b669-a356-d5d1-53b8" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                      </modifiers>
+                    </modifierGroup>
+                  </modifierGroups>
                 </profile>
               </profiles>
               <infoLinks>

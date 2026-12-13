@@ -904,3 +904,41 @@ Checked and already enforced by hiding the Rite: Loyalist/Traitor limits on The 
 Still text only (the builder cannot check these, or they are in-game rules): Warlord requirements (for example "must be the Warlord", "Warlord must have a Spatha bike or boarding shield"); deployment and Reserves rules; "more units of X than Y" counts for Rukal Breacher Battalion and Breacher Spearhead; Bolt From Blue Skies bikes for every Independent Character and Movement 16 for Heavy Support and Lords of War beyond the units already hidden; maximum squad size for Tactica Obliqua and The Storm of War Compulsory Troops; shielded Heavy units counting as Compulsory Troops in Breacher Spearhead; the Heavy Sub-type from Breacher Spearhead shields is a note on the upgrade.
 
 Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged; rerun changes nothing. Not load-tested in New Recruit.
+
+## v114 - Imperialis Militia Provenances of War (13 Dec 2026)
+
+Script: tools/v114.py (needs tools/fx.py and tools/xt.py; idempotent; run after v113.py).
+
+Method: all 26 Provenances were listed with their text next to every modifier that reacts to them (tools/opts2.py). Provenances 1 to 19 (GW list plus Panoptica changes) were already modelled. The seven Liber Imperatus Provenances (20 to 26) had their text only, and the "Liber Imperatus additions" to older Provenances were text only. Built:
+
+- Mutual exclusions ("may not be chosen in conjunction with") for Acolytes of the Saviour Emperor, Knight World, Mark of the Aeldari, Ratling Enclave, Trailblazers, Voidborne Raiders, in both directions with Kinfolk Helots, Abhuman Muster, Debased Rabble, Tainted Flesh and Ogryn Conscripts.
+- Acolytes of the Saviour Emperor: Discipline Master Cadres hidden. (Loyalist only was already enforced.)
+- Ratling Enclave: Ratling Squads as Troops; BS +1, I +1, M -1, WS -1, S -1, T -1 on the 24 Militia Infantry/Cavalry profiles that Kinfolk Helots already modifies (Ratling Squads are not changed); Force Commander Longlas or Sniper Rifle +10.
+- Ogryn Conscripts: Ogryn Beastmasters as Fast Attack.
+- Knight World: one Armiger Helverin Talon and one Armiger Warglaive Talon available as Heavy Support (the book allows a single Talon of either kind; the "either" is not enforced).
+- Trailblazers: Reconnaissance Squads gain Line, lose Support Squad, BS +1; Command Cadres and Grenadier Squads may take Longlas or Sniper Rifles at +10 per model.
+- Cyber-augmetics: Enginseer Auxilia Detachments gain Line. Legacy of the Great Crusade: Mounted Command Cadre BS +1.
+- New entries in the shared "Provenance Options" group (same convention as Relic Arms, Blessed Arms, Frenzon): Mark of the Aeldari Lasblasters (free), Shuriken Catapults (+20 per unit), Shuriken Pistols (+10 per unit), Force Commander Shuriken Pistol (free) or Fusion Pistol (+10), Plasma Grenades (free); Mining Colony tools (up to two of Heavy Rock Saw +5, Drill +10, Cutter +15), Seismic Cannon +10 / Mining Laser +15 for a Heavy Stubber, Heavy Seismic Cannon / Heavy Mining Laser for a Lascannon; Voidborne Raiders Boarding Shield (Force Commander free, other Characters +5, whole Command Cadre or Grenadier Squad +25) and Combat Shields for an Infantry Squad +20; Debased Rabble / Tainted Flesh Force Commander Tainted Blade, Axe or Maul +5; Kinfolk Helots Power Pack tools (up to two of Circular Stone Saw +5, Stone Burner +10, Gem Extractor +10, Kinfolk Arc Welder +15).
+
+These options are unit-level purchases with the weapon profile attached. They do not remove the weapon they replace from the model's list, which is how the older Provenance options already work.
+
+Still text only: Acolytes "every Compulsory Troops unit needs a Demagogue"; Knight World "army must include a Knight" and the Lord of War allowance; Mining Colony Hades Breaching Drill / Goliath as Dedicated Transports; Ogryn Conscripts Chimera as Dedicated Transport; Armoury of Old Night Carnodon and Hellhound weapon swaps and Relic Arms for Mounted Command Cadres; Survivors of the Dark Age pintle twin-linked bolter; Voidborne Raiders Heavy Sub-type; "one level lower" and other Allies Matrix changes; Mark of the Aeldari Xenos Allegiance.
+
+Checks: all files parse; dangling links 4 and duplicate ids 81, unchanged; rerun changes nothing. Not load-tested in New Recruit.
+
+## v115 - Solar Auxilia Cohort Doctrine limits (tools/v115.py)
+
+Second half of the non-Legion army option pass. Solar Auxilia Cohort Doctrines, Blackshields Oaths and Daemon Ætheric Dominions were compared with their text and were already modelled, apart from five Solar Auxilia limits that were text only:
+
+- Legion-Sworn Cohorts: can only be picked in an Allied Detachment.
+- Scourge Pattern Cohorts: Primary Detachment only, and no Allied Detachment in the army.
+- Siege Pattern Cohorts: Primary Detachment only.
+- Armoured Fist Pattern Cohorts: no Fortification choice.
+
+Still text only: Armoured Fist Warlord and Movement 0 limits, Siege Pattern "must take a Dedicated Transport or Defence Line" beyond the existing minimums, Feral Pattern weapon options. Custodes, Sisters of Silence, Mechanicum, Questoris, Titan Legions and Traders Militant have no army-level option group to enforce.
+
+## v116 - Callidus Phase Sword (tools/v116.py)
+
+Reported by L: the Clade Callidus Assassin's Phase Sword showed no weapon profile. The entry existed but its four characteristics were empty. Filled from Liber Imperium p117: Range -, Str 3, AP 1, Melee, Rending (5+), Phase Shift. Also fixed "Saves of Damage Mitigation" to "or" in Phase Shift and Synaptic Disruptor.
+
+All other Assassin weapon profiles (seven Clades, 13 weapons) were compared with Liber Imperium and the Panoptica replacements (Exitus Rifle, Animus Blast, Hookfang) and match. Wargear lists, Panoptica Wounds 3 and added special rules are present.

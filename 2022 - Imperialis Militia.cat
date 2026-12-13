@@ -85,6 +85,12 @@
             </conditionGroup>
           </conditionGroups>
         </modifier>
+        <modifier type="set" field="hidden" value="true">
+          <comment>v114-hide-20</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="4cbf-7010-dd3b-a9aa" type="equalTo"/>
+          </conditions>
+        </modifier>
       </modifiers>
       <categoryLinks>
         <categoryLink id="b6c4-fb0a-73cf-a7d1" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
@@ -199,6 +205,14 @@
         <categoryLink id="43c4-e562-db15-2051" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
         <categoryLink id="0915-da10-e519-d165" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
       </categoryLinks>
+      <modifiers>
+        <modifier type="add" field="category" value="6399-5c65-7833-1025">
+          <comment>v114-cat-25-line</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink id="1c69-43b8-dd54-7cb0" name="IM - Medicae Detachment" hidden="false" collective="false" import="false" targetId="64e6-42ff-959d-02a1" type="selectionEntry">
       <categoryLinks>
@@ -681,6 +695,14 @@
         <categoryLink targetId="7aee-565f-b0ae-294e" id="5ba3-f937-6924-8843" primary="true" name="Elites:"/>
         <categoryLink targetId="36c3-e85e-97cc-c503" id="d661-1a7b-95e3-aeba" primary="false" name="Unit:"/>
       </categoryLinks>
+      <modifiers>
+        <modifier type="add" field="category" value="6399-5c65-7833-1025">
+          <comment>v114-cat-5-line</comment>
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="ec5e-00ea-dd9c-3313" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
     </entryLink>
     <entryLink import="true" name="Imperialis Militia Kinfolk Exo-Driller Team" hidden="false" id="961e-b438-25a6-8a9f" type="selectionEntry" targetId="eda0-7dd7-49f7-b031">
       <categoryLinks>
@@ -910,6 +932,68 @@
         <categoryLink targetId="36c3-e85e-97cc-c503" id="4566-fdd0-dbef-304a" primary="false" name="Unit:"/>
       </categoryLinks>
     </entryLink>
+    <entryLink id="d179-f9e2-7b06-1e9a" name="Imperialis Militia Ratling Squad" hidden="true" collective="false" import="true" targetId="0c7f-3ef1-46e1-bfac" type="selectionEntry">
+      <comment>v114 Ratling Enclave</comment>
+      <modifiers>
+        <modifier type="set" field="hidden" value="false">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="74d6-7202-4683-deac" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="6169-f329-df53-7660" name="Troops:" hidden="false" targetId="9b5d-fac7-799b-d7e7" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="ee32-12f3-83e2-42b9" name="Imperialis Militia Ogryn Beastmasters" hidden="true" collective="false" import="true" targetId="c3ce-4dd3-43e8-9956" type="selectionEntry">
+      <comment>v114 Ogryn Conscripts</comment>
+      <modifiers>
+        <modifier type="set" field="hidden" value="false">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="07d0-18a3-ce4d-c1b4" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <categoryLinks>
+        <categoryLink id="674d-f416-4ebd-2bbc" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="e18f-801f-78a2-d11b" name="Fast Attack:" hidden="false" targetId="20ef-cd01-a8da-376e" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="5f37-ae1d-8ecb-2772" name="Armiger Helverin Talon" hidden="true" collective="false" import="true" targetId="bd5d-61fa-d2f6-45a2" type="selectionEntry">
+      <comment>v114 Knight World</comment>
+      <modifiers>
+        <modifier type="set" field="hidden" value="false">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2daa-9a48-a9af-9d09" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="f34f-8412-82f0-072d" type="max"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="2ebc-316b-ae00-8880" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="e12f-299c-5be1-1762" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
+    <entryLink id="6e72-7dd2-8a36-37e1" name="Armiger Warglaive Talon" hidden="true" collective="false" import="true" targetId="df92-71d6-bf1a-d62e" type="selectionEntry">
+      <comment>v114 Knight World</comment>
+      <modifiers>
+        <modifier type="set" field="hidden" value="false">
+          <conditions>
+            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2daa-9a48-a9af-9d09" type="equalTo"/>
+          </conditions>
+        </modifier>
+      </modifiers>
+      <constraints>
+        <constraint field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" id="3f9a-2730-de4f-9d11" type="max"/>
+      </constraints>
+      <categoryLinks>
+        <categoryLink id="72dd-b7c3-d7bd-a2fd" name="Unit:" hidden="false" targetId="36c3-e85e-97cc-c503" primary="false"/>
+        <categoryLink id="e43f-e5c6-9643-1cbe" name="Heavy Support:" hidden="false" targetId="7031-469a-1aeb-eab0" primary="true"/>
+      </categoryLinks>
+    </entryLink>
   </entryLinks>
   <sharedSelectionEntries>
     <selectionEntry id="aa19-eda7-e81e-9868" name="IM - Force Commander" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
@@ -1002,6 +1086,20 @@
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -1776,6 +1874,20 @@ Unless noted, the effects of any rules featured in the Provenance’s descriptio
                         </modifier>
                       </modifiers>
                     </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                      </modifiers>
+                    </modifierGroup>
                   </modifierGroups>
                   <characteristics>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Character)</characteristic>
@@ -2153,6 +2265,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -2595,6 +2721,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Character)</characteristic>
@@ -2912,6 +3052,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia)</characteristic>
@@ -3149,6 +3303,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -3598,6 +3766,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                             </modifier>
                           </modifiers>
                         </modifierGroup>
+                        <modifierGroup>
+                          <comment>v114-ch-24</comment>
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                          </conditions>
+                          <modifiers>
+                            <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                            <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                            <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                            <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                            <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                            <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                          </modifiers>
+                        </modifierGroup>
                       </modifierGroups>
                       <characteristics>
                         <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Line, Character)</characteristic>
@@ -3697,6 +3879,20 @@ Note that only Militia Medicae selected as part of a Detachment with the Ogryn C
                                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                               </conditions>
                             </modifier>
+                          </modifiers>
+                        </modifierGroup>
+                        <modifierGroup>
+                          <comment>v114-ch-24</comment>
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                          </conditions>
+                          <modifiers>
+                            <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                            <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                            <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                            <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                            <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                            <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                           </modifiers>
                         </modifierGroup>
                       </modifierGroups>
@@ -4427,6 +4623,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                             </modifier>
                           </modifiers>
                         </modifierGroup>
+                        <modifierGroup>
+                          <comment>v114-ch-24</comment>
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                          </conditions>
+                          <modifiers>
+                            <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                            <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                            <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                            <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                            <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                            <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                          </modifiers>
+                        </modifierGroup>
                       </modifierGroups>
                       <characteristics>
                         <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Character)</characteristic>
@@ -4672,6 +4882,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                                 <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                               </conditions>
                             </modifier>
+                          </modifiers>
+                        </modifierGroup>
+                        <modifierGroup>
+                          <comment>v114-ch-24</comment>
+                          <conditions>
+                            <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                          </conditions>
+                          <modifiers>
+                            <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                            <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                            <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                            <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                            <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                            <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                           </modifiers>
                         </modifierGroup>
                       </modifierGroups>
@@ -5094,6 +5318,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Line)</characteristic>
@@ -5432,6 +5670,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -6026,6 +6278,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                         </modifier>
                       </modifiers>
                     </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                      </modifiers>
+                    </modifierGroup>
                   </modifierGroups>
                   <characteristics>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Heavy, Militia, Skirmish)</characteristic>
@@ -6269,7 +6535,16 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
     </selectionEntry>
     <selectionEntry id="6a90-6dc5-1e0b-9eaf" name="IM - Reconnaissance Squad" publicationId="48c2-d023-0069-001a" hidden="false" collective="false" import="true" type="unit">
       <infoLinks>
-        <infoLink id="0b13-e404-3a2e-1a86" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule"/>
+        <infoLink id="0b13-e404-3a2e-1a86" name="Support Squad" hidden="false" targetId="768e-56d6-ca52-24ae" type="rule">
+          <modifiers>
+            <modifier type="set" field="hidden" value="true">
+              <comment>v114-hide-25</comment>
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+        </infoLink>
         <infoLink id="286f-d998-400f-eda1" name="Scout" hidden="false" targetId="aacf-9a7e-982d-b793" type="rule"/>
         <infoLink id="eef7-da51-9da0-b07e" name="Infiltrate" hidden="false" targetId="0e32-5b92-a95a-8464" type="rule"/>
         <infoLink id="bff5-e02b-9b90-47f2" name="Move Through Cover" hidden="false" targetId="2b6f-bfec-759e-1746" type="rule"/>
@@ -6388,6 +6663,29 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-25</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Skirmish, Light)</characteristic>
@@ -6451,6 +6749,29 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-25</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -6825,6 +7146,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                           </conditions>
                         </modifier>
+                      </modifiers>
+                    </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                       </modifiers>
                     </modifierGroup>
                   </modifierGroups>
@@ -7396,6 +7731,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Cavalry (Light, Militia, Skirmish, Character)</characteristic>
@@ -7887,6 +8236,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                           </conditions>
                         </modifier>
+                      </modifiers>
+                    </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                       </modifiers>
                     </modifierGroup>
                   </modifierGroups>
@@ -8496,6 +8859,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                           </conditions>
                         </modifier>
+                      </modifiers>
+                    </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                       </modifiers>
                     </modifierGroup>
                   </modifierGroups>
@@ -9206,6 +9583,20 @@ FAQ: A Warlord which joins a unit containing any models with the Expendable Spec
                             <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                           </conditions>
                         </modifier>
+                      </modifiers>
+                    </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                       </modifiers>
                     </modifierGroup>
                   </modifierGroups>
@@ -10635,6 +11026,20 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Monstrous, Character)</characteristic>
@@ -11161,6 +11566,20 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                         </modifier>
                       </modifiers>
                     </modifierGroup>
+                    <modifierGroup>
+                      <comment>v114-ch-24</comment>
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                      </conditions>
+                      <modifiers>
+                        <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                        <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                        <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                        <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                        <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                        <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                      </modifiers>
+                    </modifierGroup>
                   </modifierGroups>
                   <characteristics>
                     <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Monstrous)</characteristic>
@@ -11621,6 +12040,20 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                     </modifier>
                   </modifiers>
                 </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
+                  </modifiers>
+                </modifierGroup>
               </modifierGroups>
               <characteristics>
                 <characteristic name="Unit Type" typeId="ddd7-6f5c-a939-b69e">Infantry (Militia, Psyker, Character)</characteristic>
@@ -11802,6 +12235,20 @@ equal to the number of Militia Gunners in the unit when making a Shooting Attack
                         <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d15d-c66d-d47f-8aee" type="equalTo"/>
                       </conditions>
                     </modifier>
+                  </modifiers>
+                </modifierGroup>
+                <modifierGroup>
+                  <comment>v114-ch-24</comment>
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <modifiers>
+                    <modifier type="increment" field="728e-b496-e2b2-ca81" value="1"/>
+                    <modifier type="increment" field="62d3-22d7-2d49-52dc" value="1"/>
+                    <modifier type="decrement" field="893e-2d76-8f04-44e5" value="1"/>
+                    <modifier type="decrement" field="cc42-7ed5-7092-5c84" value="1"/>
+                    <modifier type="decrement" field="e478-41d4-a092-48a8" value="1"/>
+                    <modifier type="decrement" field="c32b-5fdd-3fbe-9b1f" value="1"/>
                   </modifiers>
                 </modifierGroup>
               </modifierGroups>
@@ -13090,7 +13537,1100 @@ A model with a Militia jet pack may still Run, if it would normally be able to R
             <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="45"/>
           </costs>
         </selectionEntry>
+        <selectionEntry id="d8ae-b562-ed25-d8a2" name="Lasblasters (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="9dda-4ca5-5ca1-d9db" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="c840-8475-aab7-f223" name="Lasblasters (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. The unit may exchange its Lasguns for Lasblasters for free.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="9d98-46db-e5e9-d09b" name="Lasblaster" hidden="false" collective="false" import="true" targetId="82d6-246d-447b-88c7" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1483-245e-d901-8f66" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b878-a9be-88e2-5b01" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c675-df0f-b25a-03ab" name="Shuriken Catapults (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e39d-e665-c838-fb12" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="6a5e-97aa-f019-03e5" name="Shuriken Catapults (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. The unit may exchange its Lasguns for Shuriken Catapults at a cost of +20 points per unit.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="4f65-cdfe-f95e-008b" name="Shuriken Catapult" hidden="false" collective="false" import="true" targetId="5c7c-5ef5-4472-960f" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e930-4092-8cfd-3a4f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0dde-a65d-9eea-d514" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8ce0-c6fa-b476-ac69" name="Shuriken Pistols (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a5e3-5f55-4091-5a62" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="df3e-fa57-39f2-22dc" name="Shuriken Pistols (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. The unit may exchange its Laspistols for Shuriken Pistols at a cost of +10 points per unit.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="94b3-a2ea-015e-ec6a" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="4608-8ef9-46c8-b15b" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="262c-a6e9-ee70-3cff" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="68c3-4b38-d2de-5467" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="f1a6-a956-96c3-42b5" name="Shuriken Pistol, replaces Laspistol (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="12f1-ada1-f3b2-1ef3" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="b588-5fec-a513-2137" name="Shuriken Pistol, replaces Laspistol (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. A Force Commander may exchange a Laspistol for a Shuriken Pistol for free.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="a333-50f9-6322-7285" name="Shuriken Pistol" hidden="false" collective="false" import="true" targetId="4608-8ef9-46c8-b15b" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="97d4-0d69-3483-1026" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6899-46b0-3d36-c9ec" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="5de3-a97f-0878-d671" name="Fusion Pistol, replaces Laspistol (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dab1-e6a6-4e6c-151f" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="bbc0-2a19-59b6-1bf4" name="Fusion Pistol, replaces Laspistol (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. A Force Commander may exchange a Laspistol for a Fusion Pistol for +10 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="f4a4-bd2b-0c51-a1dd" name="Fusion Pistol" hidden="false" collective="false" import="true" targetId="d771-9c18-4f73-a95e" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e543-6a9a-a859-05e1" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="10d1-163b-fd47-7d35" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="fe8a-70b3-63a6-2de4" name="Plasma Grenades, replace Frag Grenades (MotA)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditions>
+                <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="535f-b3c2-b225-5a9b" type="equalTo"/>
+              </conditions>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="30c7-a860-8257-8ded" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="de74-654f-5bbf-df8f" name="Plasma Grenades, replace Frag Grenades (MotA)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mark of the Aeldari. Any model equipped with or that has purchased Frag Grenades may exchange them for Plasma Grenades at no additional points cost.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="4fcd-0b68-34e6-df59" name="Plasma Grenades" hidden="false" collective="false" import="true" targetId="00ac-5643-4117-a1d1" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dfdf-b919-73ae-2636" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3400-8d2f-b32a-2d01" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="8778-12fa-0719-fefc" name="Seismic Cannon, replaces a Heavy Stubber (MC)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a257-5942-6325-da99" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="f4d2-37e8-b249-23cc" name="Seismic Cannon, replaces a Heavy Stubber (MC)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mining Colony. Any unit composed entirely of Infantry may exchange a Heavy Stubber for a Seismic Cannon for +10 points per weapon.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="3db2-9d77-0253-f4a6" name="Seismic Cannon" hidden="false" collective="false" import="true" targetId="1bc8-60c5-e2bd-b2ae" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="241e-408d-51bb-2ef8" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f7c5-9af4-c368-e0f7" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="e32e-2b9d-cb46-a49e" name="Mining Laser, replaces a Heavy Stubber (MC)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a257-5942-6325-da99" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="cbb3-5647-1250-e2aa" name="Mining Laser, replaces a Heavy Stubber (MC)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mining Colony. Any unit composed entirely of Infantry may exchange a Heavy Stubber for a Mining Laser for +15 points per weapon.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="fe1e-c8d5-f6bc-6677" name="Mining Laser" hidden="false" collective="false" import="true" targetId="806a-0f5c-435d-8ac5" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7efb-e6d8-1b6e-5b7c" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bcc9-e6b5-bad7-fb02" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="c3df-f991-3986-dc0b" name="Heavy Seismic Cannon, replaces a Lascannon (MC)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a257-5942-6325-da99" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="57de-6ec7-7a22-d638" name="Heavy Seismic Cannon, replaces a Lascannon (MC)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mining Colony. Any unit composed entirely of Infantry may exchange a Lascannon for a Heavy Seismic Cannon for no additional points cost.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="06b5-a227-c147-1c4c" name="Heavy Seismic Cannon" hidden="false" collective="false" import="true" targetId="3610-4d79-def5-8381" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7177-486f-c724-cd35" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="53f8-fd01-60a5-e9fe" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3d68-2ceb-c51e-f537" name="Heavy Mining Laser, replaces a Lascannon (MC)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a257-5942-6325-da99" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="181b-891b-bbb0-7392" name="Heavy Mining Laser, replaces a Lascannon (MC)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Mining Colony. Any unit composed entirely of Infantry may exchange a Lascannon for a Heavy Mining Laser for no additional points cost.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="13f5-613a-435d-a6f1" name="Heavy Mining Laser" hidden="false" collective="false" import="true" targetId="3c64-fb19-4d0f-87e5" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8301-4237-1f49-dba2" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="aac9-2804-53e0-352d" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="60dc-b622-c37c-4d86" name="Longlas (RE)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2971-f6b1-f88e-3d87" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="6239-73f3-2a64-e7c1" name="Longlas (RE)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Ratling Enclave. A Force Commander may take a Longlas for +10 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="9b0d-c0a4-825c-e142" name="Longlas" hidden="false" collective="false" import="true" targetId="4f84-24fa-70bb-0788" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8e60-c8f5-b77b-2d01" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ebeb-d9eb-c537-0348" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="01e2-74e6-e47b-4a1c" name="Sniper Rifle (RE)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="71b8-cdbd-df2c-4331" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8c07-f368-80ad-45a6" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="3290-e571-70cc-34c4" name="Sniper Rifle (RE)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Ratling Enclave. A Force Commander may take a Sniper Rifle for +10 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="9efa-11cd-59b0-be12" name="Sniper Rifle" hidden="false" collective="false" import="true" targetId="7193-de25-bbd5-7b9b" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8257-a194-cea5-307d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="bdba-3a99-fd7c-4a53" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="262b-209d-8ee1-c13c" name="Longlas, replaces a Lasgun (TB)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="4a19-62b2-e5be-268a" name="Longlas, replaces a Lasgun (TB)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Trailblazers. Any number of models may exchange their Lasgun for a Longlas for +10 points per model.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="7a1b-9813-d06d-441f" name="Longlas" hidden="false" collective="false" import="true" targetId="4f84-24fa-70bb-0788" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8e7c-e6f1-24a6-991f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="accd-22fb-c957-fa85" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="d106-06a6-6341-0536" name="Sniper Rifle, replaces a Lasgun (TB)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2e2c-11ee-58db-e936" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="b29c-2f46-e44d-ac38" name="Sniper Rifle, replaces a Lasgun (TB)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Trailblazers. Any number of models may exchange their Lasgun for a Sniper Rifle for +10 points per model.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="e758-9a91-a096-e76c" name="Sniper Rifle" hidden="false" collective="false" import="true" targetId="7193-de25-bbd5-7b9b" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b0d2-3acb-59e3-4779" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8c2b-d7ea-765a-2eee" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="3b59-2a02-3dee-ce25" name="Boarding Shield (VR)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7658-3a32-2602-b4da" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7006-0fa0-46e5-e219" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="ef70-891d-c7dc-bdad" name="Boarding Shield (VR)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Voidborne Raiders. A Force Commander that has not been upgraded to a Mounted Force Commander may select a Boarding Shield at no additional points cost.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="af9f-348b-9217-32b3" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0d89-2e37-3025-a58f" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="13ee-1f53-e5fe-3d9c" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="0"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="0dcd-86ac-6730-2c2b" name="Boarding Shield for one Character (VR)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7658-3a32-2602-b4da" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <rules>
+            <rule id="1f51-e3ac-5eaf-eb72" name="Boarding Shield for one Character (VR)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Voidborne Raiders. Any model with the Infantry Unit Type and the Character Sub-type may select a Boarding Shield for +5 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="0fef-f426-269e-0474" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="2e99-d560-9c3a-0ec0" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fad7-23c7-0f43-639a" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="20ec-3545-6024-8dc9" name="Boarding Shields for all models (VR)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7658-3a32-2602-b4da" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="eb62-f28b-e796-9fee" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="8319-b997-27db-b9e8" name="Boarding Shields for all models (VR)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Voidborne Raiders. All models with the Infantry Unit Type in the unit may select Boarding Shields for +25 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="39f2-e7c7-1732-f439" name="Boarding Shield" hidden="false" collective="false" import="true" targetId="0c0f-f751-cc4e-4951" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c93d-9ea7-4dc1-b54e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c939-b7e1-11db-7d08" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="25"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="13b2-ac9e-d3bc-51c1" name="Combat Shields for all models (VR)" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="7658-3a32-2602-b4da" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="efa4-3f34-ace1-1f93" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="623b-2be7-40c1-8ae9" name="Combat Shields for all models (VR)" hidden="false">
+              <description>Liber Imperatus, Provenance of War: Voidborne Raiders. All models in an Imperialis Militia Infantry Squad may take Combat Shields for +20 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="7141-85b7-f87e-36a3" name="Combat Shield" hidden="false" collective="false" import="true" targetId="472a-8297-2c71-3a9c" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="40f4-d727-70e6-3c10" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="c528-7fe8-2a85-87c2" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="20"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="4eec-3175-3eee-e42c" name="Tainted Blade, replaces a Power Weapon" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8d80-c401-0303-d0f9" type="equalTo"/>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d5e5-b44b-5db6-ab16" type="equalTo"/>
+                      </conditions>
+                    </conditionGroup>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="dd6c-6660-1870-fcee" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="00f3-75d4-d8b9-f9b9" name="Tainted Blade, replaces a Power Weapon" hidden="false">
+              <description>Liber Imperatus addition to Debased Rabble and Tainted Flesh. A Force Commander may exchange a Power Weapon for a Tainted Blade for +5 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="0be9-f8eb-2b97-00c0" name="Tainted Blade" hidden="false" collective="false" import="true" targetId="77c9-a50d-45a8-af22" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="61ca-38ec-ac60-858e" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ed6c-cea7-b243-33e5" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="a4e0-1601-0fe7-9823" name="Tainted Axe, replaces a Power Weapon" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8d80-c401-0303-d0f9" type="equalTo"/>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d5e5-b44b-5db6-ab16" type="equalTo"/>
+                      </conditions>
+                    </conditionGroup>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="fce4-5984-fd34-8534" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="db74-c027-c9d9-8917" name="Tainted Axe, replaces a Power Weapon" hidden="false">
+              <description>Liber Imperatus addition to Debased Rabble and Tainted Flesh. A Force Commander may exchange a Power Weapon for a Tainted Axe for +5 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="552e-780b-22d6-bba4" name="Tainted Axe" hidden="false" collective="false" import="true" targetId="2cef-5454-4b73-9c64" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="608c-dcf3-8169-c62d" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5744-30e6-d7fe-79e3" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+        </selectionEntry>
+        <selectionEntry id="726b-9b45-9f5c-8a3f" name="Tainted Maul, replaces a Power Weapon" hidden="true" collective="false" import="true" type="upgrade">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="8d80-c401-0303-d0f9" type="equalTo"/>
+                        <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="d5e5-b44b-5db6-ab16" type="equalTo"/>
+                      </conditions>
+                    </conditionGroup>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ff48-9730-3661-e37a" type="max"/>
+          </constraints>
+          <rules>
+            <rule id="373f-cd32-69ea-70d6" name="Tainted Maul, replaces a Power Weapon" hidden="false">
+              <description>Liber Imperatus addition to Debased Rabble and Tainted Flesh. A Force Commander may exchange a Power Weapon for a Tainted Maul for +5 points.</description>
+            </rule>
+          </rules>
+          <entryLinks>
+            <entryLink id="f45b-f907-5b76-59ec" name="Tainted Maul" hidden="false" collective="false" import="true" targetId="ea7a-1d7b-4bc3-af55" type="selectionEntry">
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="10e6-223f-adfc-d9cc" type="min"/>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="5abe-1949-90cb-9060" type="max"/>
+              </constraints>
+            </entryLink>
+          </entryLinks>
+          <costs>
+            <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+          </costs>
+        </selectionEntry>
       </selectionEntries>
+      <selectionEntryGroups>
+        <selectionEntryGroup id="35d3-63fa-7073-841c" name="Mining Colony: up to two of the following" hidden="true" collective="false" import="true">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="a257-5942-6325-da99" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d768-f62a-5a33-4428" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="7476-1620-3a31-09d9" name="Heavy Rock Saw" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="f081-95db-9bdf-ec36" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="e7b1-f526-9ee5-94d9" name="Heavy Rock Saw" hidden="false" collective="false" import="true" targetId="a331-c827-457c-9f6a" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="3a00-23a6-c252-bf8f" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="0fa7-93d9-c1f0-2d84" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="9535-6cbe-37b7-2895" name="Heavy Rock Drill" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="cf2d-e354-a4eb-cd7f" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="c680-ca15-7178-8251" name="Heavy Rock Drill" hidden="false" collective="false" import="true" targetId="d26e-bf4d-4666-b260" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="866e-7ccf-778f-0881" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="be4d-1331-e476-1e95" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="8d5d-746c-0fc3-2a23" name="Heavy Rock Cutter" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6d13-b510-39a2-2da9" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="247a-0d82-17cd-ac28" name="Heavy Rock Cutter" hidden="false" collective="false" import="true" targetId="c571-4c2d-45f9-83d5" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="a782-9e64-5291-d70e" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6682-25c6-287d-e732" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+        <selectionEntryGroup id="30a5-15d8-fd31-4828" name="Kinfolk Helots: Power Pack, up to two for one Character" hidden="true" collective="false" import="true">
+          <comment>v114</comment>
+          <modifiers>
+            <modifier type="set" field="hidden" value="false">
+              <conditionGroups>
+                <conditionGroup type="and">
+                  <conditions>
+                    <condition field="selections" scope="force" value="1" percentValue="false" shared="true" includeChildSelections="true" includeChildForces="false" childId="2bd7-54d3-b0a9-1e44" type="equalTo"/>
+                  </conditions>
+                  <conditionGroups>
+                    <conditionGroup type="or">
+                      <conditions>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="aa19-eda7-e81e-9868" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="9ead-c344-29c6-43aa" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b179-24bb-a4b0-3eb4" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="b4a8-0824-b604-3277" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="1ff9-d83a-2a15-8815" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="c201-6fbc-a792-0509" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="3f92-41db-02f5-d0cd" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="6a90-6dc5-1e0b-9eaf" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="64e6-42ff-959d-02a1" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="69d4-e221-a0cb-e428" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="173c-2148-c3ce-9c5c" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="fbb6-c597-3edb-1506" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="413b-1304-f079-9875" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="5fd6-8371-e5e5-7f0f" type="instanceOf"/>
+                        <condition field="selections" scope="ancestor" value="0" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" childId="e6d5-9f6a-b62b-c477" type="instanceOf"/>
+                      </conditions>
+                    </conditionGroup>
+                  </conditionGroups>
+                </conditionGroup>
+              </conditionGroups>
+            </modifier>
+          </modifiers>
+          <constraints>
+            <constraint field="selections" scope="parent" value="2" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="7fb0-c16f-78b5-7966" type="max"/>
+          </constraints>
+          <selectionEntries>
+            <selectionEntry id="feb7-5ebf-4b53-180c" name="Circular Stone Saw" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e874-7fa3-3f11-5b12" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="cc44-a3b3-bf84-732b" name="Circular Stone Saw" hidden="false" collective="false" import="true" targetId="10fd-a310-4275-aaa1" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="18db-2136-0e6f-a7c1" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ac9a-d1c1-8afe-adfd" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="5"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="7507-6dc5-b741-e879" name="Stone Burner" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8f35-2971-a329-4fa1" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="26fb-94c7-4fb5-cfbd" name="Stone Burner" hidden="false" collective="false" import="true" targetId="4d9a-c4c7-47d5-93fe" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="d9cd-44b9-f6ce-361a" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="e3e7-a4c6-6dbf-31b1" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="2dfe-8a4a-8a05-7dad" name="Gem Extractor" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="b7c3-2071-47ca-376f" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="086d-5ec8-1858-261a" name="Gem Extractor" hidden="false" collective="false" import="true" targetId="7148-d646-4205-be94" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="6dcc-05b7-2a0d-d645" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="1ed6-da43-a96e-3a8c" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="10"/>
+              </costs>
+            </selectionEntry>
+            <selectionEntry id="2311-0031-f1e2-6441" name="Kinfolk Arc Welder" hidden="false" collective="false" import="true" type="upgrade">
+              <comment>v114</comment>
+              <constraints>
+                <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8277-4691-55fd-1433" type="max"/>
+              </constraints>
+              <entryLinks>
+                <entryLink id="ebe9-3d0a-015d-8c69" name="Kinfolk Arc Welder" hidden="false" collective="false" import="true" targetId="41f4-48de-4c41-a415" type="selectionEntry">
+                  <constraints>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="8480-26ce-1660-d6fe" type="min"/>
+                    <constraint field="selections" scope="parent" value="1" percentValue="false" shared="true" includeChildSelections="false" includeChildForces="false" id="ed66-8398-3d8c-222f" type="max"/>
+                  </constraints>
+                </entryLink>
+              </entryLinks>
+              <costs>
+                <cost name="Pts" typeId="d2ee-04cb-5f8a-2642" value="15"/>
+              </costs>
+            </selectionEntry>
+          </selectionEntries>
+        </selectionEntryGroup>
+      </selectionEntryGroups>
     </selectionEntryGroup>
   </sharedSelectionEntryGroups>
   <sharedRules>

@@ -253,7 +253,7 @@ In addition, whilst the effects of Polymorphine are active, the model equipped w
           </profiles>
           <rules>
             <rule id="ffb3-dbd0-4417-e31e" name="Synaptic Disruptor" publicationId="15a4-fc68-502d-48a9" page="117" hidden="false">
-              <description>On a To Wound roll of a 6+, the target model automatically suffers a Wound with no Armour Saves, Invulnerable Saves of Damage Mitigation rolls allowed. This rule has no effect on models that do not have a Toughness Characteristic.</description>
+              <description>On a To Wound roll of a 6+, the target model automatically suffers a Wound with no Armour Saves, Invulnerable Saves or Damage Mitigation rolls allowed. This rule has no effect on models that do not have a Toughness Characteristic.</description>
             </rule>
           </rules>
           <infoLinks>
@@ -276,16 +276,16 @@ In addition, whilst the effects of Polymorphine are active, the model equipped w
           <profiles>
             <profile id="8fc6-4332-1aa3-c2dc" name="Phase Sword" publicationId="15a4-fc68-502d-48a9" page="117" hidden="false" typeId="1a1a-e592-2849-a5c0" typeName="Weapon">
               <characteristics>
-                <characteristic name="Range" typeId="95ba-cda7-b831-6066"/>
-                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458"/>
-                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d"/>
-                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9"/>
+                <characteristic name="Range" typeId="95ba-cda7-b831-6066">-</characteristic>
+                <characteristic name="Strength" typeId="24d9-b8e1-a355-2458">3</characteristic>
+                <characteristic name="AP" typeId="f7a6-e0d8-7973-cd8d">1</characteristic>
+                <characteristic name="Type" typeId="2f86-c8b4-b3b4-3ff9">Melee, Rending (5+), Phase Shift</characteristic>
               </characteristics>
             </profile>
           </profiles>
           <rules>
             <rule id="bb2a-6e7e-84ea-8219" name="Phase Shift" publicationId="15a4-fc68-502d-48a9" page="117" hidden="false">
-              <description>On a To Wound roll of a 6+, the target model automatically suffers a Wound with no Armour Saves, Invulnerable Saves of Damage Mitigation rolls allowed. This rule has no effect on models that do not have a Toughness Characteristic.</description>
+              <description>On a To Wound roll of a 6+, the target model automatically suffers a Wound with no Armour Saves, Invulnerable Saves or Damage Mitigation rolls allowed. This rule has no effect on models that do not have a Toughness Characteristic.</description>
             </rule>
           </rules>
           <infoLinks>
